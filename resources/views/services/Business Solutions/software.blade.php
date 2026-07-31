@@ -23,12 +23,12 @@
 
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="author" content="Trionova Technology">
+        <meta name="author" content="Trionova Innovations">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description"
             content="Trionova is a leading software development company in Chennai delivering custom & AI-powered enterprise solutions. Get a free quote today.">
         <meta property="og:title"
-            content="Trionova Technology | Custom Software Development Company in Chennai" />
+            content="Trionova Innovations | Custom Software Development Company in Chennai" />
         <meta property="og:description"
             content="Innovative software development solutions customized to meet your business needs. Delivering scalable, efficient software designed to foster growth and success in the digital era." />
         <!-- favicon icon -->
@@ -63,11 +63,11 @@
 {
 "@type":"Service",
 "name":"Software Development Company in Chennai",
-"description":"Trionova Technology provides custom software development services including web applications, enterprise solutions, and scalable digital platforms.",
+"description":"Trionova Innovations provides custom software development services including web applications, enterprise solutions, and scalable digital platforms.",
 "url":"https://trionova.in/software-development",
 "provider":{
 "@type":"Organization",
-"name":"Trionova Technology",
+"name":"Trionova Innovations",
 "url":"https://trionova.in"
 }
 }
@@ -79,7 +79,7 @@
 {
   "@context":"https://schema.org",
   "@type":"LocalBusiness",
-  "name":"Trionova Technology",
+  "name":"Trionova Innovations",
   "url":"https://trionova.in",
   "telephone":"+91-9442132694",
   "address":{
@@ -176,10 +176,10 @@
     },
     {
       "@type": "Question",
-      "name": "What makes Trionova Technology’s enterprise software development services unique?",
+      "name": "What makes Trionova Innovations’ enterprise software development services unique?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At Trionova Technology, we offer end-to-end, fully customized software solutions tailored to your business goals. Our team combines industry expertise, cutting-edge technologies, and a customer-centric approach to deliver scalable, future-proof software that drives long-term success for your enterprise."
+        "text": "At Trionova Innovations, we offer end-to-end, fully customized software solutions tailored to your business goals. Our team combines industry expertise, cutting-edge technologies, and a customer-centric approach to deliver scalable, future-proof software that drives long-term success for your enterprise."
       }
     },
     {
@@ -291,10 +291,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="row align-items-center">
 
                     <!-- IMAGE SIDE -->
-                    <div class="col-lg-6 position-relative">
+                    <div class="col-lg-6 position-relative">  
                         <div class="about-image-wrapper">
                             <div class="about-overlay"></div>
-                            <img src="{{ asset('images/software-development/section2.png') }}" alt="Software Development"
+                            <img src="{{ asset('images/software-development/what-we-do/What-we-do-img1.webp') }}" alt="Software Development"
                                 class="main-image">
 
                             <div class="experience-badge">
@@ -302,7 +302,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <span>Years of Experience</span>
                             </div>
 
-                            <img src="{{ asset('images/software-development/section22.png') }}" class="small-image" alt="Team Working">
+                            <img src="{{ asset('images/software-development/what-we-do/What-we-do-img2.webp') }}" class="small-image" alt="Team Working">
                         </div>
                     </div>
 
@@ -333,7 +333,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <!-- Custom Software -->
                                 <div class="content-box active" id="software">
                                     <p class="section-desc">
-                                        Trionova Technology is a custom software development company in Chennai that has spent over a decade solving real operational problems for businesses — not just writing code to a spec. We build secure, scalable enterprise applications that handle the kind of complexity your business actually faces: multi-branch workflows, high transaction loads, and systems that need to talk to each other. Our team works across cloud platforms, AI systems, and data tools to get that done properly.
+                                        Trionova Innovations is a custom software development company in Chennai that has spent over a decade solving real operational problems for businesses — not just writing code to a spec. We build secure, scalable enterprise applications that handle the kind of complexity your business actually faces: multi-branch workflows, high transaction loads, and systems that need to talk to each other. Our team works across cloud platforms, AI systems, and data tools to get that done properly.
                                     </p>
 
                                     <p class="section-desc">
@@ -355,12 +355,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="about-features">
 
                                 <div class="features-box active" data-target="software">
-                                    <img src="{{ asset('images/images/software/item-1.svg') }}" class="img" loading="lazy" alt="Custom Software Development Icon">
+                                    <img src="{{ asset('images/software-development/what-we-do/customer-software-development.webp') }}" class="img" loading="lazy" alt="Custom Software Development Icon">
                                     <h5>Custom Software Development</h5>
                                 </div>
 
                                 <div class="features-box" data-target="ai">
-                                    <img src="{{ asset('images/images/software/item-2.svg') }}" class="img" loading="lazy" alt="AI & Automation Solutions Icon">
+                                    <img src="{{ asset('images/software-development/what-we-do/Ai-and-automation-Solution.webp') }}" class="img" loading="lazy" alt="AI & Automation Solutions Icon">
                                     <h5>AI & Automation Solutions</h5>
                                 </div>
 
@@ -457,7 +457,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <div class="soft-title-container">
                             <div class="title text-dark-gray">
                                 {{-- <span class="title-bold">Software Development</span>  --}}
-                                Software Development Services We Offer At Trionova Technologies
+                                Software Development Services We Offer At Trionova Innovations
                             </div>
 
                             <p class="mt-2">
@@ -718,17 +718,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="owl-carousel approach-carousel">
 
                     <div class="approach-card">
-                        <img src="{{ asset('images/software-development/one.png') }}" width="50px" alt="Ideation phase icon">
+                        <img src="{{ asset('images/software-development/approach/ideation.webp') }}" width="50px" alt="Ideation phase icon">
                         <h4>Ideation</h4>
                         <p>
-                            At Trionova Technologies, every project starts with a detailed ideation phase where we
+                            At Trionova Innovations, every project starts with a detailed ideation phase where we
                             understand your goals, analyze challenges, and identify the right technology solutions—ensuring
                             alignment with your long-term objectives.
                         </p>
                     </div>
 
                     <div class="approach-card">
-                        <img src="{{ asset('images/software-development/two.png') }}" width="50px" alt="Project planning phase icon">
+                        <img src="{{ asset('images/software-development/approach/project-planning.webp') }}" width="50px" alt="Project planning phase icon">
                         <h4>Project Planning </h4>
                         <p>
                             Once the concept is finalized, we create a clear project roadmap outlining timelines,
@@ -738,7 +738,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
 
                     <div class="approach-card">
-                        <img src="{{ asset('images/software-development/three.png') }}" width="50px" alt="Design and architecture phase icon">
+                        <img src="{{ asset('images/software-development/approach/design-architecture.webp') }}" width="50px" alt="Design and architecture phase icon">
                         <h4>Design & Architecture </h4>
                         <p>
                             In the design phase, we define software architecture, database structures, and scalable system
@@ -748,7 +748,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
 
                     <div class="approach-card">
-                        <img src="{{ asset('images/software-development/four.png') }}" width="50px" alt="Development phase icon">
+                        <img src="{{ asset('images/software-development/approach/development.webp') }}" width="50px" alt="Development phase icon">
                         <h4>Development </h4>
                         <p>
                             During development, our engineers build core features using modern technologies and best
@@ -759,7 +759,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
                     <div class="approach-card">
-                        <img src="{{ asset('images/software-development/five.png') }}" width="50px" alt="Testing and quality assurance phase icon">
+                        <img src="{{ asset('images/software-development/approach/testing-quality-assurance.webp') }}" width="50px" alt="Testing and quality assurance phase icon">
                         <h4>Testing & Quality Assurance </h4>
                         <p>
                             Our quality assurance process ensures the software performs reliably and securely. We conduct
@@ -769,7 +769,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
 
                     <div class="approach-card">
-                        <img src="{{ asset('images/software-development/six.png') }}" width="50px" alt="Support and maintenance phase icon">
+                        <img src="{{ asset('images/software-development/approach/support-maintenance.webp') }}" width="50px" alt="Support and maintenance phase icon">
                         <h4>Support & Maintenance </h4>
                         <p>
                             After deployment, we provide continuous support and maintenance to keep your software secure and
@@ -779,7 +779,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
 
                     <div class="approach-card">
-                        <img src="{{ asset('images/software-development/seven.png') }}" width="50px" alt="Consulting phase icon">
+                        <img src="{{ asset('images/software-development/approach/consulting.webp') }}" width="50px" alt="Consulting phase icon">
                         <h4>Consulting</h4>
                         <p>
                             Our software consulting services help businesses choose the right technology solutions. Through
@@ -809,7 +809,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </h3>
 
                         <p>
-                            At Trionova Technologies, we leverage the latest advanced technologies to help businesses
+                            At Trionova Innovations, we leverage the latest advanced technologies to help businesses
                             innovate, automate processes, and stay ahead in a rapidly evolving digital landscape. By
                             integrating modern tools, intelligent systems, and scalable architectures, we build solutions
                             that improve efficiency, enhance decision-making, and drive sustainable business growth.
@@ -916,7 +916,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="row justify-content-center">
                         <div class="col-12 col-md-6 col-lg-4 mb-5">
                             <div class="Project-card">
-                                <img src="{{ asset('images/software-development/projects/AI.jpg') }}" class="main-img" alt="AI development project"
+                                <img src="{{ asset('images/software-development/projects/AIML.webp') }}" class="main-img" alt="AI development project"
                                     loading="lazy">
                                 <div class="small-main">
                                     <i class="fa-solid fa-robot"></i>
@@ -938,7 +938,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         <div class="col-12 col-md-6 col-lg-4 mb-5">
                             <div class="Project-card">
-                                <img src="{{ asset('images/software-development/projects/IOT.png') }}" class="main-img" alt="IoT development project"
+                                <img src="{{ asset('images/software-development/projects/internet-of-things.webp') }}" class="main-img" alt="IoT development project"
                                     loading="lazy">
                                 <div class="small-main">
                                     <i class="bi bi-diagram-3"></i>
@@ -960,7 +960,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         <div class="col-12 col-md-6 col-lg-4 mb-5">
                             <div class="Project-card">
-                                <img src="{{ asset('images/software-development/projects/VR.png') }}" class="main-img" alt="VR development project"
+                                <img src="{{ asset('images/software-development/projects/AR-VR-technology.webp') }}" class="main-img" alt="VR development project"
                                     loading="lazy">
                                 <div class="small-main">
                                     <i class="fa-solid fa-vr-cardboard"></i>
@@ -981,7 +981,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         <div class="col-12 col-md-6 col-lg-4 mb-5">
                             <div class="Project-card">
-                                <img src="{{ asset('images/software-development/projects/block.png') }}" class="main-img" alt="Blockchain development project"
+                                <img src="{{ asset('images/software-development/projects/block-chain.webp') }}" class="main-img" alt="Blockchain development project"
                                     loading="lazy">
                                 <div class="small-main">
                                     <i class="fa-solid fa-link"></i>
@@ -1002,7 +1002,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         <div class="col-12 col-md-6 col-lg-4 mb-5">
                             <div class="Project-card">
-                                <img src="{{ asset('images/software-development/projects/robot.png') }}" class="main-img" alt="Robotics development project"
+                                <img src="{{ asset('images/software-development/projects/robotic-process.webp') }}" class="main-img" alt="Robotics development project"
                                     loading="lazy">
                                 <div class="small-main">
                                     <i class="bi bi-gear-wide-connected"></i>
@@ -1048,7 +1048,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 how pricing is estimated. </div> --}}
 
                                 <div class="text-white">
-                                    Trionova Technologies delivers custom software development, enterprise applications, and
+                                    Trionova Innovations delivers custom software development, enterprise applications, and
                                     scalable digital solutions designed to help businesses innovate and grow.
                                 </div>
 
@@ -1583,7 +1583,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!--<div class="feature-box-content last-paragraph-no-margin">-->
                             <!--    <span class="d-block fs-18 fw-600 text-dark-gray mb-5px ls-minus-05px">Unleashing-->
                             <!--        Operational Mastery</span>-->
-                            <!--    <p>At Trionova Technology, we specialize in sculpting bespoke software architectures that-->
+                            <!--    <p>At Trionova Innovations, we specialize in sculpting bespoke software architectures that-->
                             <!--        seamlessly blend with your operations. Our solutions simplify complexities, elevate-->
                             <!--        efficiency, and optimize ROI by embedding cost-conscious, strategic frameworks into your-->
                             <!--        workflow.</p>-->
@@ -1681,7 +1681,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
 
                         <p class="testimonial-text">
-                            “Trionova Technologies delivered an exceptional mobile app that perfectly aligned with our
+                            “Trionova Innovations delivered an exceptional mobile app that perfectly aligned with our
                             business needs. Their team demonstrated strong technical expertise, clear communication, and a
                             commitment to quality.”
                         </p>
@@ -1734,7 +1734,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
                         <p class="testimonial-text">
-                            “Trionova Technologies created a modern and highly functional website for us. Their
+                            “Trionova Innovations created a modern and highly functional website for us. Their
                             understanding of UI/UX and business requirements was impressive. The website not only looks
                             great but also performs seamlessly.”
                         </p>
@@ -1790,7 +1790,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         {{-- <h5 class="text-dark-gray">Enhanced customer experience and engagement</h5> --}}
                         <p class="testimonial-text">
-                            “Trionova Technologies developed a highly efficient and secure AI-powered system for our
+                            “Trionova Innovations developed a highly efficient and secure AI-powered system for our
                             hospital. It streamlined our workflow, reduced manual effort, and improved patient management.
                             We are extremely satisfied with their work.”
                         </p>
@@ -1872,7 +1872,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         {{-- <h5 class="text-dark-gray">Enhanced customer experience and engagement</h5> --}}
                         <p class="testimonial-text">
-                            “Trionova Technologies provided end-to-end digital solutions for our business. From mobile apps
+                            “Trionova Innovations provided end-to-end digital solutions for our business. From mobile apps
                             to web platforms, everything was delivered with precision and quality. Their expertise has
                             helped us scale efficiently.”
                         </p>
@@ -1929,7 +1929,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                         {{-- <h5 class="text-dark-gray">Enhanced customer experience and engagement</h5> --}}
                         <p class="testimonial-text">
-                            “Trionova Technologies exceeded our expectations with their comprehensive development services.
+                            “Trionova Innovations exceeded our expectations with their comprehensive development services.
                             Their innovative approach and dedication to quality helped us achieve our digital transformation
                             goals successfully.”
                         </p>
@@ -2009,7 +2009,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                             <span class="fw-800 text-dark-gray">Improved decision-making and
                                                 efficiency</span>
                                             <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">The software
-                                                solution provided by Trionova Technology has significantly improved our
+                                                solution provided by Trionova Innovations has significantly improved our
                                                 decision-making process. It has allowed us to analyze data more effectively,
                                                 leading to smarter business decisions and increased efficiency. We can't
                                                 recommend them enough!</span>
@@ -2481,7 +2481,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
                                             <i class="feather icon-feather-plus"></i><span class="fw-500 fs-17">What
-                                                makes Trionova Technology’s enterprise software development services
+                                                makes Trionova Innovations’ enterprise software development services
                                                 unique?</span>
                                         </div>
                                     </a>
@@ -2490,7 +2490,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                     data-bs-parent="#accordion-style-01">
                                     <div
                                         class="accordion-body last-paragraph-no-margin border-bottom border-color-light-medium-gray">
-                                        <p>At Trionova Technology, we offer end-to-end, fully customized software solutions
+                                        <p>At Trionova Innovations, we offer end-to-end, fully customized software solutions
                                             tailored to your business goals. Our team combines industry expertise,
                                             cutting-edge technologies, and a customer-centric approach to deliver scalable,
                                             future-proof software that drives long-term success for your enterprise.</p>

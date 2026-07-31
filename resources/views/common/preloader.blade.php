@@ -5,7 +5,7 @@
 <div id="Pre-loader-container">
     <div class="pre-loader-main">
         <div class="pre-loader"></div>
-        <img src="images/pre-logo.webp" alt="Trionova Technology logo">
+        <img src="images/pre-logo.webp" alt="Trionova Innovations logo">
     </div>
 </div>
 

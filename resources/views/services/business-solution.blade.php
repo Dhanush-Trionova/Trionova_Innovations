@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Top Business Solution Compnay in Canada | Trionova Technology')
+@section('title', 'Top Business Solution Company in Canada | Trionova Innovations')
 
 @section('content')
 
@@ -24,15 +24,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('config', 'G-244KHB99SM');
 </script>
 
-        <!--<title>Top Business Solution Compnay in Canada | Trionova Technology</title> -->
+        <!--<title>Top Business Solution Compnay in Canada | Trionova Innovations</title> -->
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-        <meta name="description" content="TDiscover tailored business solutions in software and mobile app development, consulting, and support at Trionova Technology. Drive innovation and improve efficiency.">
+        <meta name="description" content="TDiscover tailored business solutions in software and mobile app development, consulting, and support at Trionova Innovations. Drive innovation and improve efficiency.">
         <!--<link rel="canonical" href="https://www.trionova.in"/>-->
-        <meta property="og:title" content="Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions" />
-        <meta property="og:description" content="Discover custom business solutions with Trionova Technology. Specializing in software and mobile app development, consulting, and support, we help you drive innovation and boost efficiency." />
+        <meta property="og:title" content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
+        <meta property="og:description" content="Discover custom business solutions with Trionova Innovations. Specializing in software and mobile app development, consulting, and support, we help you drive innovation and boost efficiency." />
         <!--<meta property="og:url" content="https://www.trionova.in/business-solution" />-->
         <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
@@ -97,19 +97,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="col-xxl-8 col-lg-5" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 300, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <div class="mb-60px sm-mb-30px last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Software Development</span>
-                            <p>Discover world-class software development services by Trionova Technology, a leading IT company based in Toronto, Canada. Our expert team delivers custom software solutions tailored to meet your unique business needs. From web applications to enterprise software development, we specialize in creating scalable, secure, and innovative systems. At Trionova Technology, we utilize cutting-edge technologies like AI, data analytics, and cloud-native deployment to build powerful digital solutions. Partner with us for reliable, efficient, and results-driven software development that takes your business to the next level.</p>
+                            <p>Discover world-class software development services by Trionova Innovations, a leading IT company based in Toronto, Canada. Our expert team delivers custom software solutions tailored to meet your unique business needs. From web applications to enterprise software development, we specialize in creating scalable, secure, and innovative systems. At Trionova Innovations, we utilize cutting-edge technologies like AI, data analytics, and cloud-native deployment to build powerful digital solutions. Partner with us for reliable, efficient, and results-driven software development that takes your business to the next level.</p>
                         </div>
                         <div class="mb-60px sm-mb-30px last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Mobile App Development</span>
-                            <p>At Trionova Technology, we specialize in delivering top-tier mobile app development services tailored to your business needs. From intuitive user interfaces to cutting-edge technologies, our expert developers create powerful, scalable mobile applications for Android and iOS platforms. Whether it's enhancing customer engagement or driving business growth, Trionova ensures seamless functionality and exceptional user experience. Based in Toronto, we help businesses worldwide with custom app solutions. Trust Trionova Technology for innovative, high-performance mobile app development.</p>
+                            <p>At Trionova Innovations, we specialize in delivering top-tier mobile app development services tailored to your business needs. From intuitive user interfaces to cutting-edge technologies, our expert developers create powerful, scalable mobile applications for Android and iOS platforms. Whether it's enhancing customer engagement or driving business growth, Trionova ensures seamless functionality and exceptional user experience. Based in Toronto, we help businesses worldwide with custom app solutions. Trust Trionova Innovations for innovative, high-performance mobile app development.</p>
                         </div> 
                         <div class="mb-60px sm-mb-30px last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Consulting</span>
-                            <p>we provide top-tier IT consulting services tailored to your business needs. Our expert consultants help organizations streamline operations, enhance efficiency, and leverage cutting-edge technologies. From digital transformation to IT infrastructure optimization, we ensure scalable solutions that drive growth. Based in Toronto, Canada, Trionova Technology excels in delivering personalized strategies, cloud computing, AI integration, and data analytics consulting. With a client-focused approach, our goal is to empower businesses with the right tools and insights. Partner with us for innovative solutions and expert guidance to stay ahead in the digital landscape.</p>
+                            <p>we provide top-tier IT consulting services tailored to your business needs. Our expert consultants help organizations streamline operations, enhance efficiency, and leverage cutting-edge technologies. From digital transformation to IT infrastructure optimization, we ensure scalable solutions that drive growth. Based in Toronto, Canada, Trionova Innovations excels in delivering personalized strategies, cloud computing, AI integration, and data analytics consulting. With a client-focused approach, our goal is to empower businesses with the right tools and insights. Partner with us for innovative solutions and expert guidance to stay ahead in the digital landscape.</p>
                         </div>
                         <div class="last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Support</span>
-                            <p>we pride ourselves on providing exceptional support services tailored to meet the unique needs of our clients. Our dedicated team of experts is available 24/7, ensuring that your business operations run smoothly and efficiently. Whether you require assistance with software development, data analytics, or IT consulting, we are here to help. Our proactive approach to problem-solving and commitment to customer satisfaction set us apart as your trusted IT partner. Experience the best support in the industry with Trionova Technology, where your success is our priority. Contact us today to learn more about our services!</p>
+                            <p>we pride ourselves on providing exceptional support services tailored to meet the unique needs of our clients. Our dedicated team of experts is available 24/7, ensuring that your business operations run smoothly and efficiently. Whether you require assistance with software development, data analytics, or IT consulting, we are here to help. Our proactive approach to problem-solving and commitment to customer satisfaction set us apart as your trusted IT partner. Experience the best support in the industry with Trionova Innovations, where your success is our priority. Contact us today to learn more about our services!</p>
                         </div>
                     </div>
                 </div>

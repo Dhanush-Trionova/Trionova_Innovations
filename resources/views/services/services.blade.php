@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Top Software Development & IT Consulting in Toronto | Trionova Technology')
+@section('title', 'Top Software Development & IT Consulting in Toronto | Trionova Innovations')
 
 @section('content')
 
@@ -23,15 +23,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('config', 'G-244KHB99SM');
 </script>
 
-        <!--<title>Top Software Development & IT Consulting in Toronto | Trionova Technology</title> -->
+        <!--<title>Top Software Development & IT Consulting in Toronto | Trionova Innovations</title> -->
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-        <meta name="description" content="Trionova Technology offers web application development, enterprise software, data analytics, AI, cloud-native deployment services from Toronto. Partner with us for innovative solutions.">
+        <meta name="description" content="Trionova Innovations offers web application development, enterprise software, data analytics, AI, cloud-native deployment services from Toronto. Partner with us for innovative solutions.">
         <!--<link rel="canonical" href="https://www.trionova.in"/>-->
-        <meta property="og:title" content="Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions" />
-        <meta property="og:description" content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
+        <meta property="og:title" content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
+        <meta property="og:description" content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
         <!--<meta property="og:url" content="https://www.trionova.in" />-->
         <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />

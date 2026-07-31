@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('title', 'Top Software Development & IT Consulting in Toronto | Trionova Technology')
+@section('title', 'Top Software Development & IT Consulting in Toronto | Trionova Innovations')
 @section('meta')
     <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -10,18 +10,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 
 
-        {{-- <title>Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions</title> --}}
+        {{-- <title>Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions</title> --}}
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description"
-            content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions.">
+            content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions.">
         <!--<link rel="canonical" href="https://www.trionova.in" />-->
         <meta property="og:title"
-            content="Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions" />
+            content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
         <meta property="og:description"
-            content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
+            content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
         <meta name="google-site-verification" content="g4QLPfsh6CFOQSjBhsdbUlC_of7da9t4CHLdCWdCSfA" />
         <!--<meta property="og:url" content="https://www.trionova.in" />-->
         @push('head')
@@ -52,7 +52,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="col-md-8 text-center">
                     <h1 class="display-4 mb-4">Thank You!</h1>
                     <p class="lead mb-3">
-                        We appreciate your interest in Trionova Technology.<br>
+                        We appreciate your interest in Trionova Innovations.<br>
                         Your message has been received and our team will get back to you soon.
                     </p>
                     <p>

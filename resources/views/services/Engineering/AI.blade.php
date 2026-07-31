@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'AI Development Company in Chennai | Custom AI & Machine Learning Solutions')
+@section('title', 'AI Development Company in Chennai | Trionova Innovations')
 @section('meta')
     <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -10,7 +10,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="author" content="Trionova Technologies">
+    <meta name="author" content="Trionova Innovations" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Trionova is a top AI development company in Chennai offering custom AI 
@@ -47,10 +47,10 @@ Trionova">
     <meta name="twitter:url" content="{{ url()->current() }}">
 
     <!-- Schema Block 1: Organization -->
-    <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "Organization", "name": "Trionova Technologies", "url": "https://trionova.in", "logo": "https://trionova.in/images/trionova/Logo-blue.png", "description": "Top AI development company in Chennai offering custom AI solutions, Gen AI, ML, NLP development, and AI agent development for enterprises across India.", "address": { "@type": "PostalAddress", "streetAddress": "128, 2nd Floor, Second Street, Shanthi Nagar, Chromepet", "addressLocality": "Chennai", "addressRegion": "Tamil Nadu", "postalCode": "600044", "addressCountry": "IN" }, "telephone": "+919442132694", "email": "info@trionova.in", "sameAs": [ "https://www.facebook.com/trionovatechnologies/", "https://www.linkedin.com/company/trionova-technologies-private-limited/", "https://x.com/TrionovaTech", "https://www.instagram.com/trionova_technologies/" ] } </script>
+    <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "Organization", "name": "Trionova Innovations", "url": "https://trionova.in", "logo": "https://trionova.in/images/trionova/Logo-blue.png", "description": "Top AI development company in Chennai offering custom AI solutions, Gen AI, ML, NLP development, and AI agent development for enterprises across India.", "address": { "@type": "PostalAddress", "streetAddress": "128, 2nd Floor, Second Street, Shanthi Nagar, Chromepet", "addressLocality": "Chennai", "addressRegion": "Tamil Nadu", "postalCode": "600044", "addressCountry": "IN" }, "telephone": "+919442132694", "email": "info@trionova.in", "sameAs": [ "https://www.facebook.com/trionovatechnologies/", "https://www.linkedin.com/company/trionova-technologies-private-limited/", "https://x.com/TrionovaTech", "https://www.instagram.com/trionova_technologies/" ] } </script>
 
     <!-- Schema Block 2: LocalBusiness — helps "near me" keyword rank -->
-    <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "LocalBusiness", "name": "Trionova Technologies – AI Development Company in Chennai", "image": "https://trionova.in/images/AI-Development/Leading-Artificial-Intelligence-Development-Company.webp", "url": "https://trionova.in/AI", "telephone": "+919442132694", "email": "info@trionova.in", "priceRange": "$$", "address": { "@type": "PostalAddress", "streetAddress": "128, 2nd Floor, Second Street, Shanthi Nagar, Chromepet", "addressLocality": "Chennai", "addressRegion": "Tamil Nadu", "postalCode": "600044", "addressCountry": "IN" }, "geo": { "@type": "GeoCoordinates", "latitude": 12.9516, "longitude": 80.1462 }, "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" } } </script>
+    <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "LocalBusiness", "name": "Trionova Innovations – AI Development Company in Chennai", "image": "https://trionova.in/images/AI-Development/Leading-Artificial-Intelligence-Development-Company.webp", "url": "https://trionova.in/AI", "telephone": "+919442132694",("Monday","Tuesday","Wednesday","Thursday","Friday"],("09:00",("18:00" } } </script>
 
 
     <script type="application/ld+json">
@@ -60,10 +60,10 @@ Trionova">
   {
    "@type":"Service",
    "name":"Artificial Intelligence Development Company in Chennai",
-   "description":"Trionova Technology provides AI development services including machine learning solutions, predictive analytics, automation, and intelligent business applications.",
+   "description":"Trionova Innovations provides AI development services including machine learning solutions, predictive analytics, automation, and intelligent business applications.",
    "provider":{
      "@type":"Organization",
-     "name":"Trionova Technology",
+     "name":"Trionova Innovations",
      "url":"https://trionova.in"
    },
    "areaServed":{
@@ -77,7 +77,7 @@ Trionova">
   "description": "Custom AI and ML solutions including predictive analytics, NLP, computer vision, and intelligent automation for enterprises.",
   "provider": {
     "@type": "Organization",
-    "name": "Trionova Technologies",
+    "name": "Trionova Innovations",
     "url": "https://trionova.in"
   },
   "offers": {
@@ -356,14 +356,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <!--    growth compared to those relying on traditional methods. By aligning operations with evolving market-->
                 <!--    trends,-->
                 <!--    Artificial Intelligence empowers organizations to make smarter, data-driven decisions. </p>-->
-                <!--<p>At Trionova Technologies, we help enterprises embrace innovation and gain a competitive edge through-->
+                <!--<p>At Trionova Innovations, we help enterprises embrace innovation and gain a competitive edge through-->
                 <!--    cutting-edge AI development services. From automation to personalization, our solutions enable-->
                 <!--    businesses to-->
                 <!--    scale efficiently, optimize resources, and enhance customer experiences. </p>-->
 
                 <p>
                     Artificial Intelligence enables organizations to analyze data intelligently, automate operations, and
-                    respond faster to market changes. As one of the top AI companies in Chennai, Trionova Technologies
+                    respond faster to market changes. As one of the top AI companies in Chennai, Trionova Innovations
                     designs and implements custom AI solution development tailored to enterprise needs. Our AI/ML
                     development services help businesses scale efficiently, optimize resources, and strengthen competitive
                     positioning — making us the preferred AI service provider in Chennai and a trusted AI development firm
@@ -390,7 +390,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="about-img">
                 <img src="{{ asset('images/AI-Development/Leading-Artificial-Intelligence-Development-Company.webp') }}"
-                    alt="Leading AI development company in Chennai — Trionova Technologies">
+                    alt="Leading AI development company in Chennai — Trionova Innovations">
             </div>
         </div>
 
@@ -407,7 +407,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             </span>— Leading AI Development Agency in Chennai</h2>
 
                         <p class="text-white">
-                            At Trionova Technology, we deliver scalable AI solutions built around your business goals. As a
+                            At Trionova Innovations, we deliver scalable AI solutions built around your business goals. As a
                             trusted custom AI solution development company and AI development agency in Chennai, our
                             expertise helps Indian enterprises automate processes, improve efficiency, and gain measurable
                             competitive advantage through intelligent technology.
@@ -639,12 +639,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             Tailored <span class="gradient-text"> AI Solutions for Every Industry </span> — From the Top AI
                             Companies in Chennai
                         </h2>
-                        <!--<p>At Trionova Technology, we design AI capabilities customized to your industry and business-->
+                        <!--<p>At Trionova Innovations, we design AI capabilities customized to your industry and business-->
                         <!--    vision. Our focus is on enhancing customer experiences, streamlining operations, and integrating-->
                         <!--    technology seamlessly for maximum impact. No matter your sector, we work hand-in-hand with your-->
                         <!--    teams to deliver solutions that drive measurable results. </p>-->
 
-                        <p>At Trionova Technology, we develop AI solutions aligned with your industry requirements and
+                        <p>At Trionova Innovations, we develop AI solutions aligned with your industry requirements and
                             vision. Our focus is on improving customer experiences, streamlining operations, and integrating
                             technology seamlessly into your processes. No matter your sector, we work hand-in-hand with your
                             teams to deliver solutions that drive measurable results.</p>
@@ -1149,7 +1149,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="text-center sticky-content">
 
                         <!--<p class="text-white">-->
-                        <!--    At Trionova Technologies, compliance isn’t an afterthought — it’s the foundation of every AI-->
+                        <!--    At Trionova Innovations, compliance isn’t an afterthought — it’s the foundation of every AI-->
                         <!--    product we build. Our AI applications and platforms are engineered to meet strict global-->
                         <!--    security, privacy, and quality standards, ensuring trust, transparency, and long-term-->
                         <!--    performance.-->
@@ -1159,7 +1159,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <!--    scalable, and compliant with industry best practices. </p>-->
 
                         <p class="text-white">
-                            At Trionova Technologies, compliance is built into every AI system we develop. Our solutions are
+                            At Trionova Innovations, compliance is built into every AI system we develop. Our solutions are
                             engineered to meet global security, privacy, and quality standards, ensuring transparency,
                             reliability, and long-term performance.
                         </p>
@@ -1454,7 +1454,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </h2>
 
 
-                <p class="modern-step-desc">At Trionova Technologies, we transform ambitious ideas into practical,
+                <p class="modern-step-desc">At Trionova Innovations, we transform ambitious ideas into practical,
                     high-impact AI solutions. As one of the most trusted AI companies in Chennai, our team builds custom AI
                     strategies aligned with your business objectives, helping you solve complex challenges and achieve
                     sustainable growth. Whether you are searching for AI service providers in Chennai or need an AI service

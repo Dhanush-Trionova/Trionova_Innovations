@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'Top Software Development & IT Consulting in Toronto | Trionova Technology')
+@section('title', 'Top Software Development & IT Consulting in Toronto | Trionova Innovations')
 
 <head>
     <!-- Google Tag Manager -->
@@ -190,7 +190,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                                     alt=""> --}}
                                                 The app was
                                                 successfully delivered and significantly enhanced the experience for the
-                                                organization's members. Trionova Technology effectively managed the project,
+                                                organization's members. Trionova Innovations effectively managed the project,
                                                 maintaining close communication with the company to provide regular updates
                                                 on progress. Their flexibility throughout the process was also
                                                 commendable.</span>

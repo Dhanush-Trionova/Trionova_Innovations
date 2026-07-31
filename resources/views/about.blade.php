@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'About Trionova Technology - Top IT Solutions Company')
+@section('title', 'About Trionova Innovations - Top IT Solutions Company')
 
    
 
@@ -13,18 +13,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-5JZ9G2GT');</script>
 <!-- End Google Tag Manager -->
 
-        <!--<title>About Trionova Technology - Top IT Solutions Company</title>-->
+        <!--<title>About Trionova Innovations - Top IT Solutions Company</title>-->
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description"
-            content="About Trionova Technology – delivering reliable software, mobile app, cloud, and AI solutions with innovation, expertise, and business excellence.">
+            content="About Trionova Innovations – delivering reliable software, mobile app, cloud, and AI solutions with innovation, expertise, and business excellence.">
         <!--<link rel="canonical" href="https://www.trionova.in" />-->
         <meta property="og:title"
-            content="Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions" />
+            content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
         <meta property="og:description"
-            content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
+            content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
         <!--<meta property="og:url" content="https://www.trionova.in" />-->
         <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
@@ -88,9 +88,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <span
                             class="bg-solitude-blue text-uppercase fs-13 ps-25px pe-25px alt-font fw-600 text-light-red lh-40 sm-lh-55 border-radius-30px d-inline-block mb-25px">ABOUT
                             US</span>
-                        <h3 class="alt-font text-dark-gray fw-600 ls-minus-1px mb-20px sm-w-85 xs-w-100 mx-auto">We're a
-                            creative digital agency.</h3>
-                        <p>At Trionova Technology, we are a dynamic IT solutions provider specializing in a wide range of
+                        <h3 class="alt-font text-dark-gray fw-600 ls-minus-1px mb-20px sm-w-85 xs-w-100 mx-auto">We're a creative digital agency.</h3>
+                        <p>At Trionova Innovations, we are a dynamic IT solutions provider specializing in a wide range of
                             services that help businesses thrive in today’s fast-paced digital landscape. With a team of
                             highly skilled professionals and a passion for innovation, we deliver cutting-edge solutions
                             tailored to your unique business needs.</p>
@@ -104,13 +103,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col-xl-6 col-lg-6 offset-xl-1 position-relative">
                         <div class="text-end w-80 md-w-75 ms-auto" data-animation-delay="500" data-shadow-animation="true"
                             data-bottom-top="transform: translateY(50px)" data-top-bottom="transform: translateY(-50px)">
-                            <img src="{{ asset('images/images/CloudServices-abt.webp') }}" alt="Cloud services team at work"
+                            <img src="{{ asset('images/about-us/about/about-us-img1.webp') }}" alt="Cloud services team at work"
                                 class="border-radius-5px">
                         </div>
                         <div class="w-60 md-w-50 xs-w-55 overflow-hidden position-absolute left-15px bottom-minus-50px"
                             data-shadow-animation="true" data-animation-delay="500"
                             data-bottom-top="transform: translateY(-50px)" data-top-bottom="transform: translateY(50px)">
-                            <img src="{{ asset('images/images/MobileAppDevelopment01.webp') }}" alt="Mobile app development"
+                            <img src="{{ asset('images/about-us/about/about-us-img2.webp') }}" alt="Mobile app development"
                                 class="border-radius-5px box-shadow-quadruple-large" />
                         </div>
                     </div>
@@ -126,7 +125,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="row align-items-center">
                     {{-- <div class="col-lg-6 md-mb-50px sm-mb-30px">
                         <figure class="position-relative mb-0 overflow-hidden">
-                            <img src="images/about.jpg" class="w-100" alt="About Trionova Technology">
+                            <img src="images/about.jpg" class="w-100" alt="About Trionova Innovations">
 
                         </figure>
                     </div>
@@ -134,7 +133,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">We're a creative digital
                             agency.</h2>
-                        <p class="w-85 sm-w-100">At Trionova Technology, we are a dynamic IT solutions provider specializing
+                        <p class="w-85 sm-w-100">At Trionova Innovations, we are a dynamic IT solutions provider specializing
                             in a wide range of services that help businesses thrive in today’s fast-paced digital landscape.
                             With a team of highly skilled professionals and a passion for innovation, we deliver
                             cutting-edge solutions tailored to your unique business needs.</p>
@@ -148,19 +147,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                     </div> --}}
                     <div class="col-lg-12 mt-3">
-                        <p>Trionova Technology is a forward-thinking technology solutions provider dedicated to empowering
+                        <p>Trionova Innovations is a forward-thinking technology solutions provider dedicated to empowering
                             businesses through innovation and digital transformation. With a team of skilled experts, we
                             offer a broad spectrum of services including software development, mobile app development, cloud
                             solutions, AI integration, data science, UI/UX design, and digital marketing strategies. Our
                             goal is to help businesses stay competitive and achieve sustainable growth by harnessing the
                             latest technological advancements.</p>
                         <p>We also offer specialized courses, aimed at equipping students with the cutting-edge skills
-                            necessary for success in the rapidly evolving tech landscape. At Trionova Technology, we believe
+                            necessary for success in the rapidly evolving tech landscape. At Trionova Innovations, we believe
                             in building lasting partnerships, providing unparalleled support, and delivering solutions that
                             drive results.</p>
                         <p>Through our deep industry knowledge and customer-focused approach, we ensure that every project,
                             whether for a business or a learner, is executed with excellence. Whether you're a growing
-                            startup or an established enterprise, Trionova Technology is here to elevate your brand and your
+                            startup or an established enterprise, Trionova Innovations is here to elevate your brand and your
                             business to new heights.</p>
                     </div>
                 </div>
@@ -183,7 +182,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col mb-30px">
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-6px overflow-hidden">
                             <div class="position-relative">
-                                <a href="{{ url('/software-development') }}"><img src="images/images/software.jpg"
+                                <a href="{{ url('/software-development') }}"><img src="images/about-us/expertise/software-development.webp"
                                         alt="Software development service"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">Business
@@ -205,7 +204,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col mb-30px">
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-6px overflow-hidden">
                             <div class="position-relative">
-                                <a href="{{ url('/mobile-app-company-in-chennai') }}"><img src="images/images/mobileapp.jpeg"
+                                <a href="{{ url('/mobile-app-company-in-chennai') }}"><img src="images/about-us/expertise/Mobile-app-development.webp"
                                         alt="Mobile app development service" style="max-height: 305px; width: 100%;"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">Business
@@ -227,7 +226,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col mb-30px">
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-6px overflow-hidden">
                             <div class="position-relative">
-                                <a href="{{ url('/consulting') }}"><img src="images/images/consulting.jpg"
+                                <a href="{{ url('/consulting') }}"><img src="images/about-us/expertise/Consulting-and-support.webp"
                                         alt="Consulting and support service"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">Business
@@ -251,7 +250,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-4px overflow-hidden">
                             <div class="position-relative">
                                 <a href="{{ url('/cloud-service') }}"><img
-                                        src="images/images/CloudServices.jpg" alt="Cloud services"></a>
+                                        src="images/about-us/expertise/Cloud-services.webp" alt="Cloud services"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">Engineering</a>
                             </div>
@@ -270,7 +269,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col mb-30px">
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-6px overflow-hidden">
                             <div class="position-relative">
-                                <a  href="{{ url('/AI') }}"><img src="images/images/AI.jpg"
+                                <a  href="{{ url('/AI') }}"><img src="images/about-us/expertise/AI-and-data-science.webp"
                                         alt="AI and data science service"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">analytics</a>
@@ -293,7 +292,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col mb-30px">
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-6px overflow-hidden">
                             <div class="position-relative">
-                                <a  href="{{ url('/ui-ux-design') }}"><img src="images/images/UIdesigning.jpg"
+                                <a  href="{{ url('/ui-ux-design') }}"><img src="images/about-us/expertise/UI-UX.webp"
                                         alt="UI/UX designing service"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">Digital
@@ -315,7 +314,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-6px overflow-hidden">
                             <div class="position-relative">
                                 <a href="{{ url('/Web-Development') }}"><img
-                                        src="images/images/WebsiteDevelopment.jpg" alt="Website development service"></a>
+                                        src="images/about-us/expertise/website-development.webp" alt="Website development service"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">Digital
                                     Marketing</a>
@@ -335,7 +334,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col mb-30px">
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-6px overflow-hidden">
                             <div class="position-relative">
-                                <a href="{{ url('/seo-sem-company-in-chennai') }}"><img src="images/images/SEO.jpg"
+                                <a href="{{ url('/seo-sem-company-in-chennai') }}"><img src="images/about-us/expertise/SEO-and-SMM.webp"
                                         alt="SEO and SEM service"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">Digital
@@ -358,7 +357,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="services-box-style-03 last-paragraph-no-margin border-radius-6px overflow-hidden">
                             <div class="position-relative">
                                 <a href="{{ url('/google-services') }}"><img
-                                        src="images/images/GoogleServices.jpg" alt="Google services"></a>
+                                        src="images/about-us/expertise/Google-services.webp" alt="Google services"></a>
                                 <a href="#"
                                     class="btn btn-very-small btn-rounded btn-dark-gray text-white btn-box-shadow ps-15px pe-15px pt-5px pb-5px lh-16 position-absolute right-30px top-30px text-uppercase">Digital
                                     Marketing</a>
@@ -390,7 +389,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="row align-items-center">
                     <div class="col-lg-6 md-mb-50px sm-mb-30px">
                         <figure class="position-relative mb-0 overflow-hidden">
-                            <img src="images/about.jpg" class="w-100" alt="About Trionova Technology">
+                            <img src="images/about.jpg" class="w-100" alt="About Trionova Innovations">
 
                         </figure>
                     </div>
@@ -523,7 +522,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div class="service-cta">
                                 <div class="text-content">
                                      <h5 class="h5-title why-choose-title">Why Choose Us?</h5> 
-                                    <p class="p-text">At Trionova Technology, our mission is to help businesses grow through the power of technology. Whether it’s developing the next breakthrough application, designing a user-friendly website, or offering expert courses to develop future tech leaders, we are your trusted partner in innovation.</p>
+                                    <p class="p-text">At Trionova Innovations, our mission is to help businesses grow through the power of technology. Whether it’s developing the next breakthrough application, designing a user-friendly website, or offering expert courses to develop future tech leaders, we are your trusted partner in innovation.</p>
                                 <p class="p-text">Contact us today to learn how we can help your business achieve greater success.</p>
                                 </div>
                                 
@@ -635,7 +634,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 class="bg-solitude-blue text-uppercase fs-13 ps-25px pe-25px alt-font fw-600 text-light-red lh-40 sm-lh-55 border-radius-30px d-inline-block mb-25px">
                                 At Trionova </span>
                             <h2 class="fw-800 text-dark-gray ls-minus-2px">Why Choose Us?</h2>
-                            <p class="mb-10px">At Trionova Technology, our mission is to help businesses grow through the
+                            <p class="mb-10px">At Trionova Innovations, our mission is to help businesses grow through the
                                 power of technology. Whether it’s developing the next breakthrough application, designing a
                                 user-friendly website, or offering expert courses to develop future tech leaders, we are
                                 your trusted partner in innovation.</p>
@@ -657,7 +656,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                                     class="feature-box bg-white text-start hover-box dark-hover border-radius-6px p-15 xl-p-12 box-shadow-medium">
                                                     <div
                                                         class="feature-box-icon feature-box-icon-rounded w-110px h-110px bg-light-turquoise-blue rounded-circle mb-20px">
-                                                        <img src="{{asset('images/about-us/expertise.png')}}" class="w-50px"
+                                                        <img src="{{asset('images/about-us/expertise.webp')}}" class="w-50px"
                                                             alt="Expertise and innovation icon">
                                                     </div>
                                                     <div class="feature-box-content">
@@ -682,7 +681,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                                     class="feature-box bg-white text-start hover-box dark-hover border-radius-6px p-15 xl-p-12 box-shadow-medium">
                                                     <div
                                                         class="feature-box-icon feature-box-icon-rounded w-110px h-110px bg-light-turquoise-blue rounded-circle mb-20px">
-                                                        <img src="{{asset('images/about-us/solution.png')}}" class="w-50px"
+                                                        <img src="{{asset('images/about-us/solution.webp')}}" class="w-50px"
                                                             alt="Tailored solutions icon">
                                                     </div>
                                                     <div class="feature-box-content">
@@ -707,7 +706,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                                     class="feature-box bg-white text-start hover-box dark-hover border-radius-6px p-15 xl-p-12 box-shadow-medium">
                                                     <div
                                                         class="feature-box-icon feature-box-icon-rounded w-110px h-110px bg-light-turquoise-blue rounded-circle mb-20px">
-                                                        <img src="{{asset('images/about-us/message.png')}}" class="w-50px"
+                                                        <img src="{{asset('images/about-us/message.webp')}}" class="w-50px"
                                                             alt="Comprehensive support icon">
                                                     </div>
                                                     <div class="feature-box-content">
@@ -733,7 +732,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                                     class="feature-box bg-white text-start hover-box dark-hover border-radius-6px p-15 xl-p-12 box-shadow-medium">
                                                     <div
                                                         class="feature-box-icon feature-box-icon-rounded w-110px h-110px bg-light-turquoise-blue rounded-circle mb-20px">
-                                                        <img src="{{asset('images/about-us/global-network.png')}}" class="w-50px"
+                                                        <img src="{{asset('images/about-us/global-network.webp')}}" class="w-50px"
                                                             alt="Global reach icon">
                                                     </div>
                                                     <div class="feature-box-content">
@@ -769,7 +768,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col-lg-5 md-mb-20px sm-mb-0 appear anime-child anime-complete"
                         data-anime="{ &quot;el&quot;: &quot;childs&quot;, &quot;translateY&quot;: [15, 0], &quot;opacity&quot;: [0,1], &quot;duration&quot;: 600, &quot;delay&quot;: 0, &quot;staggervalue&quot;: 300, &quot;easing&quot;: &quot;easeOutQuad&quot; }">
                         <h3 class="text-dark-gray fw-600 ls-minus-2px alt-font" style="">Why Choose Us?</h3>
-                        <p>At Trionova Technology, our mission is to help businesses grow through the power of technology.
+                        <p>At Trionova Innovations, our mission is to help businesses grow through the power of technology.
                             Whether it’s developing the next breakthrough application, designing a user-friendly website, or
                             offering expert courses to develop future tech leaders, we are your trusted partner in
                             innovation.</p>

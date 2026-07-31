@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'Best Software Development Company - Trionova Technology')
+@section('title', 'Best Software Development Company - Trionova Innovations')
 @section('content')
 
     <head>

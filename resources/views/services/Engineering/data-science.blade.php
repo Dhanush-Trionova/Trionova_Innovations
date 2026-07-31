@@ -15,17 +15,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-5JZ9G2GT');</script>
 <!-- End Google Tag Manager -->
 
-        {{-- <title>Data Engineering Services &amp; Solutions and Consulting Company | Trionova Technology</title> --}}
+        {{-- <title>Data Engineering Services &amp; Solutions and Consulting Company | Trionova Innovations</title> --}}
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description"
-            content="Trionova Technology, the No.1 data engineering company, provides expert consulting services and solutions to unlock valuable data insights for your business success.">
+            content="Trionova Innovations, the No.1 data engineering company, provides expert consulting services and solutions to unlock valuable data insights for your business success.">
         <!--<link rel="canonical" href="https://www.trionova.in" />-->
         <meta property="og:title" content="Trionova | Data Engineering & Consulting Services " />
         <meta property="og:description"
-            content="Trionova Technology, the leading data engineering company, offers expert consulting services and innovative solutions to help businesses unlock valuable data insights and drive success." />
+            content="Trionova Innovations, the leading data engineering company, offers expert consulting services and innovative solutions to help businesses unlock valuable data insights and drive success." />
         <!--<meta property="og:url" content="https://www.trionova.in/DataScience.html" />-->
         <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
@@ -81,7 +81,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     <div class="col process-step-style-07 position-relative md-mb-30px">
                                         <div class="process-step-item d-flex align-items-center">
                                                                                         <div class="process-content ps-20px last-paragraph-no-margin">
-                                                <span class="d-block fw-600 text-white fs-18">At Trionova Technology, we provide forward-thinking data engineering services, equipping enterprises to not only withstand but thrive in the face of disruption.</span>
+                                                <span class="d-block fw-600 text-white fs-18">At Trionova Innovations, we provide forward-thinking data engineering services, equipping enterprises to not only withstand but thrive in the face of disruption.</span>
                                                  </div>
                                         </div> 
                                     </div>
@@ -116,7 +116,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             complexity of data generated daily can become overwhelming. Organizations stuck with outdated
                             data strategies and architectures find it increasingly difficult to harness this wealth of
                             information, hindering their ability to stay ahead in an ever-evolving marketplace.</p>
-                        <p>Trionova Technology tackles these issues head-on by employing a cutting-edge, holistic
+                        <p>Trionova Innovations tackles these issues head-on by employing a cutting-edge, holistic
                             methodology that fosters comprehensive growth. Our data engineering professionals partner with
                             you to determine the pivotal objectives of your digital and business initiatives. This
                             collaborative approach ensures the creation and implementation of data infrastructures that
@@ -136,7 +136,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">Driving Data-Driven
                             Transformation Worldwide</h2>
-                        <p>For over 20 years, Trionova Technology has empowered businesses globally to transition into
+                        <p>For over 20 years, Trionova Innovations has empowered businesses globally to transition into
                             data-centric enterprises. Our seasoned experts have been pivotal in reshaping industries, and
                             consistently developing robust, secure, and accessible data frameworks. By leveraging our
                             expertise, businesses not only modernize their infrastructure but also gain a competitive edge,
@@ -170,7 +170,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <h5 class="text-dark-gray fw-600 alt-font highlight-separator-small">Unleash the Potential of Your
                             Data with Our Tailored Data Engineering Solutions</h5>
                         <p>In the modern era, where data reigns supreme, success hinges on the mastery of turning
-                            information into impactful insights. Trionova Technology specialized data engineering offerings
+                            information into impactful insights. Trionova Innovations specialized data engineering offerings
                             are crafted to achieve precisely that—morphing raw data into strategic insights and substantial
                             business advantages.</p>
                     </div>
@@ -254,7 +254,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <h2 class="d-inline-flex text-dark-gray fw-700 ls-minus-2px mb-25 alt-font">
                                 Ignite Your Business’s Data Transformation</h2>
                             <p class="text-dark-gray  sm-mb-10 fw-500 w-90 fs-17 lh-28">Our data engineering process is
-                                fueled by more than 20 years of expertise and business insight. Trionova Technology seasoned
+                                fueled by more than 20 years of expertise and business insight. Trionova Innovations seasoned
                                 team excels at creating bespoke data strategies and implementing them in complex,
                                 ever-changing business landscapes—ensuring that you maximize the value your data offers.</p>
 
@@ -275,7 +275,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <h5 class="text-dark-gray fw-600 alt-font highlight-separator-small">Igniting the Data Revolution
                             for Your Enterprise</h5>
                         <p>
-                            With Several of expertise, Trionova technology infuses seasoned business acumen into its data
+                            With Several of expertise, Trionova Innovations infuses seasoned business acumen into its data
                             engineering methodology. Our specialized team is adept at crafting bespoke data strategies and
                             deploying them in intricate corporate environments, ensuring that our clients maximize the
                             latent power of their data.</p>
@@ -737,7 +737,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                             class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                             <span class="fw-800 text-dark-gray">Website Development</span>
                                             <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website
-                                                designed by Trionova Technology has exceeded my expectations! It's visually
+                                                designed by Trionova Innovations has exceeded my expectations! It's visually
                                                 stunning, user-friendly, and optimized for search engines. Our online sales
                                                 have skyrocketed since the launch. The team was professional and responsive
                                                 throughout the entire process.</span>

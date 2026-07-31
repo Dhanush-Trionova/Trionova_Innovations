@@ -239,7 +239,7 @@
                 $container().style.display = "none";
                 if (history.length === 0) {
                     _addBot(
-                        "Hello! 👋 Welcome to <strong>Trionova Technologies</strong>.<br>How can I help you today? Whether it's mobile apps, web development, AI solutions or anything else — I'm here for you."
+                        "Hello! 👋 Welcome to <strong>Trionova Innovations</strong>.<br>How can I help you today? Whether it's mobile apps, web development, AI solutions or anything else — I'm here for you."
                     );
                     _showSugg(INITIAL_SUGGESTIONS);
                 }

@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Best Software Development Company - Trionova Technology')
+@section('title', 'Best Software Development Company - Trionova Innovations')
 
 @section('meta')
 
@@ -25,7 +25,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 
 
-    <title>Best Software Development Company - Trionova Technology</title>
+    <title>Best Software Development Company - Trionova Innovations</title>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="author" content="ThemeZaa">
@@ -34,9 +34,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         content="Innovative software development solutions tailored to your business. Scalable, efficient software to drive growth and success in the digital age.">
     <!--<link rel="canonical" href="https://www.trionova.in" />-->
     <meta property="og:title"
-        content="Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions" />
+        content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
     <meta property="og:description"
-        content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
+        content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
     <!--<meta property="og:url" content="https://www.trionova.in" />-->
     <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
     <meta property="og:image:width" content="1200" />

@@ -84,7 +84,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <!-- ===== LEFT: copy + CTA + rating ===== -->
             <div class="tn-hero-left">
-                <p class="tn-eyebrow">Trionova Technologies</p>
+                <p class="tn-eyebrow">Trionova Innovations</p>
                 <h1 class="tn-title" data-reveal>
                     <span class="tn-line"><span class="w">Mobile</span> <span class="w">App</span> <span class="w">Development</span></span>
                     <span class="tn-line tn-grad"><span class="w">Company</span> <span class="w">in</span> <span class="w">Chennai</span></span>
@@ -603,7 +603,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="mc-testimonial-owl owl-carousel mc-reveal d1">
                 <div class="mc-quote">
                     <div class="mc-logo-tag">Dots</div>
-                    <p>&ldquo;Trionova Technologies delivered an exceptional mobile app that perfectly aligned with our business needs. Their team demonstrated strong technical expertise, clear communication, and a commitment to quality.&rdquo;</p>
+                    <p>&ldquo;Trionova Innovations delivered an exceptional mobile app that perfectly aligned with our business needs. Their team demonstrated strong technical expertise, clear communication, and a commitment to quality.&rdquo;</p>
                     <div class="by">
                         <div class="av"><img src="{{ asset('images/mobile-app-chennai/clients/Dots.webp') }}" alt="Dots"></div>
                         <div>
@@ -625,7 +625,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="mc-quote">
                     <div class="mc-logo-tag">Capsovision</div>
-                    <p>&ldquo;Trionova Technologies created a modern and highly functional website for us. Their understanding of UI/UX and business requirements was impressive. The website not only looks great but also performs seamlessly.&rdquo;</p>
+                    <p>&ldquo;Trionova Innovations created a modern and highly functional website for us. Their understanding of UI/UX and business requirements was impressive. The website not only looks great but also performs seamlessly.&rdquo;</p>
                     <div class="by">
                         <div class="av"><img src="{{ asset('images/mobile-app-chennai/clients/Capsovision.webp') }}" alt="Capsovision"></div>
                         <div>
@@ -647,7 +647,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="mc-quote">
                     <div class="mc-logo-tag">Abhi SK Hospital</div>
-                    <p>&ldquo;Trionova Technologies developed a highly efficient and secure AI-powered system for our hospital. It streamlined our workflow, reduced manual effort, and improved patient management. We are extremely satisfied with their work.&rdquo;</p>
+                    <p>&ldquo;Trionova Innovations developed a highly efficient and secure AI-powered system for our hospital. It streamlined our workflow, reduced manual effort, and improved patient management. We are extremely satisfied with their work.&rdquo;</p>
                     <div class="by">
                         <div class="av"><img src="{{ asset('images/mobile-app-chennai/clients/ABHI-SK-HOSPITAL.webp') }}" alt="Abhi SK Hospital"></div>
                         <div>
@@ -680,7 +680,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="mc-quote">
                     <div class="mc-logo-tag">Nova Cosmetic</div>
-                    <p>&ldquo;Trionova Technologies provided end-to-end digital solutions for our business. From mobile apps to web platforms, everything was delivered with precision and quality. Their expertise has helped us scale efficiently.&rdquo;</p>
+                    <p>&ldquo;Trionova Innovations provided end-to-end digital solutions for our business. From mobile apps to web platforms, everything was delivered with precision and quality. Their expertise has helped us scale efficiently.&rdquo;</p>
                     <div class="by">
                         <div class="av"><img src="{{ asset('images/mobile-app-chennai/clients/Nova-Cosmetic.webp') }}" alt="Nova Cosmetic"></div>
                         <div>
@@ -702,7 +702,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="mc-quote">
                     <div class="mc-logo-tag">Mirakle</div>
-                    <p>&ldquo;Trionova Technologies exceeded our expectations with their comprehensive development services. Their innovative approach and dedication to quality helped us achieve our digital transformation goals successfully.&rdquo;</p>
+                    <p>&ldquo;Trionova Innovations exceeded our expectations with their comprehensive development services. Their innovative approach and dedication to quality helped us achieve our digital transformation goals successfully.&rdquo;</p>
                     <div class="by">
                         <div class="av"><img src="{{ asset('images/mobile-app-chennai/clients/Mirakle.webp') }}" alt="Mirakle"></div>
                         <div>

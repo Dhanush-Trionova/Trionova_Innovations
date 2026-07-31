@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'Product Development Services | Trionova Technology')
+@section('title', 'Product Development Services | Trionova Innovations')
 @section('content')
 
 
@@ -23,15 +23,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('config', 'G-244KHB99SM');
 </script>
 
-        {{-- <title> Product Development Services | Trionova Technology</title> --}}
+        {{-- <title> Product Development Services | Trionova Innovations</title> --}}
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-        <meta name="description" content="Transform your business with Trionova Technology's tailored Product solutions. Build custom platforms aligned with your goals and unlock growth. Contact us to get started today!">
+        <meta name="description" content="Transform your business with Trionova Innovations's tailored Product solutions. Build custom platforms aligned with your goals and unlock growth. Contact us to get started today!">
         <!--<link rel="canonical" href="https://www.trionova.in"/>-->
-        <meta property="og:title" content="Product Development Company in Chennai | Trionova Technology " />
-        <meta property="og:description" content="Transform your business with Trionova Technology’s custom product solutions. Design and build platforms tailored to your unique goals and accelerate growth. Contact us today to begin your journey!" />
+        <meta property="og:title" content="Product Development Company in Chennai | Trionova Innovations " />
+        <meta property="og:description" content="Transform your business with Trionova Innovations’s custom product solutions. Design and build platforms tailored to your unique goals and accelerate growth. Contact us today to begin your journey!" />
         <!--<meta property="og:url" content="https://www.trionova.in/ProductDevelopment.html" />-->
         <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
@@ -93,8 +93,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="row align-items-center">
                     <div class="col-xl-6 col-lg-6 text-center text-md-start" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">Why to Choose Trionova?</h2>
-                            <p>At Trionova Technology, we distinguish ourselves as seasoned architects in platform development, drawing upon over two decades of relentless dedication to digital mastery. Our long-standing market presence underscores a steadfast commitment to crafting scalable, cutting-edge platform solutions that fortify businesses.</p>
-                            <p>Opting for Trionova Technology is a decision to align with a partner enriched by extensive experience, driven by a commitment to excellence, and propelled by a tireless quest for success. We harness our profound industry insight to streamline processes, boost collaboration, and propel enduring growth for your enterprise. Place your trust in our proficiency to provide bespoke platform solutions that not only satisfy your present requirements but strategically position your business for future prosperity.</p>
+                            <p>At Trionova Innovations, we distinguish ourselves as seasoned architects in platform development, drawing upon over two decades of relentless dedication to digital mastery. Our long-standing market presence underscores a steadfast commitment to crafting scalable, cutting-edge platform solutions that fortify businesses.</p>
+                            <p>Opting for Trionova Innovations is a decision to align with a partner enriched by extensive experience, driven by a commitment to excellence, and propelled by a tireless quest for success. We harness our profound industry insight to streamline processes, boost collaboration, and propel enduring growth for your enterprise. Place your trust in our proficiency to provide bespoke platform solutions that not only satisfy your present requirements but strategically position your business for future prosperity.</p>
                    
 
                     </div>
@@ -494,7 +494,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Website Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Technology has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Innovations has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sarah K. | Founder of Fashion Forward</span>
                                         </div>
                                     </div>
@@ -514,7 +514,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Mobile App Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Technology took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Innovations took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sophia M. | Owner of FitTrack App</span>
                                         </div>
                                     </div>

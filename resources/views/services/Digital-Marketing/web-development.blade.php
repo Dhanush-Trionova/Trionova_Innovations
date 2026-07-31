@@ -15,10 +15,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="description"
         content="Professional web development services in Chennai. We design responsive, scalable, and high-performing websites tailored to your business needs.">
     <!--<link rel="canonical" href="https://www.trionova.in/Web-Development" />-->
-    <meta property="og:title" content="Trionova Technology | Best Software Development Company | Top Software Developers" />
+    <meta property="og:title" content="Trionova Innovations | Best Software Development Company | Top Software Developers" />
     <meta property="og:description"
         content="Innovative software development solutions customized to meet your business needs. Delivering scalable, efficient software designed to foster growth and success in the digital era." />
-    <meta name="keywords" content="Web Development Company Chennai, Trionova Technologies Web Development, PWAs Chennai, API Development Chennai, Secure Web Application Development, Responsive Web Design Chennai, Trionova Web Solutions, Web App Development Chennai, SME Web Development Chennai, Custom Web Apps Chennai" />
+    <meta name="keywords" content="Web Development Company Chennai, Trionova Innovations Web Development, PWAs Chennai, API Development Chennai, Secure Web Application Development, Responsive Web Design Chennai, Trionova Web Solutions, Web App Development Chennai, SME Web Development Chennai, Custom Web Apps Chennai" />
     <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
@@ -45,10 +45,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   {
    "@type":"Service",
    "name":"Web Development Company in Chennai",
-   "description":"Trionova Technology offers professional web development services including custom websites, web applications, eCommerce solutions, and scalable digital platforms.",
+   "description":"Trionova Innovations offers professional web development services including custom websites, web applications, eCommerce solutions, and scalable digital platforms.",
    "provider":{
      "@type":"Organization",
-     "name":"Trionova Technology",
+     "name":"Trionova Innovations",
      "url":"https://trionova.in"
    },
    "areaServed":{
@@ -236,7 +236,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <!--    experiences.-->
                                 <!--</div>-->
                                 <!--<div class="desc pb-15px">-->
-                                <!--    At Trionova Technology, we empower startups, SMEs, and enterprises alike with tailored-->
+                                <!--    At Trionova Innovations, we empower startups, SMEs, and enterprises alike with tailored-->
                                 <!--    web application development solutions that enhance customer engagement without draining-->
                                 <!--    resources.-->
                                 <!--</div>-->
@@ -251,7 +251,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <!--</p>-->
                                 
                                 <div class="desc pb-15px">
-                                    Trionova Technology delivers custom web application development solutions focused on performance, scalability, and seamless user experience. We build secure, responsive web applications that work efficiently across devices and platforms.
+                                    Trionova Innovations delivers custom web application development solutions focused on performance, scalability, and seamless user experience. We build secure, responsive web applications that work efficiently across devices and platforms.
                                 </div>
                                 <div class="desc pb-15px">
                                     Our progressive web app (PWA) solutions combine the flexibility of the web with app-like functionality, enabling fast performance and smooth user interaction without unnecessary complexity. As a trusted web development company in Chennai, we create reliable digital solutions tailored to your business goals.
@@ -1337,7 +1337,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             US</span>
                         <h3 class="alt-font text-dark-gray fw-600 ls-minus-1px mb-20px sm-w-85 xs-w-100 mx-auto">We're a
                             creative digital agency.</h3>
-                        <p>At Trionova Technology, we are a dynamic IT solutions provider specializing in a wide range of
+                        <p>At Trionova Innovations, we are a dynamic IT solutions provider specializing in a wide range of
                             services that help businesses thrive in today’s fast-paced digital landscape. With a team of
                             highly skilled professionals and a passion for innovation, we deliver cutting-edge solutions
                             tailored to your unique business needs.</p>
@@ -1367,7 +1367,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col-lg-5 md-mb-20px sm-mb-0 appear anime-child anime-complete"
                         data-anime="{ &quot;el&quot;: &quot;childs&quot;, &quot;translateY&quot;: [15, 0], &quot;opacity&quot;: [0,1], &quot;duration&quot;: 600, &quot;delay&quot;: 0, &quot;staggervalue&quot;: 300, &quot;easing&quot;: &quot;easeOutQuad&quot; }">
                         <h3 class="text-dark-gray fw-600 ls-minus-2px alt-font" style="">Why Choose Us?</h3>
-                        <p>At Trionova Technology, our mission is to help businesses grow through the power of technology.
+                        <p>At Trionova Innovations, our mission is to help businesses grow through the power of technology.
                             Whether it’s developing the next breakthrough application, designing a user-friendly website, or
                             offering expert courses to develop future tech leaders, we are your trusted partner in
                             innovation.</p>

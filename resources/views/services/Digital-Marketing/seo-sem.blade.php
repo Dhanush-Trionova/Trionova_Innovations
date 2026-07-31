@@ -13,13 +13,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0">
     {{-- <title>Digital Marketing Company in Chennai - Trionova </title> --}}
-    <meta name="title" content="Digital Marketing Company in Chennai - Trionova Technology">
+    <meta name="title" content="Digital Marketing Company in Chennai - Trionova Innovations">
     <meta name="description"
         content="Trionova is a leading SEO & SMM company in Chennai, offering result-driven digital marketing services to boost traffic, engagement, and business growth.">
    <meta name="keywords" content="SEO Company Chennai, SMM Services Chennai, Digital Marketing Agency Chennai, Trionova SEO Experts, Social Media Marketing Chennai, Search Engine Optimization Chennai, Best SEO SMM Company Chennai, Trionova Digital Marketing Services, SEO and Social Media Strategy Chennai, Online Marketing Agency Chennai" />  <meta name="Language" content="English">
-    <meta name="Copyright" content="Trionova Technologies">
-    <meta name="Designer" content="Trionova Technologies">
-    <meta name="Publisher" content="Trionova Technologies">
+    <meta name="Copyright" content="Trionova Innovations">
+    <meta name="Designer" content="Trionova Innovations">
+    <meta name="Publisher" content="Trionova Innovations">
     <meta name="distribution" content="Global">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <meta name="author" content="Trionova">
@@ -31,7 +31,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta property="og:type" content="website">
     <meta property="og:title" content="SEO Company in Chennai | Rank First in searches; Grow Organic Traffic">
     <meta property="og:description"
-        content="Trionova Technologies is top SEO company in Chennai. We offer personalized and proven solutions to help businesses rank higher and grow organic traffic. Contact Us!">
+        content="Trionova Innovations is top SEO company in Chennai. We offer personalized and proven solutions to help businesses rank higher and grow organic traffic. Contact Us!">
     <meta property="og:image:type" content="image/webp">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="600">
@@ -45,7 +45,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="twitter:image" content="{{ asset('images/seo-sem/SEO-SEM-Company-in-Chennai.webp') }}">
     <meta name="twitter:title" content="SEO Company in Chennai | Rank First in searches; Grow Organic Traffic">
     <meta name="twitter:description"
-        content="Trionova Technologies is top SEO company in Chennai. We offer personalized and proven solutions to help businesses rank higher and grow organic traffic. Contact Us!">
+        content="Trionova Innovations is top SEO company in Chennai. We offer personalized and proven solutions to help businesses rank higher and grow organic traffic. Contact Us!">
 
     <meta property="og:url" content="{{ url()->current() }}">
     <meta name="twitter:url" content="{{ url()->current() }}">
@@ -128,7 +128,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             </span> 
                         </h1>
                         <p class="desc text-white ">
-                           As one of the most reliable SEO companies, Trionova Technologies blends creativity with analytics to offer end-to-end solutions that ensure your business stays ahead in the digital race.
+                           As one of the most reliable SEO companies, Trionova Innovations blends creativity with analytics to offer end-to-end solutions that ensure your business stays ahead in the digital race.
                         </p>
                         <div class="btn-part mt-6">
                             <a href="javascript:void(0);" class="readon text-white lets-talk cta-btn">Schedule a Free
@@ -195,7 +195,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 Digital Marketing
                             </h2>
                             <div class="desc pb-3">
-                                At Trionova Technology, we transcend conventional digital marketing to deliver a true
+                                At Trionova Innovations, we transcend conventional digital marketing to deliver a true
                                 digital transformation. By crafting highly tailored, AI-driven marketing strategies that
                                 address the intricate demands of contemporary enterprises, we elevate your brand to new
                                 heights of online prominence, generating a surge in qualified leads and opening the door to
@@ -228,7 +228,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 Technology for SEO Solutions?
                             </h2>
                             <div class="desc pb-2">
-                                As the preeminent SEO services firm in India, Trionova Technology stands apart for a
+                                As the preeminent SEO services firm in India, Trionova Innovations stands apart for a
                                 compelling reason. We collaborate with numerous enterprises to amplify their Google
                                 rankings, drive substantial website traffic, elevate brand visibility, and significantly
                                 boost their online revenue streams. </div>

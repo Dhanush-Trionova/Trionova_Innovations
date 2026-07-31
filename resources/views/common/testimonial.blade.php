@@ -133,7 +133,7 @@
                                                 class="rounded-circle object-fit-contain w-120px h-120px md-mb-35px" alt="Client testimonial photo">
                                             <span class="d-block ps-40px md-ps-0 md-mx-auto position-relative">The app was
                                                 successfully delivered and significantly enhanced the experience for the
-                                                organization's members. Trionova Technology effectively managed the project,
+                                                organization's members. Trionova Innovations effectively managed the project,
                                                 maintaining close communication with the company to provide regular updates
                                                 on progress. Their flexibility throughout the process was also
                                                 commendable.</span>

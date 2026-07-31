@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Just Build It | Trionova — Mobile App Development Company in Chennai</title>
 <meta name="description" content="Design, develop and launch your mobile app with Trionova — Chennai's award-winning app development studio. Android, iOS & Flutter apps built for growth.">
-<meta property="og:title" content="Just Build It | Trionova Technology">
+<meta property="og:title" content="Just Build It | Trionova Innovations">
 <meta property="og:image" content="{{ asset('images/mobile-app-chennai/mob-dev-banner.webp') }}">
 <link rel="canonical" href="{{ url()->current() }}">
 <link rel="icon" href="{{ asset('images/trionova/favicon1.png') }}">
@@ -21,7 +21,7 @@
 <header class="jbi-header" id="jbi-header">
     <div class="jbi-header__wrap">
         <a href="/" class="jbi-header__logo">
-            <img src="{{ asset('images/logo.png') }}" alt="Trionova Technology" width="150" height="40">
+            <img src="{{ asset('images/logo.png') }}" alt="Trionova Innovations" width="150" height="40">
         </a>
         <nav class="jbi-nav" id="jbi-nav">
             <ul class="jbi-nav__list">
@@ -464,8 +464,8 @@
 <footer class="jbi-footer" id="jbi-footer">
     <div class="jbi-wrap jbi-footer__top">
         <div class="jbi-footer__brand">
-            <img src="{{ asset('images/logo.png') }}" alt="Trionova" class="jbi-footer__logo" width="140" height="38" loading="lazy">
-            <p class="jbi-footer__tagline">At Trionova we believe innovative people solve everyday problems. We help businesses design, develop and grow successful apps.</p>
+            <img src="{{ asset('images/logo.png') }}" alt="Trionova Innovations" class="jbi-footer__logo" width="140" height="38" loading="lazy">
+            <p class="jbi-footer__tagline">At Trionova Innovations we believe innovative people solve everyday problems. We help businesses design, develop and grow successful apps.</p>
         </div>
         <div class="jbi-footer__col">
             <h4>Services</h4>
@@ -512,7 +512,7 @@
         </div>
     </div>
     <div class="jbi-wrap jbi-footer__bottom">
-        <p>&copy; {{ date('Y') }} Trionova Technology Private Limited. All rights reserved.</p>
+        <p>&copy; {{ date('Y') }} Trionova Innovations Private Limited. All rights reserved.</p>
         <div class="jbi-footer__links">
             <a href="/privacy-policy">Privacy</a>
             <a href="/terms">Terms</a>

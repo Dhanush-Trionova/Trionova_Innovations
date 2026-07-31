@@ -11,7 +11,7 @@
 
 //         [
 //             'keywords' => ['hi', 'hello', 'hey', 'good morning', 'good evening'],
-//             'answer' => 'Hello 👋 Welcome to Trionova Technologies. How can I help you today?',
+//             'answer' => 'Hello 👋 Welcome to Trionova Innovations. How can I help you today?',
 //         ],
 
 //         [
@@ -21,7 +21,7 @@
 
 //         [
 //             'keywords' => ['bye', 'goodbye', 'see you'],
-//             'answer' => 'Thank you for visiting Trionova Technologies 🚀 Have a great day!',
+//             'answer' => 'Thank you for visiting Trionova Innovations 🚀 Have a great day!',
 //         ],
 
 //         [
@@ -36,7 +36,7 @@
 
 //         [
 //             'keywords' => ['services', 'what services', 'service'],
-//             'answer' => 'Trionova Technology provides Mobile App Development, Web Development, AI Development, SaaS Development, ERP & CRM Systems, UI/UX Design, AI Chatbots, Cloud Deployment, SEO, Digital Marketing, WhatsApp Automation, and complete Digital Transformation solutions. For detailed consultation, please contact our executive team.',
+//             'answer' => 'Trionova Innovations provides Mobile App Development, Web Development, AI Development, SaaS Development, ERP & CRM Systems, UI/UX Design, AI Chatbots, Cloud Deployment, SEO, Digital Marketing, WhatsApp Automation, and complete Digital Transformation solutions. For detailed consultation, please contact our executive team.',
 //         ],
 
 //         [
@@ -86,7 +86,7 @@
 
 //         [
 //             'keywords' => ['services', 'what services', 'service', 'solutions'],
-//             'answer' => 'Trionova Technology provides Mobile App Development, Web Development, AI Development, SaaS Development, ERP & CRM Systems, UI/UX Design, AI Chatbots, Cloud Deployment, SEO, Digital Marketing, WhatsApp Automation, and complete Digital Transformation solutions. For detailed consultation, please contact our executive team.',
+//             'answer' => 'Trionova Innovations provides Mobile App Development, Web Development, AI Development, SaaS Development, ERP & CRM Systems, UI/UX Design, AI Chatbots, Cloud Deployment, SEO, Digital Marketing, WhatsApp Automation, and complete Digital Transformation solutions. For detailed consultation, please contact our executive team.',
 //         ],
 
 //         [
@@ -370,7 +370,7 @@ class ChatbotController extends Controller
 
         [
             'keywords' => ['hi', 'hello', 'hey', 'good morning', 'good evening'],
-            'answer' => 'Hello 👋 Welcome to Trionova Technologies. How can I help you today?',
+            'answer' => 'Hello 👋 Welcome to Trionova Innovations. How can I help you today?',
         ],
 
         [
@@ -380,7 +380,7 @@ class ChatbotController extends Controller
 
         [
             'keywords' => ['bye', 'goodbye', 'see you'],
-            'answer' => 'Thank you for visiting Trionova Technologies 🚀 Have a great day!',
+            'answer' => 'Thank you for visiting Trionova Innovations 🚀 Have a great day!',
         ],
 
         [
@@ -395,7 +395,7 @@ class ChatbotController extends Controller
 
         [
             'keywords' => ['services', 'what services', 'service'],
-            'answer' => 'Trionova Technology provides Mobile App Development, Web Development, AI Development, SaaS Development, ERP & CRM Systems, UI/UX Design, AI Chatbots, Cloud Deployment, SEO, Digital Marketing, WhatsApp Automation, and complete Digital Transformation solutions. For detailed consultation, please contact our executive team.',
+            'answer' => 'Trionova Innovations provides Mobile App Development, Web Development, AI Development, SaaS Development, ERP & CRM Systems, UI/UX Design, AI Chatbots, Cloud Deployment, SEO, Digital Marketing, WhatsApp Automation, and complete Digital Transformation solutions. For detailed consultation, please contact our executive team.',
         ],
 
         [
@@ -445,7 +445,7 @@ class ChatbotController extends Controller
 
         [
             'keywords' => ['services', 'what services', 'service', 'solutions'],
-            'answer' => 'Trionova Technology provides Mobile App Development, Web Development, AI Development, SaaS Development, ERP & CRM Systems, UI/UX Design, AI Chatbots, Cloud Deployment, SEO, Digital Marketing, WhatsApp Automation, and complete Digital Transformation solutions. For detailed consultation, please contact our executive team.',
+            'answer' => 'Trionova Innovations provides Mobile App Development, Web Development, AI Development, SaaS Development, ERP & CRM Systems, UI/UX Design, AI Chatbots, Cloud Deployment, SEO, Digital Marketing, WhatsApp Automation, and complete Digital Transformation solutions. For detailed consultation, please contact our executive team.',
         ],
 
         [

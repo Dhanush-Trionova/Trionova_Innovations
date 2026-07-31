@@ -25,13 +25,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         gtag('config', 'G-244KHB99SM');
     </script> --}}
 
-    {{-- <title>Top Mobile App Development Company - Trionova Technology</title> --}}
+    {{-- <title>Top Mobile App Development Company - Trionova Innovations</title> --}}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="author" content="Trionova">
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
-        content="Trionova Technology, a leading mobile app development company in Chennai, delivers top-quality Android, iOS, and Flutter solutions globally.">
+        content="Trionova Innovations, a leading mobile app development company in Chennai, delivers top-quality Android, iOS, and Flutter solutions globally.">
     <!--<link rel="canonical" href="https://www.trionova.in/mobile-app-company-in-chennai" />-->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Top Mobile App Development Company in Chennai | Trionova" />
@@ -72,7 +72,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name":"Mobile App Development Company in Chennai",
    "provider":{
      "@type":"Organization",
-     "name":"Trionova Technology"
+     "name":"Trionova Innovations"
    }
   },
   {
@@ -97,14 +97,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     {
       "@type": "Organization",
       "@id": "https://trionova.in/#organization",
-      "name": "Trionova Technology",
+      "name": "Trionova Innovations",
       "url": "https://trionova.in",
       "logo": "https://trionova.in/images/logo.png"
     },
     {
       "@type": "Service",
       "name": "Mobile App Development Company in Chennai",
-      "description": "Trionova Technology provides Android and iOS mobile app development services for startups and businesses.",
+      "description": "Trionova Innovations provides Android and iOS mobile app development services for startups and businesses.",
       "provider": {
         "@id": "https://trionova.in/#organization"
       },
@@ -519,7 +519,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div id="accordion-style-07-02" class="accordion-collapse collapse"
                                 data-bs-parent="#accordion-style-07">
                                 <div class="accordion-body last-paragraph-no-margin">
-                                    <!--<p>At Trionova Technology, our team of tech virtuosos excels in developing products-->
+                                    <!--<p>At Trionova Innovations, our team of tech virtuosos excels in developing products-->
                                     <!--    that not only leverage cutting-edge technology but are also built with unmatched-->
                                     <!--    proficiency, robustness, and security.</p>-->
 
@@ -583,7 +583,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             <div id="accordion-style-07-04" class="accordion-collapse collapse"
                                 data-bs-parent="#accordion-style-07">
                                 <div class="accordion-body last-paragraph-no-margin">
-                                    <!--<p>At Trionova Technology, our relentless drive for growth compels us to treat every-->
+                                    <!--<p>At Trionova Innovations, our relentless drive for growth compels us to treat every-->
                                     <!--    new challenge as an opportunity for learning and innovation.-->
                                     <!--</p>-->
 
@@ -769,7 +769,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     loading="lazy" class="hover-img" width="65" height="65" srcset="">
                             </span>
                             <h3 class="title">IoT Solutions in Chennai, India</h3>
-                            {{-- <p class="description">Specializing in IoT technology, Trionova Technology offers a broad
+                            {{-- <p class="description">Specializing in IoT technology, Trionova Innovations offers a broad
                                 spectrum of products, from smart water management systems to asset tracking solutions,
                                 serving industries such as agriculture, energy, and retail.</p> --}}
 
@@ -795,7 +795,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     height="65" srcset="">
                             </span>
                             <h3 class="title">Mobile App Development</h3>
-                            {{-- <p class="description">Headquartered in Chennai, Trionova Technology excels in mobile app
+                            {{-- <p class="description">Headquartered in Chennai, Trionova Innovations excels in mobile app
                                 development, transforming your vision into a digital product that simplifies business
                                 operations while enhancing customer experiences.</p> --}}
 
@@ -846,7 +846,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     height="65" srcset="">
                             </span>
                             <h3 class="title">Cross-Platform App Development</h3>
-                            {{-- <p class="description">Specializing in IoT technology, Trionova Technology offers a broad
+                            {{-- <p class="description">Specializing in IoT technology, Trionova Innovations offers a broad
                                 spectrum of products, from smart water management systems to asset tracking solutions,
                                 serving industries such as agriculture, energy, and retail.</p> --}}
 
@@ -875,7 +875,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     height="65" srcset="">
                             </span>
                             <h3 class="title">AI-Enabled App Development</h3>
-                            {{-- <p class="description">Headquartered in Chennai, Trionova Technology excels in mobile app
+                            {{-- <p class="description">Headquartered in Chennai, Trionova Innovations excels in mobile app
                                 development, transforming your vision into a digital product that simplifies business
                                 operations while enhancing customer experiences.</p> --}}
 
@@ -1346,7 +1346,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     class="accordion-body last-paragraph-no-margin border-bottom border-color-light-medium-gray">
 
                                     <p class="fs-18">
-                                        At Trionova Technologies, we design and develop industry-focused mobile
+                                        At Trionova Innovations, we design and develop industry-focused mobile
                                         applications tailored to the real operational needs of businesses. Our solutions
                                         are built to improve efficiency, enhance customer engagement, and support
                                         digital transformation across different sectors.
@@ -1591,7 +1591,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 how pricing is estimated. </div> --}}
 
                             <div class="text-white">
-                                Trionova Technologies delivers custom mobile app development, enterprise-grade
+                                Trionova Innovations delivers custom mobile app development, enterprise-grade
                                 applications, and scalable digital solutions designed to help businesses innovate,
                                 engage users, and grow faster in a mobile-first world.
                             </div>
@@ -1677,7 +1677,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                 <div class="col-lg-6 text-center position-relative">
 
-                    <!--<h2 class="fw-700 alt-font text-dark-gray ls-minus-1px">Trionova Technology Custom Mobile-->
+                    <!--<h2 class="fw-700 alt-font text-dark-gray ls-minus-1px">Trionova Innovations Custom Mobile-->
                     <!--    App-->
                     <!--    Development Roadmap </h2>-->
 
@@ -1932,7 +1932,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     {{-- <h5 class="text-dark-gray">Enhanced customer experience and engagement</h5> --}}
                     <p class="testimonial-text">
-                        “Trionova Technologies delivered an exceptional mobile app that perfectly aligned with our
+                        “Trionova Innovations delivered an exceptional mobile app that perfectly aligned with our
                         business needs. Their team demonstrated strong technical expertise, clear communication, and a
                         commitment to quality.”
                     </p>
@@ -1988,7 +1988,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     {{-- <h5 class="text-dark-gray">Enhanced customer experience and engagement</h5> --}}
                     <p class="testimonial-text">
-                        “Trionova Technologies created a modern and highly functional website for us. Their
+                        “Trionova Innovations created a modern and highly functional website for us. Their
                         understanding of UI/UX and business requirements was impressive. The website not only looks
                         great but also performs seamlessly.”
                     </p>
@@ -2044,7 +2044,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     {{-- <h5 class="text-dark-gray">Enhanced customer experience and engagement</h5> --}}
                     <p class="testimonial-text">
-                        “Trionova Technologies developed a highly efficient and secure AI-powered system for our
+                        “Trionova Innovations developed a highly efficient and secure AI-powered system for our
                         hospital. It streamlined our workflow, reduced manual effort, and improved patient management.
                         We are extremely satisfied with their work.”
                     </p>
@@ -2126,7 +2126,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     {{-- <h5 class="text-dark-gray">Enhanced customer experience and engagement</h5> --}}
                     <p class="testimonial-text">
-                        “Trionova Technologies provided end-to-end digital solutions for our business. From mobile apps
+                        “Trionova Innovations provided end-to-end digital solutions for our business. From mobile apps
                         to web platforms, everything was delivered with precision and quality. Their expertise has
                         helped us scale efficiently.”
                     </p>
@@ -2183,7 +2183,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
                     {{-- <h5 class="text-dark-gray">Enhanced customer experience and engagement</h5> --}}
                     <p class="testimonial-text">
-                        “Trionova Technologies exceeded our expectations with their comprehensive development services.
+                        “Trionova Innovations exceeded our expectations with their comprehensive development services.
                         Their innovative approach and dedication to quality helped us achieve our digital transformation
                         goals successfully.”
                     </p>

@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Terms And Conditions Trionova Technology - Top IT Solutions Company')
+@section('title', 'Terms And Conditions Trionova Innovations - Top IT Solutions Company')
 
 @section('meta')
 
@@ -35,18 +35,18 @@
         gtag('config', 'G-244KHB99SM');
     </script>
 
-    <title>Terms And Conditions Trionova Technology - Top IT Solutions Company</title>
+    <title>Terms And Conditions Trionova Innovations - Top IT Solutions Company</title>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="author" content="ThemeZaa">
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
-        content="Review Trionova Technology’s Terms & Conditions outlining website usage rules, legal obligations, and user responsibilities.">
+        content="Review Trionova Innovations’ Terms & Conditions outlining website usage rules, legal obligations, and user responsibilities.">
     <!--<link rel="canonical" href="https://www.trionova.in" />-->
     <meta property="og:title"
-        content="Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions" />
+        content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
     <meta property="og:description"
-        content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
+        content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
     <!--<meta property="og:url" content="https://www.trionova.in" />-->
     <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
     <meta property="og:image:width" content="1200" />
@@ -105,13 +105,13 @@
                 <div class="row align-items-center">
                     <!--<div class="col-lg-6 md-mb-50px sm-mb-30px">-->
                     <!--    <figure class="position-relative mb-0 overflow-hidden"> -->
-                    <!--        <img src="images/about.jpg" class="w-100" alt="About Trionova Technology"> -->
+                    <!--        <img src="images/about.jpg" class="w-100" alt="About Trionova Innovations"> -->
 
                     <!--    </figure>-->
                     <!--</div>-->
                     <!--<div class="col-xl-5 col-lg-6 offset-xl-1 text-center text-md-start" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>-->
                     <!--    <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">We're a creative digital agency.</h2>-->
-                    <!--    <p class="w-85 sm-w-100">At Trionova Technology, we are a dynamic IT solutions provider specializing in a wide range of services that help businesses thrive in today’s fast-paced digital landscape. With a team of highly skilled professionals and a passion for innovation, we deliver cutting-edge solutions tailored to your unique business needs.</p>-->
+                    <!--    <p class="w-85 sm-w-100">At Trionova Innovations, we are a dynamic IT solutions provider specializing in a wide range of services that help businesses thrive in today’s fast-paced digital landscape. With a team of highly skilled professionals and a passion for innovation, we deliver cutting-edge solutions tailored to your unique business needs.</p>-->
 
                     <!--    <div class="d-inline-block w-100 mt-15px sm-mt-0">-->
                     <!--        <a href="#" class="btn btn-large btn-dark-gray btn-box-shadow d-inline-block align-middle me-20px sm-me-0 sm-mb-30px">Let's talk now<i class="fa-regular fa-envelope"></i></a>-->
@@ -126,7 +126,7 @@
 
 
                         <p>These Terms and Conditions, together with our <b>Privacy Policy </b> and any other applicable
-                            policies, constitute a legally binding agreement between <b>Trionova Technologies Private
+                            policies, constitute a legally binding agreement between <b>Trionova Innovations Private
                                 Limited</b> Company and user. These Terms govern your access to and use of our website,
                             products, and services.
                             By accessing our website or using any of our Services, you acknowledge that you have read,
@@ -175,7 +175,7 @@
                             <li class="d-flex align-items-center mb-1">
                                 <i class="fa-solid fa-circle fs-10 me-10px text-dark-gray"></i>
                                 All content, designs, trademarks, and materials available on our website and Services are
-                                the exclusive property of Trionova Technologies Pvt Ltd.
+                                the exclusive property of Trionova Innovations Pvt Ltd.
                             </li>
                             <li class="d-flex align-items-center mb-1">
                                 <i class="fa-solid fa-circle fs-10 me-10px text-dark-gray"></i>

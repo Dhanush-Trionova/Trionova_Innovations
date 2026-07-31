@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'Top Consulting Services in Chennai - Trionova Technology')
+@section('title', 'Top Consulting Services in Chennai - Trionova Innovations')
 @section('content')
 
         <!-- Google Tag Manager -->
@@ -12,13 +12,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
-        {{-- <title>Top Consulting Services in Chennai - Trionova Technology</title>  --}}
+        {{-- <title>Top Consulting Services in Chennai - Trionova Innovations</title>  --}}
        
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Discover premier consulting services in Chennai, India, specializing in sustainable solutions for global clients. Transform your business with our expert developers and innovative digital strategies.">
         <!--<link rel="canonical" href="https://www.trionova.in"/>-->
-        <meta property="og:title" content="Trionova Technology | Best IT Consulting Service Company in Chennai" />
+        <meta property="og:title" content="Trionova Innovations | Best IT Consulting Service Company in Chennai" />
         <meta property="og:description" content="Elevate your business with premier consulting services in Chennai, India, offering sustainable solutions tailored for global clients. Our expert developers and innovative digital strategies ensure transformative growth and long-term success." />
          
         <meta name="twitter:image"
@@ -66,7 +66,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="col-xl-5 col-lg-6 offset-xl-1 text-center text-md-start" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">Consulting </h2>
-                        <p class="w-85 sm-w-100">At Trionova Technology, we take pride in being a top-tier solution provider with a vision for building a better, sustainable future. Embark on a journey towards strategic sustainability consulting and spark meaningful change.</p>
+                        <p class="w-85 sm-w-100">At Trionova Innovations, we take pride in being a top-tier solution provider with a vision for building a better, sustainable future. Embark on a journey towards strategic sustainability consulting and spark meaningful change.</p>
                 
 
                         <h5 class="text-dark-gray fw-600 alt-font highlight-separator-small">Get started with our consulting and ignite the change</h5>
@@ -728,7 +728,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Website Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Technology has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Innovations has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sarah K. | Founder of Fashion Forward</span>
                                         </div>
                                     </div>
@@ -748,7 +748,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Mobile App Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Technology took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Innovations took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sophia M. | Owner of FitTrack App</span>
                                         </div>
                                     </div>
@@ -832,7 +832,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="accordion-header border-bottom border-color-extra-medium-gray pt-0">
                                     <a href="#" data-bs-toggle="collapse" data-bs-target="#accordion-style-01-01" aria-expanded="false" data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
-                                            <i class="feather icon-feather-plus"></i><span class="fw-500 fs-18">What types of IT solutions does Trionova Technology offer?</span>
+                                            <i class="feather icon-feather-plus"></i><span class="fw-500 fs-18">What types of IT solutions does Trionova Innovations offer?</span>
                                         </div>
                                     </a>
                                 </div>

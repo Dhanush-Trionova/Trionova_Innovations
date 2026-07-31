@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'Google Service Provider Company in Chennai | Trionova Technology')
+@section('title', 'Google Service Provider Company in Chennai | Trionova Innovative')
 @section('content')
 
 
@@ -21,15 +21,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   gtag('config', 'G-244KHB99SM');
 </script>
-        <!--<title>Google Service Provider Company in Chennai | Trionova Technology</title>-->
+        <!--<title>Google Service Provider Company in Chennai | Trionova Innovations</title>-->
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-        <meta name="description" content="Trionova Technology, a top Google Service Provider, blends branding, creative media, and technology to elevate your brand’s growth. Contact us to unlock success.">
+        <meta name="description" content="Trionova Innovations, a top Google Service Provider, blends branding, creative media, and technology to elevate your brand’s growth. Contact us to unlock success.">
         <!--<link rel="canonical" href="http://trionova.in/google-services"/>-->
         <meta property="og:title" content="Google Service Provider Company in Chennai " />
-        <meta property="og:description" content="Trionova Technology, a leading Google Service Provider, combines expertise in branding, creative media, and technology to drive your brand's growth. Get in touch with us today to unlock your path to success." />
+        <meta property="og:description" content="Trionova Innovations, a leading Google Service Provider, combines expertise in branding, creative media, and technology to drive your brand's growth. Get in touch with us today to unlock your path to success." />
         <!--<meta property="og:url" content="https://www.trionova.in/google-services.html" />-->
         <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
@@ -83,7 +83,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="col-xl-5 col-lg-6 offset-xl-1 text-center text-md-start" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">Digital Marketing</h2>
-                            <p>At Trionova Technology, we transcend conventional digital marketing by integrating advanced tools such as Google Analytics, Google Search Console, and Google AdWords to deliver a true digital transformation. Our AI-driven marketing strategies are meticulously tailored to the unique needs of modern enterprises, ensuring precise targeting and real-time insights. By harnessing the power of these Google services, we not only elevate your brand's online presence but also amplify qualified lead generation and unlock untapped sales potential, positioning your business for sustained digital success.</p>
+                            <p>At Trionova Innovations, we transcend conventional digital marketing by integrating advanced tools such as Google Analytics, Google Search Console, and Google AdWords to deliver a true digital transformation. Our AI-driven marketing strategies are meticulously tailored to the unique needs of modern enterprises, ensuring precise targeting and real-time insights. By harnessing the power of these Google services, we not only elevate your brand's online presence but also amplify qualified lead generation and unlock untapped sales potential, positioning your business for sustained digital success.</p>
                           
 
                     </div>
@@ -99,8 +99,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="col-lg-12 md-mb-20px sm-mb-0 appear anime-child anime-complete text-center" data-anime="{ &quot;el&quot;: &quot;childs&quot;, &quot;translateY&quot;: [15, 0], &quot;opacity&quot;: [0,1], &quot;duration&quot;: 600, &quot;delay&quot;: 0, &quot;staggervalue&quot;: 300, &quot;easing&quot;: &quot;easeOutQuad&quot; }"> 
                    
                
-                        <h5 class="text-dark-gray fw-600 alt-font highlight-separator-small">Why Partner with Trionova Technology for Google Services?</h5>
-                        <p>At Trionova Technology, our technical team is highly proficient in all Google services, ensuring exceptional results for our clients. We collaborate with businesses across various industries to enhance their Google rankings, drive significant website traffic, and improve brand visibility, leading to increased online revenue streams. Whether it's optimizing your presence on Google Analytics, Search Console, or Google Ads, we provide comprehensive support tailored to your specific needs, helping your business thrive in the digital landscape. Trust us to elevate your online performance through cutting-edge Google technologies.</p>
+                        <h5 class="text-dark-gray fw-600 alt-font highlight-separator-small">Why Partner with Trionova Innovations for Google Services?</h5>
+                        <p>At Trionova Innovations, our technical team is highly proficient in all Google services, ensuring exceptional results for our clients. We collaborate with businesses across various industries to enhance their Google rankings, drive significant website traffic, and improve brand visibility, leading to increased online revenue streams. Whether it's optimizing your presence on Google Analytics, Search Console, or Google Ads, we provide comprehensive support tailored to your specific needs, helping your business thrive in the digital landscape. Trust us to elevate your online performance through cutting-edge Google technologies.</p>
                     </div>
              
                  </div>
@@ -1208,7 +1208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="row justify-content-center mb-2">
                     <div class=" col-lg-12 col-md-12 text-center" data-anime='{ "el": "childs", "translateY": [0, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'> 
-          <p>Trionova Technology helps businesses seamlessly integrate and maximize the benefits of these Google services, driving growth, increasing traffic, and boosting revenues.</p>
+          <p>Trionova Innovations helps businesses seamlessly integrate and maximize the benefits of these Google services, driving growth, increasing traffic, and boosting revenues.</p>
                     </div>
                 </div>
             </div>
@@ -1222,7 +1222,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                    
                         
                         <h5 class="text-dark-gray fw-600 alt-font highlight-separator-small">Our Services</h5>
-                      <p>Google offers a comprehensive suite of services designed to help businesses optimize their online presence, streamline operations, and drive growth. At Trionova Technology, our expert team is familiar with all these services and is dedicated to helping your business leverage them for maximum success. Here's an overview of the key Google services for business platforms:</p>
+                      <p>Google offers a comprehensive suite of services designed to help businesses optimize their online presence, streamline operations, and drive growth. At Trionova Innovations, our expert team is familiar with all these services and is dedicated to helping your business leverage them for maximum success. Here's an overview of the key Google services for business platforms:</p>
                     </div>
              
                  </div>
@@ -1288,7 +1288,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
                 <div class="row justify-content-center mb-2">
                     <div class=" col-lg-12 col-md-12 text-center" data-anime='{ "el": "childs", "translateY": [0, 0], "opacity": [0,1], "duration": 600, "delay":0, "staggervalue": 300, "easing": "easeOutQuad" }'> 
-          <p>At Trionova Technology, our skilled team helps integrate these Google services seamlessly into your operations, ensuring that your business reaches new heights in the digital space.</p>
+          <p>At Trionova Innovations, our skilled team helps integrate these Google services seamlessly into your operations, ensuring that your business reaches new heights in the digital space.</p>
                     </div>
                 </div>
             </div>
@@ -1673,7 +1673,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Website Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Technology has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Innovations has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sarah K. | Founder of Fashion Forward</span>
                                         </div>
                                     </div>
@@ -1693,7 +1693,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Mobile App Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Technology took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Innovations took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sophia M. | Owner of FitTrack App</span>
                                         </div>
                                     </div>
@@ -1915,13 +1915,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
                                     <a href="#" data-bs-toggle="collapse" data-bs-target="#accordion-style-01-09" aria-expanded="false" data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
-                                            <i class="feather icon-feather-plus"></i><span class="fw-500 fs-17">How can Trionova Technology help me implement Google Services?</span>
+                                            <i class="feather icon-feather-plus"></i><span class="fw-500 fs-17">How can Trionova Innovations help me implement Google Services?</span>
                                         </div>
                                     </a>
                                 </div>
                                 <div id="accordion-style-01-09" class="accordion-collapse collapse" data-bs-parent="#accordion-style-01">
                                     <div class="accordion-body last-paragraph-no-margin border-bottom border-color-light-medium-gray">
-                                        <p>At Trionova Technology, our team is familiar with all Google Services, from Google Ads and Analytics to Workspace and GCP. We help businesses implement these tools effectively to boost online visibility, drive traffic, and scale their operations.</p>
+                                        <p>At Trionova Innovations, our team is familiar with all Google Services, from Google Ads and Analytics to Workspace and GCP. We help businesses implement these tools effectively to boost online visibility, drive traffic, and scale their operations.</p>
                                     </div>
                                 </div>
                             </div>

@@ -24,13 +24,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         gtag('config', 'G-244KHB99SM');
     </script>
 
-    {{-- <title>Top Mobile App Development Company - Trionova Technology</title> --}}
+    {{-- <title>Top Mobile App Development Company - Trionova Innovations</title> --}}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="author" content="ThemeZaa">
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
-        content="Trionova Technology, a leading mobile app development company in Dubai, delivers top-quality Android, iOS, and Flutter solutions globally.">
+        content="Trionova Innovations, a leading mobile app development company in Dubai, delivers top-quality Android, iOS, and Flutter solutions globally.">
     <!--<link rel="canonical" href="https://www.trionova.in/mobile-app-company-in-dubai" />-->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Top Mobile App Development Company in Dubai | Trionova" />
@@ -71,7 +71,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name":"Mobile App Development Company in Dubai",
    "provider":{
      "@type":"Organization",
-     "name":"Trionova Technology"
+     "name":"Trionova Innovations"
    }
   },
   {
@@ -1038,7 +1038,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                         class="accordion-body last-paragraph-no-margin border-bottom border-color-light-medium-gray">
 
                                         <p class="fs-18">
-                                            At Trionova Technologies, we design and develop industry-specific mobile
+                                            At Trionova Innovations, we design and develop industry-specific mobile
                                             applications tailored to operational workflows and business challenges. Our
                                             solutions improve productivity, enhance customer engagement, and support digital
                                             transformation across multiple sectors.
@@ -1263,7 +1263,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                 <h3 class="epx-title">Looking for a Reliable Mobile App Development Company? </h3>
 
                                 <div class="text-white">
-                                    Trionova Technologies delivers custom mobile applications, enterprise-grade software
+                                    Trionova Innovations delivers custom mobile applications, enterprise-grade software
                                     solutions, and scalable digital platforms that help businesses innovate, engage
                                     customers, and accelerate growth in today's mobile-first environment.
                                 </div>
@@ -1504,7 +1504,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
 
                         <p class="testimonial-text">
-                            "Trionova Technologies delivered an exceptional mobile app that perfectly aligned with our
+                            "Trionova Innovations delivered an exceptional mobile app that perfectly aligned with our
                             business needs. Their team demonstrated strong technical expertise, clear communication, and a
                             commitment to quality."
                         </p>
@@ -1556,7 +1556,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
 
                         <p class="testimonial-text">
-                            "Trionova Technologies created a modern and highly functional website for us. Their
+                            "Trionova Innovations created a modern and highly functional website for us. Their
                             understanding of UI/UX and business requirements was impressive. The website not only looks
                             great but also performs seamlessly."
                         </p>
@@ -1609,7 +1609,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
 
                         <p class="testimonial-text">
-                            "Trionova Technologies developed a highly efficient and secure AI-powered system for our
+                            "Trionova Innovations developed a highly efficient and secure AI-powered system for our
                             hospital. It streamlined our workflow, reduced manual effort, and improved patient management.
                             We are extremely satisfied with their work."
                         </p>
@@ -1688,7 +1688,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
 
                         <p class="testimonial-text">
-                            "Trionova Technologies provided end-to-end digital solutions for our business. From mobile apps
+                            "Trionova Innovations provided end-to-end digital solutions for our business. From mobile apps
                             to web platforms, everything was delivered with precision and quality. Their expertise has
                             helped us scale efficiently."
                         </p>
@@ -1743,7 +1743,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
 
                         <p class="testimonial-text">
-                            "Trionova Technologies exceeded our expectations with their comprehensive development services.
+                            "Trionova Innovations exceeded our expectations with their comprehensive development services.
                             Their innovative approach and dedication to quality helped us achieve our digital transformation
                             goals successfully."
                         </p>

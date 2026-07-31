@@ -1,37 +1,36 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Trionova Technology | Top Tech Consulting Company')
+@section('title', 'Trionova Innovations | Top Tech Consulting Company')
 
 
 @section('meta')
 
-    {{-- <title>Trionova Technology | Top Tech Consulting Company</title> --}}
+    {{-- <title>Trionova Innovations | Top Tech Consulting Company</title> --}}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <!--<meta name="title" content="Trionova - Top Technology Consulting Company in Chennai ">-->
     <meta name="Language" content="English">
-    <meta name="Copyright" content="
-    ">
-    <meta name="Designer" content="Trionova Technologies">
-    <meta name="Publisher" content="Trionova Technologies">
+    <meta name="Copyright" content="">
+    <meta name="Designer" content="Trionova Innovations">
+    <meta name="Publisher" content="Trionova Innovations">
     <meta name="distribution" content="Global">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="author" content="Trionova Technologies">
+    <meta name="author" content="Trionova Innovations">
     <meta name="geo.region" content="IN-TN">
     <meta name="geo.placename" content="Chennai">
     <meta name="geo.position" content="12.8112567;80.2260762">
     <meta name="ICBM" content="12.8112567,80.2260762">
     <meta name="description"
-        content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions.">
+        content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions.">
     <!--<link rel="canonical" href="https://www.trionova.in" />-->
-    <meta property="og:title" content="Trionova Technology | Top Tech Consulting Company" />
+    <meta property="og:title" content="Trionova Innovations | Top Tech Consulting Company" />
     <meta property="og:description"
-        content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
+        content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
     <meta name="google-site-verification" content="g4QLPfsh6CFOQSjBhsdbUlC_of7da9t4CHLdCWdCSfA" />
     <!--<meta property="og:url" content="https://www.trionova.in" />-->
     <meta name="keywords"
-        content="AI solutions, Mobile App Development, Cloud Services, Data Science, Web Development, Product Engineering, Business Technology Solutions, Trionova Technology, Artificial Intelligence, Cloud Computing, App Developers, Software Engineering, Tech Services, Digital Transformation, IT Services">
+        content="AI solutions, Mobile App Development, Cloud Services, Data Science, Web Development, Product Engineering, Business Technology Solutions, Trionova Innovations, Artificial Intelligence, Cloud Computing, App Developers, Software Engineering, Tech Services, Digital Transformation, IT Services">
 
     <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
 
@@ -41,9 +40,9 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta property="twitter:domain" content="trionova.in">
     <!--<meta property="twitter:url" content="https://www.trionova.in">-->
-    <meta name="twitter:title" content="Trionova Technology | Top Tech Consulting Company">
+    <meta name="twitter:title" content="Trionova Innovations | Top Tech Consulting Company">
     <meta name="twitter:description"
-        content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions.">
+        content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions.">
     <meta name="twitter:image"
         content="https://www.trionova.in/images/flutter/images/mobile-app/mobile-app-development-company-chennai.jpg">
 
@@ -91,7 +90,7 @@
 {
   "@context": "https://schema.org",
   "@type": ["Organization", "LocalBusiness"],
-  "name": "Trionova Technologies",
+  "name": "Trionova Innovations ",
   "url": "https://trionova.in",
   "logo": {
     "@type": "ImageObject",
@@ -99,7 +98,7 @@
     "width": 200,
     "height": 60
   },
-  "description": "Trionova Technology is a dynamic IT solutions provider offering software and mobile app development, cloud services, AI & data science, web development, digital marketing, and product engineering.",
+  "description": "Trionova Innovations is a dynamic IT solutions provider offering software and mobile app development, cloud services, AI & data science, web development, digital marketing, and product engineering.",
   "email": "info@trionova.in",
   "telephone": "+919442132694",
   "address": {
@@ -138,10 +137,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What AI solutions does Trionova Technology offer for businesses?",
+      "name": "What AI solutions does Trionova Innovations offer for businesses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Trionova Technology provides advanced AI services including machine learning, natural language processing, predictive analytics, and intelligent automation. These solutions help businesses improve efficiency, customer experience, and data-driven decision-making."
+        "text": "Trionova Innovations provides advanced AI services including machine learning, natural language processing, predictive analytics, and intelligent automation. These solutions help businesses improve efficiency, customer experience, and data-driven decision-making."
       }
     },
     {
@@ -185,7 +184,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "Trionova Technology",
+  "name": "Trionova Innovations",
   "url": "https://trionova.in"
 }
 </script>
@@ -211,11 +210,11 @@
         <section
             class="cover-background banner_sec main-banner-video full-screen ipad-top-space-margin py-0 md-h-740px sm-h-540px">
             <video autoplay muted loop playsinline class="trionova-banner-lap">
-                <source src="{{ asset('images/trionova/trio-vdo.mp4') }}" type="video/mp4">
+                <source src="{{ asset('images/trionova/trio-vdo.webm') }}" type="video/webm">
                 Your browser does not support the video tag.
             </video>
             <video autoplay muted loop playsinline class="trionova-banner-mobile">
-                <source src="{{ asset('images/trionova/trio-mob.mp4') }}" type="video/mp4">
+                <source src="{{ asset('images/trionova/trio-mob.webm') }}" type="video/webm">
                 Your browser does not support the video tag.
             </video>
 
@@ -654,7 +653,7 @@
                                 <a href="">
                                     <div class="portfolio-box">
                                         <div class="portfolio-image border-radius-6px">
-                                            <img src="images/images/TrinovaTech2.jpg" alt="Trionova technology portfolio" />
+                                            <img src="images/images/TrinovaTech2.jpg" alt="Trionova Innovations portfolio" />
                                         </div>
                                         <div class="portfolio-hover box-shadow-extra-large">
                                             <div class="bg-white d-flex align-items-center align-self-end text-start border-radius-4px ps-30px pe-30px pt-20px pb-20px lg-p-20px w-100">
@@ -672,7 +671,7 @@
                                 <a href="">
                                     <div class="portfolio-box">
                                         <div class="portfolio-image border-radius-6px">
-                                            <img src="images/images/TrinovaTech1.jpg" alt="Trionova technology portfolio" />
+                                            <img src="images/images/TrinovaTech1.jpg" alt="Trionova Innovations portfolio" />
                                         </div>
                                         <div class="portfolio-hover box-shadow-extra-large">
                                             <div class="bg-white d-flex align-items-center align-self-end text-start border-radius-4px ps-30px pe-30px pt-20px pb-20px lg-p-20px w-100">
@@ -735,8 +734,8 @@
                             to</span>
                         <h3 class="fw-600 text-dark-gray ls-minus-2px alt-font sm-w-80 xs-w-100 mx-auto sm-mb-20px">
                             Trionova
-                            Technologies</h3>
-                        <p>At Trionova Technology, we are a dynamic IT solutions provider specializing in a wide range of
+                            Innovations</h3>
+                        <p>At Trionova Innovations, we are a dynamic IT solutions provider specializing in a wide range of
                             services that help businesses thrive in today’s fast-paced digital landscape. </p>
                         <p>With a team of highly skilled professionals and a passion for innovation, we deliver cutting-edge
                             solutions tailored to your unique business needs.</p>
@@ -763,7 +762,7 @@
                                 <div class="atropos-rotate">
                                     <div class="atropos-inner">
                                         <div class="welcome-img">
-                                            <img src="{{ asset('images/trionova/Welcome-Trionova.webp') }}"
+                                            <img src="{{ asset('images/trionova/Welcome-Trionova.jpg') }}"
                                                 class="border-radius-10px w-100" alt="Mobile App Development Services">
                                         </div>
                                     </div>
@@ -778,10 +777,10 @@
                                     class="bg-solitude-blue text-uppercase fs-13 ps-25px pe-25px alt-font fw-600 text-light-red lh-40 sm-lh-55 border-radius-30px d-inline-block mb-25px">Welcome
                                     to</span>
                                 <h2 class="title pb-3">
-                                    Trionova Technologies
+                                    Trionova Innovations
                                 </h2>
                                 <!--<div class="desc pb-3">-->
-                                <!--    At Trionova Technologies, we are more than just an IT solutions provider — we are a-->
+                                <!--    At Trionova Innovations, we are more than just an IT solutions provider — we are a-->
                                 <!--    trusted partner in transforming businesses for the digital era. Headquartered in India,-->
                                 <!--    we specialize in delivering end-to-end technology services that empower enterprises,-->
                                 <!--    startups, and entrepreneurs to innovate, scale, and succeed in today’s highly-->
@@ -796,7 +795,7 @@
                                 <!--</div>-->
 
                                 <div class="desc pb-3">
-                                    Trionova Technologies is a trusted IT solutions partner helping businesses navigate and
+                                    Trionova Innovations is a trusted IT solutions partner helping businesses navigate and
                                     succeed in the digital era. Headquartered in India, we specialize in delivering
                                     end-to-end technology services that enable enterprises, startups, and entrepreneurs to
                                     innovate, scale, and stay competitive.
@@ -829,7 +828,7 @@
                     <div class="col-lg-3  mb-3">
                         <div id="card1" class="card card-section  wow fadeInDown" data-wow-delay="1.8s"
                             style="visibility: visible; animation-delay: 1.8s; animation-name: fadeInDown;">
-                            <img src="images/trionova/Icons 2/Scope.png" alt="Defined Scope Engagement">
+                            <img src="images/trionova/Icons 2/Scope.webp" alt="Defined Scope Engagement">
                             <p class="card__title frt">Defined Scope Engagement</p>
                             <div class="card__content">
                                 <p class="card__title">Defined Scope Engagement</p>
@@ -844,7 +843,7 @@
                     <div class="col-lg-3 mb-3">
                         <div id="card1" class="card card-bl card-section  wow fadeInDown" data-wow-delay="1.4s"
                             style="visibility: visible; animation-delay: 1.4s; animation-name: fadeInDown;">
-                            <img src="images/trionova/Icons 2/AdaptiveResourceAllocation.png"
+                            <img src="images/trionova/Icons 2/AdaptiveResourceAllocation.webp"
                                 alt="Adaptive Resource Allocation">
                             <p class="card__title frt">Adaptive Resource Allocation</p>
                             <div class="card__content">
@@ -861,7 +860,7 @@
                     <div class="col-lg-3">
                         <div id="card1" class="card card-section  wow fadeInDown" data-wow-delay="1s"
                             style="visibility: visible; animation-delay: 1s; animation-name: fadeInDown;">
-                            <img src="images/trionova/Icons 2/On-Demand-Talent-Augmentation.png" alt="On-Demand Talent">
+                            <img src="images/trionova/Icons 2/On-Demand-Talent-Augmentation.webp" alt="On-Demand Talent">
                             <p class="card__title frt">On-Demand Talent Augmentation</p>
                             <div class="card__content">
                                 <p class="card__title">On-Demand Talent Augmentation</p>
@@ -876,7 +875,7 @@
                     <div class="col-lg-3 ">
                         <div id="card1" class="card card-bl card-section  wow fadeInDown" data-wow-delay=".7s"
                             style="visibility: visible; animation-delay: 0.7s; animation-name: fadeInDown;">
-                            <img src="images/trionova/Icons 2/Best-in-business.png" alt="Best in Business">
+                            <img src="images/trionova/Icons 2/Best-in-business.webp" alt="Best in Business">
                             <p class="card__title frt">
                                 Best in Business</p>
                             <div class="card__content">
@@ -933,7 +932,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item box-shadow-extra-large h-250 md-mb-30px mb-3 active">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/SoftwareDevelopement.webp') }}"
+                                <img src="{{ asset('images/trionova/Range-of-services/software-development.webp') }}"
                                     alt="software development " class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
@@ -947,7 +946,7 @@
                                 <div class="content-hover w-100">
                                     <div class="text-dark-gray alt-font fw-700 fs-18 lh-28 m-auto mb-5px">Software
                                         Development </div>
-                                    <p>Trionova Technology provides expert software development services tailored to your
+                                    <p>Trionova Innovations provides expert software development services tailored to your
                                         business.</p>
                                     <a href="{{ url('/software-development') }}"
                                         class="btn btn-large btn-dark-gray btn-box-shadow btn-rounded mt-15px sm-mt-10px">
@@ -960,7 +959,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item h-250 box-shadow-extra-large md-mb-30px mb-3">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/mobile.webp') }}" alt="mobile"
+                                <img src="{{ asset('images/trionova/Range-of-services/Mobile-app-development.webp') }}" alt="mobile"
                                     class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
@@ -985,7 +984,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item box-shadow-extra-large h-250 md-mb-30px mb-3">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/AI.webp') }}" alt="AI" class="w-100 h-250" />
+                                <img src="{{ asset('images/trionova/Range-of-services/artificial-intelligence.webp') }}" alt="AI" class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
                                     <div class="alt-font fw-600 fs-22 lh-30 text-white w-60">AI</div>
@@ -1031,7 +1030,7 @@
                                 class="text-center d-flex flex-column align-items-center justify-content-center sliding-box-content bg-white p-60px xxl-p-50px xl-p-40px lg-p-35px last-paragraph-no-margin">
                                 <div class="content-hover w-100">
                                     <div class="text-dark-gray alt-font fw-700 fs-18 lh-28 m-auto mb-5px">Support </div>
-                                    <p>At Trionova Technology, we take pride in being a top-tier solution provider with a
+                                    <p>At Trionova Innovations, we take pride in being a top-tier solution provider with a
                                         vision </p>
                                     <a href="{{ url('Support') }}"
                                         class="btn btn-large btn-dark-gray btn-box-shadow btn-rounded mt-15px sm-mt-10px">
@@ -1082,7 +1081,7 @@
                                 class="text-center d-flex flex-column align-items-center justify-content-center sliding-box-content bg-white p-60px xxl-p-50px xl-p-40px lg-p-35px last-paragraph-no-margin">
                                 <div class="content-hover w-100">
                                     <div class="text-dark-gray alt-font fw-700 fs-18 lh-28 m-auto mb-5px">Consulting</div>
-                                    <p>At Trionova Technology, we take pride in being a top-tier solution provider with a
+                                    <p>At Trionova Innovations, we take pride in being a top-tier solution provider with a
                                         vision for building a better</p>
                                     <a href="{{ url('/consulting') }}"
                                         class="btn btn-large btn-dark-gray btn-box-shadow btn-rounded mt-15px sm-mt-10px">
@@ -1102,7 +1101,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item box-shadow-extra-large h-250 md-mb-30px mb-3">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/services/Flutter-Development.webp') }}"
+                                <img src="{{ asset('images/trionova/Range-of-services/flutter-development.webp') }}"
                                     alt="AI" class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
@@ -1131,7 +1130,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item box-shadow-extra-large h-250 md-mb-30px active mb-3">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/services/Product-Development.webp') }}"
+                                <img src="{{ asset('images/trionova/Range-of-services/product-development.webp') }}"
                                     alt="cloud" class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
@@ -1158,7 +1157,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item box-shadow-extra-large h-250 md-mb-30px mb-3">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/services/UI-UX-Design.webp') }}" alt="AI"
+                                <img src="{{ asset('images/trionova/Range-of-services/ui-ux.webp') }}" alt="AI"
                                     class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
@@ -1191,7 +1190,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item h-250 box-shadow-extra-large md-mb-30px mb-3">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/services/Web-Development.webp') }}" alt="support"
+                                <img src="{{ asset('images/trionova/Range-of-services/website-development.webp') }}" alt="support"
                                     class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
@@ -1218,7 +1217,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item box-shadow-extra-large h-250 md-mb-30px mb-3">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/services/Search-Engine-Optimization.webp') }}"
+                                <img src="{{ asset('images/trionova/Range-of-services/seo-smm.webp') }}"
                                     alt="cloud" class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
@@ -1245,7 +1244,7 @@
                         <!-- start interactive banners item -->
                         <div class="sliding-box-item box-shadow-extra-large h-250 md-mb-30px active mb-3">
                             <div class="sliding-box-img position-relative">
-                                <img src="{{ asset('images/trionova/services/Google-Services.webp') }}" alt="AI"
+                                <img src="{{ asset('images/trionova/Range-of-services/google-service.webp') }}" alt="AI"
                                     class="w-100 h-250" />
                                 <div
                                     class="overlay-contnet w-100 h-100 d-flex flex-column align-items-center justify-content-center z-index-2 text-center">
@@ -2205,13 +2204,13 @@
                                 <h5 class="accordion-header" id="faq-1">
                                     <button class="accordion-button" type="button" data-bs-toggle="collapse"
                                         data-bs-target="#collapse-1" aria-expanded="true">
-                                        1. What AI solutions does Trionova Technology offer for businesses?
+                                        1. What AI solutions does Trionova Innovations offer for businesses?
                                     </button>
                                 </h5>
                                 <div id="collapse-1" class="accordion-collapse collapse show" aria-labelledby="faq-1"
                                     data-bs-parent="#accordionExample">
                                     <div class="accordion-body">
-                                        Trionova Technology provides advanced AI services including machine learning,
+                                        Trionova Innovations provides advanced AI services including machine learning,
                                         natural language processing, predictive analytics, and intelligent automation. These
                                         solutions help businesses improve efficiency, customer experience, and data-driven
                                         decision-making.

@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Top Engineering Company in Toronto | Trionova Technology')
+@section('title', 'Top Engineering Company in Toronto | Trionova Innovations')
 
 @section('content')
     <head>
@@ -21,7 +21,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('config', 'G-244KHB99SM');
 </script>
 
-        <title>Top Engineering Compnay in Toronto | Trionova Technology</title> 
+        <title>Top Engineering Compnay in Toronto | Trionova Innovations</title> 
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
@@ -106,7 +106,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="col-xxl-8 col-lg-5" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 300, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <div class="mb-60px sm-mb-30px last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Cloud Services</span>
-                            <p>Trionova Technology offers premier cloud services designed to elevate your business to new heights. Our comprehensive cloud solutions include cloud hosting, migration, and management, ensuring seamless integration with your existing systems. We prioritize security and scalability, providing reliable infrastructure that grows with your needs. Our expert team guides you through every step, from planning to deployment, ensuring minimal disruption to your operations. With a focus on innovation and performance, Trionova Technology delivers tailored cloud services that empower your organization to enhance productivity, reduce costs, and improve collaboration. Experience the best in cloud technology with Trionova—your partner for success.</p>
+                            <p>Trionova Innovations offers premier cloud services designed to elevate your business to new heights. Our comprehensive cloud solutions include cloud hosting, migration, and management, ensuring seamless integration with your existing systems. We prioritize security and scalability, providing reliable infrastructure that grows with your needs. Our expert team guides you through every step, from planning to deployment, ensuring minimal disruption to your operations. With a focus on innovation and performance, Trionova Innovations delivers tailored cloud services that empower your organization to enhance productivity, reduce costs, and improve collaboration. Experience the best in cloud technology with Trionova—your partner for success.</p>
                         </div>
                         <div class="mb-60px sm-mb-30px last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">AI</span>
@@ -114,11 +114,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div> 
                         <div class="mb-60px sm-mb-30px last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Products</span>
-                            <p>wTrionova Technology provides innovative solutions across industries with cutting-edge products like Open AI integration for businesses, Scribe for streamlined content management, and robust apps for taxi food delivery and grocery services. Elevate your business efficiency with AI-driven solutions and user-friendly apps for seamless operations. Whether you're looking to enhance your customer experience or streamline logistics, Trionova offers tailor-made solutions focusing on performance, scalability, and reliability. Boost your online presence with our tech-powered services, optimized for modern needs. Stay ahead with Trionova Technology's transformative solutions.</p>
+                            <p>wTrionova Innovations provides innovative solutions across industries with cutting-edge products like Open AI integration for businesses, Scribe for streamlined content management, and robust apps for taxi food delivery and grocery services. Elevate your business efficiency with AI-driven solutions and user-friendly apps for seamless operations. Whether you're looking to enhance your customer experience or streamline logistics, Trionova offers tailor-made solutions focusing on performance, scalability, and reliability. Boost your online presence with our tech-powered services, optimized for modern needs. Stay ahead with Trionova Innovations' transformative solutions.</p>
                         </div>
                         <div class="last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Data Science</span>
-                            <p> Our cutting-edge Data Science solutions are tailored to drive business growth. Our expert team leverages AI, machine learning, and advanced analytics to transform raw data into actionable insights. With industry-leading practices, we help businesses enhance decision-making, optimize operations, and predict trends. Trust Trionova Technology for scalable, innovative solutions that turn data into success. Discover the future of data-driven strategies with us and stay ahead in the competitive market. Partner with Trionova to elevate your data game today!</p>
+                            <p> Our cutting-edge Data Science solutions are tailored to drive business growth. Our expert team leverages AI, machine learning, and advanced analytics to transform raw data into actionable insights. With industry-leading practices, we help businesses enhance decision-making, optimize operations, and predict trends. Trust Trionova Innovations for scalable, innovative solutions that turn data into success. Discover the future of data-driven strategies with us and stay ahead in the competitive market. Partner with Trionova to elevate your data game today!</p>
                         </div>
                     </div>
                 </div>

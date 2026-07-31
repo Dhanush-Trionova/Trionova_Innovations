@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Top Digital Marketing Company in Canada | Trionova Technology')
+@section('title', 'Top Digital Marketing Company in Canada | Trionova Innovations')
 
 @section('content')
 
@@ -26,15 +26,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
 
 
-        <!--<title>Top Digital Marketing Company in Canada | Trionova Technology</title> -->
+        <!--<title>Top Digital Marketing Company in Canada | Trionova Innovations</title> -->
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-        <meta name="description" content="Trionova Technology offers digital marketing solutions, specializing in UI/UX design, website development, SEO & SEM, and Google services to enhance your online presence and drive growth.">
+        <meta name="description" content="Trionova Innovations offers digital marketing solutions, specializing in UI/UX design, website development, SEO & SEM, and Google services to enhance your online presence and drive growth.">
         <!--<link rel="canonical" href="https://www.trionova.in"/>-->
-        <meta property="og:title" content="Top Digital Marketing Company in Canada | Trionova Technology" />
-        <meta property="og:description" content="Trionova Technology provides cutting-edge digital marketing solutions, specializing in UI/UX design, website development, SEO and SEM strategies, as well as Google services. Our mission is to enhance your online presence, optimize user engagement, and drive business growth." />
+        <meta property="og:title" content="Top Digital Marketing Company in Canada | Trionova Innovations" />
+        <meta property="og:description" content="Trionova Innovations provides cutting-edge digital marketing solutions, specializing in UI/UX design, website development, SEO and SEM strategies, as well as Google services. Our mission is to enhance your online presence, optimize user engagement, and drive business growth." />
         <!--<meta property="og:url" content="https://www.trionova.in/DigitalPrograming.html" />-->
         <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
@@ -82,7 +82,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="col-xl-5 col-lg-6 offset-xl-1 text-center text-md-start" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">Digital Marketing Solutions </h2>
-                        <p class="w-85 sm-w-100">Boost your company's online presence with Trionova Technology's comprehensive digital marketing services. We specialize in UI/UX design to enhance user experiences, website development for optimized functionality, and top-notch SEO and SEM strategies to increase visibility and drive traffic. Our expertise in Google Services ensures your brand stays ahead in the digital landscape. With a data-driven approach and a focus on results, we help you grow your business through tailored solutions that meet your unique needs. Trust Trionova to elevate your digital marketing strategy and deliver measurable success.</p>
+                        <p class="w-85 sm-w-100">Boost your company's online presence with Trionova Innovations' comprehensive digital marketing services. We specialize in UI/UX design to enhance user experiences, website development for optimized functionality, and top-notch SEO and SEM strategies to increase visibility and drive traffic. Our expertise in Google Services ensures your brand stays ahead in the digital landscape. With a data-driven approach and a focus on results, we help you grow your business through tailored solutions that meet your unique needs. Trust Trionova to elevate your digital marketing strategy and deliver measurable success.</p>
                 
                     </div>
             
@@ -105,15 +105,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="mb-60px sm-mb-30px last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Website Development</span>
-                            <p>At Trionova Technology, we create stunning, responsive websites that combine aesthetics with functionality. Our expert team specializes in designing user-friendly websites that enhance user experience (UX) and improve your online presence. From sleek layouts to intuitive navigation, we ensure every design element is optimized for SEO, fast loading, and mobile responsiveness. Whether you need a corporate site, an e-commerce platform, or a custom web solution, our designs are tailored to your business goals. Elevate your brand with a modern website that not only looks great but also drives engagement and conversions. Trust Trionova for exceptional web design solutions.</p>
+                            <p>At Trionova Innovations, we create stunning, responsive websites that combine aesthetics with functionality. Our expert team specializes in designing user-friendly websites that enhance user experience (UX) and improve your online presence. From sleek layouts to intuitive navigation, we ensure every design element is optimized for SEO, fast loading, and mobile responsiveness. Whether you need a corporate site, an e-commerce platform, or a custom web solution, our designs are tailored to your business goals. Elevate your brand with a modern website that not only looks great but also drives engagement and conversions. Trust Trionova for exceptional web design solutions.</p>
                         </div> 
                         <div class="mb-60px sm-mb-30px last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">SEO & SEM</span>
-                            <p>Boost your website’s performance with Trionova Technology’s expert SEO (Search Engine Optimization) and SEM (Search Engine Marketing) services. Our SEO strategies ensure your site ranks higher on search engines, driving organic traffic through optimized keywords, high-quality content, and technical enhancements. Combined with our SEM solutions, including paid search ads and Google Ads campaigns, we help you reach targeted audiences effectively. Our data-driven approach focuses on improving your online visibility, increasing conversions, and achieving sustainable growth. Partner with Trionova Technology for tailored SEO and SEM strategies that deliver measurable results for your business.</p>
+                            <p>Boost your website’s performance with Trionova Innovations’ expert SEO (Search Engine Optimization) and SEM (Search Engine Marketing) services. Our SEO strategies ensure your site ranks higher on search engines, driving organic traffic through optimized keywords, high-quality content, and technical enhancements. Combined with our SEM solutions, including paid search ads and Google Ads campaigns, we help you reach targeted audiences effectively. Our data-driven approach focuses on improving your online visibility, increasing conversions, and achieving sustainable growth. Partner with Trionova Innovations for tailored SEO and SEM strategies that deliver measurable results for your business.</p>
                         </div>
                         <div class="last-paragraph-no-margin"> 
                             <span class="d-inline-block fs-15 text-uppercase fw-700 text-black mb-5px">Google Services</span>
-                            <p> At Trionova Technology, we offer expert Google Services to help your business thrive online. From Google Ads management to Google Analytics, our certified professionals ensure that your campaigns are optimized for success. We specialize in Google My Business setup and optimization, ensuring your company ranks higher in local searches. Our services include Google Search Console insights to improve your site’s SEO performance and visibility. With a data-driven approach, Trionova Technology helps you leverage the full power of Google’s tools to increase traffic, boost conversions, and grow your brand’s online presence effectively.</p>
+                            <p> At Trionova Innovations, we offer expert Google Services to help your business thrive online. From Google Ads management to Google Analytics, our certified professionals ensure that your campaigns are optimized for success. We specialize in Google My Business setup and optimization, ensuring your company ranks higher in local searches. Our services include Google Search Console insights to improve your site’s SEO performance and visibility. With a data-driven approach, Trionova Innovations helps you leverage the full power of Google’s tools to increase traffic, boost conversions, and grow your brand’s online presence effectively.</p>
                         </div>
                     </div>
                 </div>

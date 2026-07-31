@@ -36,7 +36,7 @@
         gtag('config', 'G-244KHB99SM');
     </script>
 
-    <title>Best UI/UX Design Companies in Chennai | Trionova Technology </title>
+    <title>Best UI/UX Design Companies in Chennai | Trionova Innovations </title>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="author" content="ThemeZaa">
@@ -44,9 +44,9 @@
     <meta name="description"
         content="Trionova offers expert UI/UX design services in Chennai. We craft user-friendly, engaging, and responsive interfaces to deliver seamless digital experiences.">
     <!--<link rel="canonical" href="http://www.trionova.in/ui-ux-design" />-->
-    <meta property="og:title" content="Best UI/UX Design Companies in Chennai | Trionova Technology" />
+    <meta property="og:title" content="Best UI/UX Design Companies in Chennai | Trionova Innovations" />
     <meta property="og:description"
-        content="Trionova Technology, a premier UI/UX design company based in Chennai, India, excels in creating outstanding digital experiences for websites and mobile applications." />
+        content="Trionova Innovations, a premier UI/UX design company based in Chennai, India, excels in creating outstanding digital experiences for websites and mobile applications." />
     <!--<meta property="og:url" content="https://www.trionova.in/ui-ux-design" />-->
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
@@ -76,10 +76,10 @@
   {
    "@type":"Service",
    "name":"UI UX Design Company in Chennai",
-   "description":"Trionova Technology provides professional UI/UX design services including user interface design, user experience optimization, wireframing, prototyping, and usability testing.",
+   "description":"Trionova Innovations provides professional UI/UX design services including user interface design, user experience optimization, wireframing, prototyping, and usability testing.",
    "provider":{
      "@type":"Organization",
-     "name":"Trionova Technology",
+     "name":"Trionova Innovations",
      "url":"https://trionova.in"
    },
    "areaServed":{
@@ -216,7 +216,7 @@
                             Chennai, India
                         </h1>
                         <p class="desc text-dark ">
-                            Trionova Technologies specializes in UI/UX design that blends creativity with usability,
+                            Trionova Innovations specializes in UI/UX design that blends creativity with usability,
                             delivering digital experiences that are simple, engaging, and impactful.
                         </p>
                         <div class="btn-part mt-2">
@@ -255,7 +255,7 @@
                 <div class="row">
                     <div class="col-lg-12 col-lg-offset-2">
                         <h1 class="fw-700">Top UI/UX Design Company in Chennai, India</h1>
-                        <p>Trionova Technologies specializes in UI/UX design that blends creativity with usability,
+                        <p>Trionova Innovations specializes in UI/UX design that blends creativity with usability,
                             delivering digital experiences that are simple, engaging, and impactful.</p>
                         <ul class="list-inline lead">
                             {{-- <li><a href="#multipage" class="btn btn-border btn-lg page-scroll">Choose your demo</a></li> --}}
@@ -293,7 +293,7 @@
                                 Best UI/UX Design and Development
                             </h2>
                             <div class="desc pb-3">
-                                Trionova Technology crafts exceptional UI/UX experiences that not only cater to user
+                                Trionova Innovations crafts exceptional UI/UX experiences that not only cater to user
                                 needs but also seamlessly align with organizational objectives. Our dedicated UX/UI
                                 designers aim to create intuitive, scalable, and highly appealing designs. We specialize
                                 in transforming innovative ideas into flawless, adaptable, and robust digital solutions
@@ -381,7 +381,7 @@
                                 Best UI/UX Design and Development
                             </h2>
                             <div class="desc pb-5">
-                                <p class="mb-2">At Trionova Technology, we begin by understanding the user’s context
+                                <p class="mb-2">At Trionova Innovations, we begin by understanding the user’s context
                                     and desired outcomes. This data is used to create wireframes and prototypes,
                                     continuously refined through iterative processes. Each iteration brings the design
                                     closer to a perfect balance between functionality and aesthetics.</p>
@@ -685,7 +685,7 @@
                     </div>
                     <div class="col-lg-12 text-center mb-2 md-mb">
                         <h2 class="title text-dark testi-title">
-                            UI/UX Development Offerings by Trionova Technology
+                            UI/UX Development Offerings by Trionova Innovations
                         </h2>
                     </div>
                 </div>
@@ -1263,7 +1263,7 @@
                                             class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                             <span class="fw-800 text-dark-gray">Website Development</span>
                                             <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website
-                                                designed by Trionova Technology has exceeded my expectations! It's visually
+                                                designed by Trionova Innovations has exceeded my expectations! It's visually
                                                 stunning, user-friendly, and optimized for search engines. Our online sales
                                                 have skyrocketed since the launch. The team was professional and responsive
                                                 throughout the entire process.</span>

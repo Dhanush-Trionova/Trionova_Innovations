@@ -53,10 +53,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   {
    "@type":"Service",
    "name":"Flutter App Development Company in Chennai",
-   "description":"Trionova Technology offers professional Flutter app development services to build high-performance cross-platform mobile applications for Android and iOS.",
+   "description":"Trionova Innovations offers professional Flutter app development services to build high-performance cross-platform mobile applications for Android and iOS.",
    "provider":{
      "@type":"Organization",
-     "name":"Trionova Technology",
+     "name":"Trionova Innovations",
      "url":"https://trionova.in"
    },
    "areaServed":{
@@ -2030,7 +2030,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                     <div class="col-lg-6 text-center position-relative">
 
-                        <!--<h2 class="fw-700 alt-font text-dark-gray ls-minus-1px">Trionova Technology Custom Mobile App-->
+                        <!--<h2 class="fw-700 alt-font text-dark-gray ls-minus-1px">Trionova Innovations Custom Mobile App-->
                         <!--    Development Roadmap </h2>-->
                         <!--<p>We offer a comprehensive roadmap for mobile app development, guiding your project from concept to-->
                         <!--    launch and beyond. Using an agile methodology, we ensure each phase is executed professionally,-->

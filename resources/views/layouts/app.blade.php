@@ -56,7 +56,7 @@
     <link rel="stylesheet" type="text/css" href="{{ asset('/css/owl.carousel.css') }}">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     {{-- <link rel="shortcut icon" href="{{ asset('images/favicon.png') }}"> --}}
-  
+
     {{--  --}}
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
     <link rel="stylesheet"
@@ -94,26 +94,51 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
 
 
+    <script>
+        let recaptchaLoaded = false;
+
+        function loadRecaptcha() {
+            if (recaptchaLoaded) return;
+
+            const script = document.createElement('script');
+            script.src = 'https://www.google.com/recaptcha/api.js';
+            script.async = true;
+            script.defer = true;
+
+            document.body.appendChild(script);
+
+            recaptchaLoaded = true;
+        }
+    </script>
+
     <script defer>
-        $('.testimonials-carousel').owlCarousel({
-            loop: true,
-            margin: 25,
-            nav: false,
-            dots: true,
-            autoplay: true,
-            autoplayTimeout: 5000,
-            smartSpeed: 800,
-            responsive: {
-                0: {
-                    items: 1
-                },
-                768: {
-                    items: 2
-                },
-                1200: {
-                    items: 3
-                }
+        document.addEventListener("DOMContentLoaded", function() {
+
+            if ($('.testimonials-carousel').length) {
+
+                $('.testimonials-carousel').owlCarousel({
+                    loop: true,
+                    margin: 25,
+                    nav: false,
+                    dots: true,
+                    autoplay: true,
+                    autoplayTimeout: 5000,
+                    smartSpeed: 800,
+                    responsive: {
+                        0: {
+                            items: 1
+                        },
+                        768: {
+                            items: 2
+                        },
+                        1200: {
+                            items: 3
+                        }
+                    }
+                });
+
             }
+
         });
     </script>
 
@@ -123,10 +148,18 @@
             return urlParams.get(param);
         }
 
-        document.getElementById('gclid').value = getParam('gclid') || '';
-        document.getElementById('utm_source').value = getParam('utm_source') || '';
-        document.getElementById('utm_medium').value = getParam('utm_medium') || '';
-        document.getElementById('utm_campaign').value = getParam('utm_campaign') || '';
+        ['gclid', 'utm_source', 'utm_medium', 'utm_campaign'].forEach(function(id) {
+            const field = document.getElementById(id);
+
+            if (field) {
+                field.value = getParam(id) || '';
+            }
+        });
+
+        // document.getElementById('gclid').value = getParam('gclid') || '';
+        // document.getElementById('utm_source').value = getParam('utm_source') || '';
+        // document.getElementById('utm_medium').value = getParam('utm_medium') || '';
+        // document.getElementById('utm_campaign').value = getParam('utm_campaign') || '';
     </script>
 
     <script>

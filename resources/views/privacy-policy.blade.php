@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Privacy Policy - Trionova Technology - Top IT Solutions Company')
+@section('title', 'Privacy Policy - Trionova Innovations - Top IT Solutions Company')
 
 
 
@@ -40,18 +40,18 @@
         gtag('config', 'G-244KHB99SM');
     </script>
 
-    <title>Privacy Policy - Trionova Technology - Top IT Solutions Company</title>
+    <title>Privacy Policy - Trionova Innovations - Top IT Solutions Company</title>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="author" content="ThemeZaa">
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
-        content="Read Trionova Technology’s Privacy Policy to understand how we collect, use, and protect your personal information and data securely.">
+        content="Read Trionova Innovations’ Privacy Policy to understand how we collect, use, and protect your personal information and data securely.">
     <!--<link rel="canonical" href="https://www.trionova.in" />-->
     <meta property="og:title"
-        content="Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions" />
+        content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
     <meta property="og:description"
-        content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
+        content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
     <!--<meta property="og:url" content="https://www.trionova.in" />-->
     <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
     <meta property="og:image:width" content="1200" />
@@ -110,13 +110,13 @@
                 <div class="row align-items-center">
                     <!--<div class="col-lg-6 md-mb-50px sm-mb-30px">-->
                     <!--    <figure class="position-relative mb-0 overflow-hidden"> -->
-                    <!--        <img src="images/about.jpg" class="w-100" alt="About Trionova Technology"> -->
+                    <!--        <img src="images/about.jpg" class="w-100" alt="About Trionova Innovations"> -->
 
                     <!--    </figure>-->
                     <!--</div>-->
                     <!--<div class="col-xl-5 col-lg-6 offset-xl-1 text-center text-md-start" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>-->
                     <!--    <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">We're a creative digital agency.</h2>-->
-                    <!--    <p class="w-85 sm-w-100">At Trionova Technology, we are a dynamic IT solutions provider specializing in a wide range of services that help businesses thrive in today’s fast-paced digital landscape. With a team of highly skilled professionals and a passion for innovation, we deliver cutting-edge solutions tailored to your unique business needs.</p>-->
+                    <!--    <p class="w-85 sm-w-100">At Trionova Innovations, we are a dynamic IT solutions provider specializing in a wide range of services that help businesses thrive in today’s fast-paced digital landscape. With a team of highly skilled professionals and a passion for innovation, we deliver cutting-edge solutions tailored to your unique business needs.</p>-->
 
                     <!--    <div class="d-inline-block w-100 mt-15px sm-mt-0">-->
                     <!--        <a href="#" class="btn btn-large btn-dark-gray btn-box-shadow d-inline-block align-middle me-20px sm-me-0 sm-mb-30px">Let's talk now<i class="fa-regular fa-envelope"></i></a>-->
@@ -131,11 +131,11 @@
 
 
                         <p>
-                            At <strong>Trionova Technologies Pvt Ltd</strong>, we specialize in <strong>software development
+                            At <strong>Trionova Innovations Pvt Ltd</strong>, we specialize in <strong>software development
                                 and technology solutions</strong>,
                             which are <strong> intangible products and services</strong>. Due to the nature of our business,
                             refunds are <strong>only applicable under specific circumstances</strong> and at
-                            the sole discretion of<strong> Trionova Technologies.</strong>
+                            the sole discretion of<strong> Trionova Innovations.</strong>
                         </p>
 
                         <span class="fs-17 alt-font fw-600 text-dark-gray d-block lh-26 mb-2">Cancellation Policy</span>
@@ -246,7 +246,7 @@
 
 
                         <p>
-                            This policy ensures that <strong>Trionova Technologies retains control over the refund process
+                            This policy ensures that <strong>Trionova Innovations retains control over the refund process
                                 while providing fair resolutions</strong> for clients.
                         </p>
 

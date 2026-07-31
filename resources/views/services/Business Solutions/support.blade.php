@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'Top IT Support Services in Chennai - Trionova Technology')
+@section('title', 'Top IT Support Services in Chennai - Trionova Innovations')
 @section('content')
 
 
@@ -23,12 +23,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('config', 'G-244KHB99SM');
 </script>
 
-        {{-- <title>Top IT Support Services in Chennai - Trionova Technology</title> --}}
+        {{-- <title>Top IT Support Services in Chennai - Trionova Innovations</title> --}}
        
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Enhance your IT operations with managed IT services, offering 24/7 remote Hybrid IT solutions. Minimize downtime, boost customer satisfaction, and ensure seamless business performance.">
         <!--<link rel="canonical" href="https://www.trionova.in"/>-->
-        <meta property="og:title" content="Trionova Technology | Best Support and Consulting Service Company in Chennai" />
+        <meta property="og:title" content="Trionova Innovations | Best Support and Consulting Service Company in Chennai" />
         <meta property="og:description" content="Enhance your IT operations with comprehensive managed IT services, delivering 24/7 remote and hybrid IT solutions. Reduce downtime, improve customer satisfaction, and maintain seamless business performance with expert support tailored to your needs." />
         <!--<meta property="og:url" content="https://www.trionova.in/Support" />-->
         <!--<meta property="og:image" content="https://www.trionova.in/images/logo.png" />-->
@@ -44,12 +44,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
              <!--<meta name="twitter:url" content="https://www.trionova.in/Support">-->
               <!--<meta property="og:url" content="https://www.trionova.in/Support">-->
               
-              {{-- <title>Top IT Support Services in Chennai - Trionova Technology</title> --}}
+              {{-- <title>Top IT Support Services in Chennai - Trionova Innovations</title> --}}
        
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-        <meta name="description" content="Enhance your IT operations with managed IT services, offering 24/7 remote Hybrid IT solutions. Minimize downtime, boost customer satisfaction, and ensure seamless business performance.">
         {{-- <link rel="canonical" href="https://www.trionova.in"/> --}}
-        <meta property="og:title" content="Trionova Technology | Best Support and Consulting Service Company in Chennai" />
+        <meta property="og:title" content="Trionova Innovations | Best Support and Consulting Service Company in Chennai" />
         <meta property="og:description" content="Enhance your IT operations with comprehensive managed IT services, delivering 24/7 remote and hybrid IT solutions. Reduce downtime, improve customer satisfaction, and maintain seamless business performance with expert support tailored to your needs." />
         {{-- <meta property="og:url" content="https://www.trionova.in/Support" /> --}}
         <!--<meta property="og:image" content="https://www.trionova.in/images/logo.png" />-->
@@ -113,7 +112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="col-xl-5 col-lg-6 offset-xl-1 text-center text-md-start" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">Support </h2>
-                        <p class="w-85 sm-w-100">At Trionova Technology, we take pride in being a top-tier solution provider with a vision for building a better, sustainable future. Embark on a journey towards strategic sustainability consulting and spark meaningful change.</p>
+                        <p class="w-85 sm-w-100">At Trionova Innovations, we take pride in being a top-tier solution provider with a vision for building a better, sustainable future. Embark on a journey towards strategic sustainability consulting and spark meaningful change.</p>
                 
 
                         <h5 class="text-dark-gray fw-600 alt-font highlight-separator-small">Why Opt for Managed IT Services?</h5>
@@ -132,8 +131,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="row">
                     <div class="col-lg-5 md-mb-20px sm-mb-0 appear anime-child anime-complete" data-anime="{ &quot;el&quot;: &quot;childs&quot;, &quot;translateY&quot;: [15, 0], &quot;opacity&quot;: [0,1], &quot;duration&quot;: 600, &quot;delay&quot;: 0, &quot;staggervalue&quot;: 300, &quot;easing&quot;: &quot;easeOutQuad&quot; }"> 
                         <div class="position-sticky top-100px">
-                            <h3 class="text-dark-gray fw-600 ls-minus-2px alt-font" style="">Elevate Your Business Aspirations with Trionova Technology</h3> 
-                        <p>Trionova stands as a beacon of expertise, empowering businesses to swiftly achieve their ambitions while mitigating risk. As an IT and Support powerhouse, Trionova Technology aids clients in seamlessly aligning technology with their strategic goals.</p>
+                            <h3 class="text-dark-gray fw-600 ls-minus-2px alt-font" style="">Elevate Your Business Aspirations with Trionova Innovations</h3> 
+                        <p>Trionova stands as a beacon of expertise, empowering businesses to swiftly achieve their ambitions while mitigating risk. As an IT and Support powerhouse, Trionova Innovations aids clients in seamlessly aligning technology with their strategic goals.</p>
                         <p>Whether you're delving into Wireless Networking, fortifying Data Backup, or exploring a host of IT services, Trionova’s deep well of knowledge ensures you grasp your current landscape and craft a tailored strategy that precisely fits your needs.</p>
                         </div>
                         
@@ -171,7 +170,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="fs-19 fw-600 text-dark-gray w-90 xl-w-100 sm-mb-10px">Program & Project Oversight</div>
                             </div>
                             <div class="col-md-7 last-paragraph-no-margin">
-                                <p>Managing an array of projects—both substantial and minor—can become overwhelming as priorities stack up. Effective organization, tracking, and planning are essential. A project manager brings order to the chaos, ensuring timelines are met, resources are allocated, and communication flows smoothly. Instead of expanding your workforce, let Trionova Technology’s project management experts step in to fortify your team. With our Program and Project Oversight Services, we handle every aspect of project management, from meticulous planning and resource coordination to staff motivation and rigorous reporting. We’ll keep your initiatives on track while you stay informed every step of the way.</p>
+                                <p>Managing an array of projects—both substantial and minor—can become overwhelming as priorities stack up. Effective organization, tracking, and planning are essential. A project manager brings order to the chaos, ensuring timelines are met, resources are allocated, and communication flows smoothly. Instead of expanding your workforce, let Trionova Innovations’ project management experts step in to fortify your team. With our Program and Project Oversight Services, we handle every aspect of project management, from meticulous planning and resource coordination to staff motivation and rigorous reporting. We’ll keep your initiatives on track while you stay informed every step of the way.</p>
                             </div>
                         </div>
                     </div>
@@ -766,7 +765,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Website Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Technology has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Innovations has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sarah K. | Founder of Fashion Forward</span>
                                         </div>
                                     </div>
@@ -786,7 +785,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Mobile App Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Technology took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Innovations took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sophia M. | Owner of FitTrack App</span>
                                         </div>
                                     </div>

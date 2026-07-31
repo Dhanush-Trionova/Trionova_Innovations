@@ -33,7 +33,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="keywords" content="cloud computing companies, cloud computing solutions, cloud computing provider, cloud computing">
         <meta name="description" content="Expert cloud consulting services for AWS, Azure, and more. Enhance your business with secure, scalable cloud strategies tailored to your needs.">
         <!--<link rel="canonical" href="https://www.trionova.in"/>-->
-        <meta property="og:title" content="Trionova Technology | Top Cloud  Service Provider Company in Chennai" />
+        <meta property="og:title" content="Trionova Innovations | Top Cloud  Service Provider Company in Chennai" />
         <meta property="og:description" content="We provide expert cloud consulting services for AWS, Azure, and other platforms. Empower your business with secure, scalable, and customized cloud strategies designed to meet your unique requirements." />
         <!--<meta property="og:url" content="https://www.trionova.in/CloudServices.html" />-->
         <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
@@ -140,7 +140,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="col-xl-6 col-lg-6  text-center text-md-start" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
                         <div class="bg-base-color fw-600 lh-30 text-white text-uppercase border-radius-30px ps-20px pe-20px fs-11 mb-25px d-inline-block" style="">Exceed Expectations with Cutting-Edge Technology</div>
                         <h2 class="text-dark-gray fw-600 alt-font highlight-separator-small">Elevate Efficiency and Scale Effortlessly with our Cloud Advisory Services </h2>
-                        <p class="w-85 sm-w-100">At Trionova Technology, we specialize in unlocking the full potential of cloud technology for your business. Our cloud consulting expertise is centered around amplifying operational efficiency, driving cost reductions, and facilitating seamless scalability. Through our bespoke cloud strategies, we empower your organization to innovate consistently and achieve sustainable success.</p>
+                        <p class="w-85 sm-w-100">At Trionova Innovations, we specialize in unlocking the full potential of cloud technology for your business. Our cloud consulting expertise is centered around amplifying operational efficiency, driving cost reductions, and facilitating seamless scalability. Through our bespoke cloud strategies, we empower your organization to innovate consistently and achieve sustainable success.</p>
                         <div class="accordion accordion-style-05" id="accordion-style-05" data-anime='{ "el": "childs", "translateY": [-30, 0], "perspective": [1200,1200], "scale": [1.1, 1], "rotateX": [50, 0], "opacity": [0,1], "duration": 800, "delay": 200, "staggervalue": 300, "easing": "easeOutQuad" }'>
                             <!-- start accordion item -->
                             <div class="accordion-item bg-white active-accordion">
@@ -609,7 +609,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Website Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Technology has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">he website designed by Trionova Innovations has exceeded my expectations! It's visually stunning, user-friendly, and optimized for search engines. Our online sales have skyrocketed since the launch. The team was professional and responsive throughout the entire process.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sarah K. | Founder of Fashion Forward</span>
                                         </div>
                                     </div>
@@ -629,7 +629,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                      
                                         <div class="col-lg-12 col-md-12 cusWidth last-paragraph-no-margin text-center text-md-start">
                                            <span class="fw-800 text-dark-gray">Mobile App Development</span>
-                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Technology took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
+                                            <span class="mb-5px d-table fs-18 lh-30 fw-500 text-dark-gray">Trionova Innovations took our vision for a fitness app and brought it to life. The app is intuitive, sleek, and has received rave reviews from our users. Their development team was attentive, and we couldn’t have asked for a better partner.</span>
                                             <span class="fs-15 text-uppercase fw-800 text-dark-gray ls-05px">Sophia M. | Owner of FitTrack App</span>
                                         </div>
                                     </div>
@@ -809,13 +809,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
                                     <a href="#" data-bs-toggle="collapse" data-bs-target="#accordion-style-01-07" aria-expanded="false" data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
-                                            <i class="feather icon-feather-plus"></i><span class="fw-500 fs-17"> What makesTrionova Technology the Best Cloud Service Provider Company in Canada?</span>
+                                            <i class="feather icon-feather-plus"></i><span class="fw-500 fs-17"> What makesTrionova Innovations the Best Cloud Service Provider Company in Canada?</span>
                                         </div>
                                     </a>
                                 </div>
                                 <div id="accordion-style-01-07" class="accordion-collapse collapse" data-bs-parent="#accordion-style-01">
                                     <div class="accordion-body last-paragraph-no-margin border-bottom border-color-light-medium-gray">
-                                        <p>Trionova Technology  offers tailored cloud strategies that meet your specific business objectives. Our comprehensive cloud services ensure seamless scalability, robust security, and cost optimization, making us a top choice for businesses in Canada.</p>
+                                        <p>Trionova Innovations  offers tailored cloud strategies that meet your specific business objectives. Our comprehensive cloud services ensure seamless scalability, robust security, and cost optimization, making us a top choice for businesses in Canada.</p>
                                     </div>
                                 </div>
                             </div>

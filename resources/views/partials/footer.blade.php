@@ -109,14 +109,8 @@
                         <!-- 254/3, Sree Narayana Complex, Sarathy Nagar, Velachery, Chennai, 600042 -->
                         128, 2nd Floor, Second Street, Shanthi Nagar, Chromepet, Chennai  600044
                     </p>
-                    <p class="mb-2 footer-flex"><i class="feather  icon-feather-map-pin fs-18 me-2"></i>
-                        829 birchmount Rd, Scarborough Ontario Canada M1K1R9.
-                    </p>
                     <p class="mb-2"><i class="feather icon-feather-phone-call fs-18 me-2 "></i>
                         <a href="tel:+919442132694" class="theme ">+91 94421 32694</a>
-                    </p>
-                    <p class="mb-2"><i class="feather icon-feather-phone-call fs-18 me-2 "></i>
-                        <a href="tel:+16473265103"  class="theme ">+1 647-326-5103</a>
                     </p>
                     <p><i class="feather icon-feather-mail fs-18 me-2 "></i>
                         <a href="mailto:info@trionova.in" class="theme">info@trionova.in</a>
@@ -146,7 +140,6 @@
     <script src="{{ asset('js/wow.min.js') }}" defer></script> --}}
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
-    <script charset="utf-8" type="text/javascript" src="https://js.hsforms.net/forms/v2.js" defer></script>
 
     {{-- <script type="text/javascript" src="{{ asset('js/vendors.min.js') }}" defer></script> --}}
 

@@ -1,6 +1,6 @@
 ﻿@extends('layouts.app')
 
-@section('title', 'Copy rights - Trionova Technology - Top IT Solutions Company')
+@section('title', 'Copy rights - Trionova Innovations - Top IT Solutions Company')
 
 
 
@@ -40,18 +40,18 @@
         gtag('config', 'G-244KHB99SM');
     </script>
 
-    {{-- <title>Privacy Policy - Trionova Technology - Top IT Solutions Company</title> --}}
+    {{-- <title>Privacy Policy - Trionova Innovations - Top IT Solutions Company</title> --}}
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="author" content="ThemeZaa">
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
-        content="Read the copyright policy of Trionova Technology outlining ownership, intellectual property rights, and permitted use of website content.">
+        content="Read the copyright policy of Trionova Innovations outlining ownership, intellectual property rights, and permitted use of website content.">
     <!--<link rel="canonical" href="https://www.trionova.in" />-->
     <meta property="og:title"
-        content="Trionova Technology | Top Technology Consulting Company for Innovative Business Solutions" />
+        content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
     <meta property="og:description"
-        content="Trionova Technology empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
+        content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
     <!--<meta property="og:url" content="https://www.trionova.in" />-->
     <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
     <meta property="og:image:width" content="1200" />
@@ -103,8 +103,8 @@
 
 
                         <div>
-                            <h3>Trionova Technologies Pvt Ltd </h3>
-                            <p>At Trionova Technologies Pvt Ltd, we value and protect intellectual property rights in every
+                            <h3>Trionova Innovations Pvt Ltd </h3>
+                            <p>At Trionova Innovations Pvt Ltd, we value and protect intellectual property rights in every
                                 project we undertake. This Copyright Policy outlines how we safeguard our proprietary
                                 content, respect third-party rights, and ensure legal compliance across all our IT and
                                 mobile app development services. </p>
@@ -118,7 +118,7 @@
                                 <li class=" align-items-center mb-1"> <i
                                         class="fa-solid fa-circle fs-10 me-10px text-dark-gray"></i>
                                     All source code, design assets, UI/UX elements, documentation, and related intellectual
-                                    property developed by Trionova Technologies remain the property of the company until
+                                    property developed by Trionova Innovations remain the property of the company until
                                     full payment and project handover, unless otherwise stated in a signed agreement.
                                 </li>
                                 <li class=" align-items-center mb-1"> <i
@@ -193,7 +193,7 @@
 
                                 <li class=" align-items-center mb-1"> <i
                                         class="fa-solid fa-circle fs-10 me-10px text-dark-gray"></i>
-                                    Trionova Technologies does not knowingly use or distribute copyrighted material from
+                                    Trionova Innovations does not knowingly use or distribute copyrighted material from
                                     third parties without appropriate permission or license.
                                 </li>
                                 <li class=" align-items-center mb-1"> <i
