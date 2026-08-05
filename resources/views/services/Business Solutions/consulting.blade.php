@@ -17,7 +17,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Discover premier consulting services in Chennai, India, specializing in sustainable solutions for global clients. Transform your business with our expert developers and innovative digital strategies.">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Trionova Innovations | Best IT Consulting Service Company in Chennai" />
         <meta property="og:description" content="Elevate your business with premier consulting services in Chennai, India, offering sustainable solutions tailored for global clients. Our expert developers and innovative digital strategies ensure transformative growth and long-term success." />
          
@@ -25,9 +24,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             content="{{ asset('images/consulting/Consulting-Company-in-Chennai.webp') }}">
             <meta property="og:image"
             content="{{ asset('images/consulting/Consulting-Company-in-Chennai.webp') }}">
-             <!--<meta name="twitter:url" content="https://www.trionova.in/consulting">-->
-              <!--<meta property="og:url" content="https://www.trionova.in/consulting">-->
-              
               <meta property="og:url" content="{{ url()->current() }}">
     <meta name="twitter:url" content="{{ url()->current() }}">
     <link rel="canonical" href="{{ url()->current() }}" />

@@ -32,13 +32,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Innovative software development solutions tailored to your business. Scalable, efficient software to drive growth and success in the digital age.">
-    <!--<link rel="canonical" href="https://www.trionova.in" />-->
     <meta property="og:title"
         content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
     <meta property="og:description"
         content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
-    <!--<meta property="og:url" content="https://www.trionova.in" />-->
-    <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+    <meta property="og:image" content="https://trionova.in/images/logo.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
     <meta property="og:image:type" content="image/jpg" />

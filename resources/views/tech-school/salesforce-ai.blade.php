@@ -31,11 +31,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Master the art of Sales Force development with immersive training in Artificial Intelligence, Apex programming, and advanced analytics. Elevate your expertise today!">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Sales Force Developer: Artificial Intelligence For Beginners | Trionova Tech School" />
         <meta property="og:description" content="Unlock the potential of Salesforce mastery with in-depth training in Artificial Intelligence, Apex programming, and advanced analytics. Enhance your skills and elevate your career to new heights today!" />
-        <!--<meta property="og:url" content="https://www.trionova.in/salesforce-ai.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

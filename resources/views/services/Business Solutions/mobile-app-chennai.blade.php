@@ -3,6 +3,9 @@
 @section('title', 'Mobile App Development Company in Chennai | Trionova')
 
 @section('meta')
+
+<meta name="description" content="Looking for a trusted Mobile App Development Company in Chennai? Trionova Innovations builds custom Android, iOS, and Flutter apps that are secure, scalable, and designed to accelerate business growth.">
+
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],

@@ -32,13 +32,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Join Trionova Tech School's 6-month AI Engineer course covering Python, ML, Deep Learning, NLP, and Computer Vision with placement support. Enroll now!">
-    <!--<link rel="canonical" href="https://www.trionova.in" />-->
     <meta property="og:title"
         content="AI Engineer Certification Course | Global Artificial Intelligence Training Courses" />
     <meta property="og:description"
         content="Trionova Tech School offers a comprehensive AI Engineer course. This 6-month program includes Python programming, machine learning, deep learning, natural language processing (NLP), and computer vision, with placement assistance provided. Enroll today " />
-    <!--<meta property="og:url" content="https://www.trionova.in/AI-course.html" />-->
-    <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+    <meta property="og:image" content="https://trionova.in/images/logo.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
     <meta property="og:image:type" content="image/jpg" />

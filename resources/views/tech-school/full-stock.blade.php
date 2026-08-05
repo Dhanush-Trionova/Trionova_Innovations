@@ -28,11 +28,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Trionova Tech School, the leading Full Stack Training Institute in Chennai and Coimbatore, offers a 100% Placement Guarantee Program.">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Full Stack Developer Training Course in Chennai & amp Coimbatore | Placements" />
         <meta property="og:description" content="Trionova Tech School, the best full-stack training institute in Chennai and Coimbatore, offers a 100% placement guarantee." />
-        <!--<meta property="og:url" content="https://www.trionova.in/Fullstack-Developer-Training-Placement.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

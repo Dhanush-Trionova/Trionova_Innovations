@@ -29,11 +29,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Transform your business with Trionova Innovations's tailored Product solutions. Build custom platforms aligned with your goals and unlock growth. Contact us to get started today!">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Product Development Company in Chennai | Trionova Innovations " />
         <meta property="og:description" content="Transform your business with Trionova Innovations’s custom product solutions. Design and build platforms tailored to your unique goals and accelerate growth. Contact us today to begin your journey!" />
-        <!--<meta property="og:url" content="https://www.trionova.in/ProductDevelopment.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

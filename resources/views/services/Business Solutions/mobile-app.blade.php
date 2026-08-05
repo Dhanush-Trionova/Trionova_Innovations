@@ -32,12 +32,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Trionova Innovations, a leading mobile app development company in Chennai, delivers top-quality Android, iOS, and Flutter solutions globally.">
-    <!--<link rel="canonical" href="https://www.trionova.in/mobile-app-company-in-chennai" />-->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Top Mobile App Development Company in Chennai | Trionova" />
     <meta property="og:description"
         content="Trionova is a leading mobile app development company in Chennai, delivering high-quality Android and iOS applications with custom features, stunning UI/UX design, seamless API integration, and reliable support." />
-    <!--<meta property="og:url" content="https://www.trionova.in/mobile-app-company-in-chennai" />-->
     <meta property="og:locale" content="en_IN" />
 
     <meta name="keywords"
@@ -47,7 +45,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
     <meta property="og:image:type" content="image/webp" />
-    <!--<meta name="twitter:url" content="https://www.trionova.in/mobile-app-company-in-chennai">-->
 
     <meta property="og:url" content="{{ url()->current() }}">
     <meta name="twitter:url" content="{{ url()->current() }}">
@@ -90,7 +87,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 </script> --}}
 
-    <script type="application/ld+json">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -109,10 +106,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@id": "https://trionova.in/#organization"
       },
       "areaServed": [
-  { "@type": "Country", "name": "India" },
-  { "@type": "City", "name": "Chennai" }
-],
-      {"@type": "City", "name": "Chennai"},
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "City",
+          "name": "Chennai"
+        }
+      ],
       "serviceType": "Mobile Application Development",
       "offers": {
         "@type": "Offer",

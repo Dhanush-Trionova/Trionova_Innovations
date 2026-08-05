@@ -23,28 +23,25 @@
     <meta name="ICBM" content="12.8112567,80.2260762">
     <meta name="description"
         content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions.">
-    <!--<link rel="canonical" href="https://www.trionova.in" />-->
     <meta property="og:title" content="Trionova Innovations | Top Tech Consulting Company" />
     <meta property="og:description"
         content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions." />
     <meta name="google-site-verification" content="g4QLPfsh6CFOQSjBhsdbUlC_of7da9t4CHLdCWdCSfA" />
-    <!--<meta property="og:url" content="https://www.trionova.in" />-->
     <meta name="keywords"
         content="AI solutions, Mobile App Development, Cloud Services, Data Science, Web Development, Product Engineering, Business Technology Solutions, Trionova Innovations, Artificial Intelligence, Cloud Computing, App Developers, Software Engineering, Tech Services, Digital Transformation, IT Services">
 
-    <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+    <meta property="og:image" content="https://trionova.in/images/logo.png" />
 
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
     <meta property="og:image:type" content="image/jpg" />
     <meta name="twitter:card" content="summary_large_image">
     <meta property="twitter:domain" content="trionova.in">
-    <!--<meta property="twitter:url" content="https://www.trionova.in">-->
     <meta name="twitter:title" content="Trionova Innovations | Top Tech Consulting Company">
     <meta name="twitter:description"
         content="Trionova Innovations empowers businesses with AI, Mobile App Development, Cloud Services, Data Science, Web Development and product engineering solutions.">
     <meta name="twitter:image"
-        content="https://www.trionova.in/images/flutter/images/mobile-app/mobile-app-development-company-chennai.jpg">
+        content="https://trionova.in/images/flutter/images/mobile-app/mobile-app-development-company-chennai.jpg">
 
     <link rel="canonical" href="{{ url()->current() }}" />
     <meta property="og:url" content="{{ url()->current() }}" />

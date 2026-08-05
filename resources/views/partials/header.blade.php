@@ -34,13 +34,13 @@
 
                      <li><a href="{{ url('/about-us') }}" class="nav-link">About</a></li>
                      <li class="nav-item dropdown">
-                         <a class="nav-link dropdown-toggle" href="javascript:void();" role="button"
+                         <a class="nav-link dropdown-toggle" href="#" role="button"
                              data-bs-toggle="dropdown" aria-expanded="false">Services</a>
                          <div class="dropdown-menu border-0 rounded-custom shadow py-0 bg-white">
                              <div class="dropdown-grid rounded-custom width-full-3">
                                  <div class="dropdown-grid-item bg-white radius-left-side">
                                      <h6 class="drop-heading">
-                                         <a href="javascript:void();">Business Solutions</a>
+                                         <a href="#">Business Solutions</a>
                                      </h6>
                                      <a href="{{ url('/software-development') }}" class="dropdown-link">
                                          <span class="me-2">
@@ -78,7 +78,7 @@
                                  </div>
                                  <div class="dropdown-grid-item bg-white">
                                      <h6 class="drop-heading">
-                                         <a href="javascript:void();">Engineering</a>
+                                         <a href="#">Engineering</a>
                                      </h6>
 
 
@@ -109,7 +109,7 @@
 
                                  </div>
                                  <div class="dropdown-grid-item bg-white" style="border-radius: 17px;">
-                                     <h6 class="drop-heading"> <a href="javascript:void();">Digital
+                                     <h6 class="drop-heading"> <a href="#">Digital
                                              Marketing</a></h6>
                                      <a href="{{ url('/ui-ux-design') }}" class="dropdown-link">
                                          <span class="me-2">
@@ -190,7 +190,7 @@
                          <span class="text">GET STARTED <i class="fa-solid fa-arrow-right"></i> </span>
                      </a>
 
-                     {{-- <a href="{{ url('javascript:void();') }}" class="animated-header" data-toggle="modal" data-target="#contact-us-modal">
+                     {{-- <a href="{{ url('#') }}" class="animated-header" data-toggle="modal" data-target="#contact-us-modal">
                          <span> </span>
                          <span> </span>
                          <span> </span>
@@ -218,13 +218,13 @@
                  <li><a href="{{ url('/') }}" class="nav-link">Home</a></li>
                  <li><a href="{{ url('/about-us') }}" class="nav-link">About</a></li>
                  <li class="nav-item dropdown">
-                     <a class="nav-link" href="javascript:void()" role="button" data-bs-toggle="dropdown"
+                     <a class="nav-link" href="#" role="button" data-bs-toggle="dropdown"
                          aria-expanded="false">Services</a>
                      <div class="dropdown-menu border-0 rounded-custom shadow py-0 bg-white">
                          <div class="dropdown-grid rounded-custom width-full-3">
                              <div class="dropdown-grid-item bg-white radius-left-side">
                                  <h6 class="drop-heading">
-                                     <a href="javascript:void();">Business Solutions</a>
+                                     <a href="#">Business Solutions</a>
                                  </h6>
 
                                  <a href="{{ url('/software-development') }}" class="dropdown-link">
@@ -263,7 +263,7 @@
                              </div>
                              <div class="dropdown-grid-item bg-white">
                                  <h6 class="drop-heading">
-                                     <a href="javascript:void();">Engineering</a>
+                                     <a href="#">Engineering</a>
                                  </h6>
                                  <a href="{{ url('/cloud-service') }}" class="dropdown-link">
                                      <span class="me-2">
@@ -323,7 +323,7 @@
                              </div> --}}
 
                              <div class="dropdown-grid-item bg-white">
-                                 <h6 class="drop-heading"> <a href="javascript:void();">Digital
+                                 <h6 class="drop-heading"> <a href="#">Digital
                                          Marketing</a></h6>
                                  <a href="{{ url('ui-ux-design') }}" class="dropdown-link">
                                      <span class="me-2">
@@ -394,7 +394,7 @@
              {{-- <div class="action-btns mt-4 ps-3">
                  <div class="header-icon">
 
-                     <a href="{{ url('javascript:void();') }}" class="animated-header" data-toggle="modal"
+                     <a href="{{ url('#') }}" class="animated-header" data-toggle="modal"
                          data-target="#contact-us-modal">
                          <span> </span>
                          <span> </span>

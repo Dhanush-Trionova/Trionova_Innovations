@@ -27,11 +27,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Trionova Innovations, a top Google Service Provider, blends branding, creative media, and technology to elevate your brand’s growth. Contact us to unlock success.">
-        <!--<link rel="canonical" href="http://trionova.in/google-services"/>-->
         <meta property="og:title" content="Google Service Provider Company in Chennai " />
         <meta property="og:description" content="Trionova Innovations, a leading Google Service Provider, combines expertise in branding, creative media, and technology to drive your brand's growth. Get in touch with us today to unlock your path to success." />
-        <!--<meta property="og:url" content="https://www.trionova.in/google-services.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />
@@ -42,8 +40,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             content="{{ asset('images/google-services/Google-Services-Company-in-Chennai.webp') }}">
             <meta property="og:image"
             content="{{ asset('images/google-services/Google-Services-Company-in-Chennai.webp') }}">
-             <!--<meta name="twitter:url" content="https://www.trionova.in/google-services">-->
-              <!--<meta property="og:url" content="https://www.trionova.in/google-services">-->
 
 <meta property="og:url" content="{{ url()->current() }}">
     <meta name="twitter:url" content="{{ url()->current() }}">

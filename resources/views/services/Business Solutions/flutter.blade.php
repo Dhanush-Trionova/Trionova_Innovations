@@ -11,26 +11,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta charset="utf-8">
     <meta name="title" content="Flutter App Development Company Chennai | App Developers Chennai, India" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="author" content="ThemeZaa">
+    <meta name="author" content="Trionova Innovations">
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Leading Flutter app development company in Chennai. Expert team creates cross-platform mobile apps with custom development, stunning UI/UX design, seamless API integration, and reliable support.">
-    <!--<link rel="canonical" href="https://www.trionova.in/flutter-app-development-company-in-chennai" />-->
-    <meta name="keyword"
+    <meta name="keywords"
         content="flutter app development company,flutter app development company in india,flutter app development companies in usa,top flutter app development company,hire flutter app developers">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Flutter App Development Company in Chennai | App Developer From India">
-    <!--<meta property="og:url" content="https://www.trionova.in/flutter-app-development-company-in-chennai">-->
+    <meta property="og:site_name" content="Trionova Innovations">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Flutter App Development Company Chennai | App Developers Chennai, India">
     <meta property="og:image" content="{{ asset('images/flutter/flutter-app-development-company-in-chennai.webp') }}">
     <meta property="og:description"
         content="Premier Flutter app development company in Chennai. Expert team delivers cross-platform mobile apps. Custom development, UI/UX design, API integration, support">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta property="twitter:domain" content="trionovatechnologies.com">
-    <meta name="twitter:title" content="Flutter App Development Company in Chennai | App Developers Chennai, India">
-    <!--<meta name="twitter:url" content="https://www.trionova.in/flutter-app-development-company-in-chennai">-->
-    <meta name="twitter:description"
+    <meta property="twitter:domain" content="trionova.in">
+    <meta name="twitter:title" content="Flutter App Development Company Chennai | App Developers Chennai, India">
+     <meta name="twitter:description"
         content="Premier Flutter app development company in Chennai. Expert team delivers cross-platform mobile apps. Custom development, UI/UX design, API integration, support.">
     <meta name="twitter:image" content="{{ asset('images/flutter/flutter-app-development-company-in-chennai.webp') }}">
     <meta name="twitter:image:alt" content="flutter app development company image">
@@ -41,7 +40,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
-    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:type" content="image/webp" />
 
     <link rel="shortcut icon" href="{{ asset('images/favicon.png') }}">
 

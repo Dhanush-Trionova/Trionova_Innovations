@@ -31,13 +31,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Join India’s Top 10 Trionova Tech School to master Digital Marketing and unlock a path to success with in-demand skills for a thriving career in the digital realm.">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Top Digital Marketing Program in Chennai" />
         <meta property="og:description" content="
         Master Digital Marketing at Trionova Tech School, ranked among India’s top 10, and unlock boundless opportunities for a thriving and rewarding career.
         " />
-        <!--<meta property="og:url" content="https://www.trionova.in/digital-marketing.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

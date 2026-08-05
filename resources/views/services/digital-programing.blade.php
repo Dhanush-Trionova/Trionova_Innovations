@@ -32,11 +32,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Trionova Innovations offers digital marketing solutions, specializing in UI/UX design, website development, SEO & SEM, and Google services to enhance your online presence and drive growth.">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Top Digital Marketing Company in Canada | Trionova Innovations" />
         <meta property="og:description" content="Trionova Innovations provides cutting-edge digital marketing solutions, specializing in UI/UX design, website development, SEO and SEM strategies, as well as Google services. Our mission is to enhance your online presence, optimize user engagement, and drive business growth." />
-        <!--<meta property="og:url" content="https://www.trionova.in/DigitalPrograming.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

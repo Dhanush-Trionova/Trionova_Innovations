@@ -36,7 +36,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="600">
     <meta property="og:image" content="{{ asset('images/seo-sem/SEO-SEM-Company-in-Chennai.webp') }}">
-<!--<link rel="canonical" href="https://www.trionova.in/seo-sem-company-in-chennai" />-->
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Trionova">
     <meta name="twitter:card" content="summary_large_image">

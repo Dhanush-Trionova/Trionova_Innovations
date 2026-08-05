@@ -27,11 +27,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
        
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Enhance your IT operations with managed IT services, offering 24/7 remote Hybrid IT solutions. Minimize downtime, boost customer satisfaction, and ensure seamless business performance.">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Trionova Innovations | Best Support and Consulting Service Company in Chennai" />
         <meta property="og:description" content="Enhance your IT operations with comprehensive managed IT services, delivering 24/7 remote and hybrid IT solutions. Reduce downtime, improve customer satisfaction, and maintain seamless business performance with expert support tailored to your needs." />
-        <!--<meta property="og:url" content="https://www.trionova.in/Support" />-->
-        <!--<meta property="og:image" content="https://www.trionova.in/images/logo.png" />-->
+
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/png" />
@@ -41,17 +39,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             content="{{ asset('images/support/Support-Company-in-Chennai.webp') }}">
             <meta property="og:image"
             content="{{ asset('images/support/Support-Company-in-Chennai.webp') }}">
-             <!--<meta name="twitter:url" content="https://www.trionova.in/Support">-->
-              <!--<meta property="og:url" content="https://www.trionova.in/Support">-->
               
               {{-- <title>Top IT Support Services in Chennai - Trionova Innovations</title> --}}
        
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-        {{-- <link rel="canonical" href="https://www.trionova.in"/> --}}
+        {{-- <link rel="canonical" href="https://trionova.in"/> --}}
         <meta property="og:title" content="Trionova Innovations | Best Support and Consulting Service Company in Chennai" />
         <meta property="og:description" content="Enhance your IT operations with comprehensive managed IT services, delivering 24/7 remote and hybrid IT solutions. Reduce downtime, improve customer satisfaction, and maintain seamless business performance with expert support tailored to your needs." />
-        {{-- <meta property="og:url" content="https://www.trionova.in/Support" /> --}}
-        <!--<meta property="og:image" content="https://www.trionova.in/images/logo.png" />-->
+        {{-- <meta property="og:url" content="https://trionova.in/Support" /> --}}
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/png" />
@@ -61,8 +56,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             content="{{ asset('images/support/Support-Company-in-Chennai.webp') }}">
             <meta property="og:image"
             content="{{ asset('images/support/Support-Company-in-Chennai.webp') }}">
-             {{-- <meta name="twitter:url" content="https://www.trionova.in/Support"> --}}
-              {{-- <meta property="og:url" content="https://www.trionova.in/Support"> --}}
+             {{-- <meta name="twitter:url" content="https://trionova.in/Support"> --}}
+              {{-- <meta property="og:url" content="https://trionova.in/Support"> --}}
 
               <meta property="og:url" content="{{ url()->current() }}">
     <meta name="twitter:url" content="{{ url()->current() }}">

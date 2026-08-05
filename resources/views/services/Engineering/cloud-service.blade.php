@@ -32,11 +32,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="keywords" content="cloud computing companies, cloud computing solutions, cloud computing provider, cloud computing">
         <meta name="description" content="Expert cloud consulting services for AWS, Azure, and more. Enhance your business with secure, scalable cloud strategies tailored to your needs.">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Trionova Innovations | Top Cloud  Service Provider Company in Chennai" />
         <meta property="og:description" content="We provide expert cloud consulting services for AWS, Azure, and other platforms. Empower your business with secure, scalable, and customized cloud strategies designed to meet your unique requirements." />
-        <!--<meta property="og:url" content="https://www.trionova.in/CloudServices.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

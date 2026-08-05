@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'Software Development Company in Chennai | Custom & Enterprise Solutions – Trionova')
+@section('title', 'Software Development Company in Chennai | Trionova Innovations')
 
 @section('meta')
         <!-- Google Tag Manager -->
@@ -26,12 +26,13 @@
         <meta name="author" content="Trionova Innovations">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description"
-            content="Trionova is a leading software development company in Chennai delivering custom & AI-powered enterprise solutions. Get a free quote today.">
+            content="Partner with Trionova Innovations for custom software development services in Chennai. We build scalable web, enterprise, cloud, and AI-powered software solutions for businesses.">
         <meta property="og:title"
-            content="Trionova Innovations | Custom Software Development Company in Chennai" />
+            content="Software Development Company in Chennai | Trionova Innovations" />
         <meta property="og:description"
-            content="Innovative software development solutions customized to meet your business needs. Delivering scalable, efficient software designed to foster growth and success in the digital era." />
+            content="Partner with Trionova Innovations for custom software development services in Chennai. We build scalable web, enterprise, cloud, and AI-powered software solutions for businesses." />
         <!-- favicon icon -->
+         <link rel="shortcut icon" href="{{ asset('images/favicon.png') }}">    
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:image"
@@ -45,6 +46,19 @@
         <meta property="og:url" content="{{ url()->current() }}">
         <meta name="twitter:url" content="{{ url()->current() }}">
         <link rel="canonical" href="{{ url()->current() }}" />
+
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Trionova Innovations">
+        <meta property="og:locale" content="en_US">
+
+        <meta name="twitter:title"
+      content="Software Development Company in Chennai | Trionova Innovations">
+
+<meta name="twitter:description"
+      content="Partner with Trionova Innovations for custom software development services in Chennai. We build scalable web, enterprise, cloud, and AI-powered software solutions for businesses.">
+
+<meta name="twitter:image:alt"
+      content="Software Development Company in Chennai">
 
         <!-- google fonts preconnect -->
         <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
@@ -266,7 +280,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                             Trionova is a Chennai-based software development company trusted by 100+ businesses to build systems that actually hold up — from day-to-day operations to high-growth scale. We combine cloud infrastructure, AI, and engineering depth to deliver software that fits how your business actually works.
                                         </div>
 
-                                        <a class=" title-btn wow mt-3 fadeinup cta-btn" href="javascript:void(0);">
+                                        <a class=" title-btn wow mt-3 fadeinup cta-btn" href="#">
                                             <span class="text m-0">Schedule a Consultation</span>
                                         </a>
 
@@ -374,11 +388,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                             {{-- <div class="about-features">
                             <div class="features-box">
-                                <img src="images/images/software/item-1.svg" class="img" loading="lazy" alt="">
+                                <img src="images/images/software/item-1.svg" class="img" loading="lazy" alt="Custom Software Development">
                                 <h5>Custom Software Development</h5>
                             </div>
                             <div class="features-box">
-                                <img src="images/images/software/item-2.svg" class="img" loading="lazy" alt="">
+                                <img src="images/images/software/item-2.svg" class="img" loading="lazy" alt="AI & Automation Solutions">
                                 <h5>AI & Automation Solutions</h5>
                             </div>
                         </div> --}}
@@ -418,7 +432,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="row ">
                         <div class="col-12">
                             <div class="button-wrapt md-center d-flex justify-content-center">
-                                <a class=" title-btn cta-btn" href="javascript:void(0);">
+                                <a class=" title-btn cta-btn" href="#">
                                     <span class="text m-0">View Detailed Pricing</span>
                                 </a>
 
@@ -472,7 +486,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- ITEM 1 -->
                             <div class="accordion-item active-accordion">
                                 <div class="accordion-header border-bottom border-color-extra-medium-gray pt-0">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse" data-bs-target="#software-accordion-01"
+                                    <a href="#" data-bs-toggle="collapse" data-bs-target="#software-accordion-01"
                                         data-bs-parent="#software-accordion" class="collapsed">
 
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -522,7 +536,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-extra-medium-gray">
 
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse" data-bs-target="#software-accordion-02"
+                                    <a href="#" data-bs-toggle="collapse" data-bs-target="#software-accordion-02"
                                         data-bs-parent="#software-accordion" class="collapsed">
 
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -572,7 +586,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
 
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse" data-bs-target="#software-accordion-03"
+                                    <a href="#" data-bs-toggle="collapse" data-bs-target="#software-accordion-03"
                                         data-bs-parent="#software-accordion" class="collapsed">
 
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -621,7 +635,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
 
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse" data-bs-target="#software-accordion-04"
+                                    <a href="#" data-bs-toggle="collapse" data-bs-target="#software-accordion-04"
                                         data-bs-parent="#software-accordion" class="collapsed">
 
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -835,7 +849,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <p class="text-white">
                                     Artificial Intelligence and Machine Learning are transforming the way businesses operate. Our team develops AI-powered software solutions that enable data-driven insights, predictive analytics, and intelligent automation. By leveraging AI and ML technologies, we help organizations reduce manual effort, optimize operations, and unlock valuable insights from their data. 
                                 </p>
-                                <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -852,7 +866,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <p class="text-white">
                                     Our IoT solutions connect devices, systems, and sensors to create intelligent ecosystems capable of collecting and analyzing real-time data. This enables businesses to monitor operations, improve efficiency, and make smarter decisions. IoT technology is widely used across industries such as healthcare, manufacturing, logistics, and smart infrastructure. 
                                 </p>
-                                <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -869,7 +883,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <p class="text-white">
                                     We build immersive digital experiences using Augmented Reality and Virtual Reality technologies. By combining AR/VR with advanced computer vision and interactive design, our solutions help businesses create engaging applications for training, product visualization, remote assistance, and interactive customer experiences. 
                                 </p>
-                                <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -886,7 +900,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <p class="text-white">
                                     Our developers use blockchain technology to build secure, transparent, and tamper-proof digital systems. Blockchain solutions are ideal for industries that require high levels of data integrity and security, such as finance, healthcare, supply chain management, and digital identity systems. 
                                 </p>
-                                <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -903,7 +917,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <p class="text-white">
                                     We implement Robotic Process Automation (RPA) to automate repetitive and rule-based business processes. RPA helps organizations reduce human errors, increase operational efficiency, and free up valuable resources for higher-value tasks. Our RPA solutions are widely used in sectors such as healthcare, finance, and manufacturing. 
                                 </p>
-                                <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a>
                             </div>
                         </div>
 
@@ -931,7 +945,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         technologies, we help organizations reduce manual effort, optimize operations, and
                                         unlock valuable insights from their data.
                                     </p>
-                                    {{-- <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
+                                    {{-- <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
                                 </div>
                             </div>
                         </div>
@@ -953,7 +967,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         IoT technology is widely used across industries such as healthcare, manufacturing,
                                         logistics, and smart infrastructure.
                                     </p>
-                                    {{-- <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
+                                    {{-- <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
                                 </div>
                             </div>
                         </div>
@@ -974,7 +988,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         design, our solutions help businesses create engaging applications for training,
                                         product visualization, remote assistance, and interactive customer experiences.
                                     </p>
-                                    {{-- <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
+                                    {{-- <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
                                 </div>
                             </div>
                         </div>
@@ -995,7 +1009,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         require high levels of data integrity and security, such as finance, healthcare,
                                         supply chain management, and digital identity systems.
                                     </p>
-                                    {{-- <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
+                                    {{-- <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
                                 </div>
                             </div>
                         </div>
@@ -1017,7 +1031,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         RPA solutions are widely used in sectors such as healthcare, finance, and
                                         manufacturing.
                                     </p>
-                                    {{-- <a class="project-btn" href="javascript:void(0);">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
+                                    {{-- <a class="project-btn" href="#">Read More <i class="fa-solid fa-arrow-right"></i></a> --}}
                                 </div>
                             </div>
                         </div>
@@ -1058,7 +1072,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <div class="row ">
                         <div class="col-12">
                             <div class="button-wrapt md-center d-flex justify-content-center">
-                                <a class=" title-btn cta-btn" href="javascript:void(0);">
+                                <a class=" title-btn cta-btn" href="#">
                                     <span class="text m-0">Request a Free Project Quote</span>
                                 </a>
 
@@ -1491,59 +1505,59 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         data-slider-options='{ "slidesPerView": 2, "spaceBetween":0, "speed": 4000, "loop": true, "pagination": { "el": ".slider-four-slide-pagination-2", "clickable": false }, "allowTouchMove": false, "autoplay": { "delay":0, "disableOnInteraction": false }, "navigation": { "nextEl": ".slider-four-slide-next-2", "prevEl": ".slider-four-slide-prev-2" }, "keyboard": { "enabled": true, "onlyInViewport": true }, "breakpoints": { "992": { "slidesPerView": 4 }, "768": { "slidesPerView": 3 } }, "effect": "slide" }'>
                         <div class="swiper-wrapper marquee-slide">
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/mobile-app-chennai/clients-2/ride.webp') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/mobile-app-chennai/clients-2/ride.webp') }}" class="clientLogo"
                                         alt="Ride Yellow logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client2.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client2.jpg') }}" class="clientLogo"
                                         alt="Spectrum Life School logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client3.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client3.jpg') }}" class="clientLogo"
                                         alt="CapsoVision logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client4.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client4.jpg') }}" class="clientLogo"
                                         alt="WFB Baird & Company Ltd. logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client5.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client5.jpg') }}" class="clientLogo"
                                         alt="Cliff School logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client6.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client6.jpg') }}" class="clientLogo"
                                         alt="Nova Cosmetic Surgery Centre logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client7.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client7.jpg') }}" class="clientLogo"
                                         alt="Madura Polymers logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client8.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client8.jpg') }}" class="clientLogo"
                                         alt="aTeam Soft Solutions logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client9.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client9.jpg') }}" class="clientLogo"
                                         alt="Mirakle logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client10.jpg') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client10.jpg') }}" class="clientLogo"
                                         alt="KS Builders logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client11.webp') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client11.webp') }}" class="clientLogo"
                                         alt="Cinema Karan logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client16.webp') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client16.webp') }}" class="clientLogo"
                                         alt="HP logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client17.png') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client17.png') }}" class="clientLogo"
                                         alt="SRDV Technologies logo" /></a>
                             </div>
                             <div class="swiper-slide">
-                                <a href="javascript:void(0);"><img src="{{ asset('images/images/client18.png') }}" class="clientLogo"
+                                <a href="#"><img src="{{ asset('images/images/client18.png') }}" class="clientLogo"
                                         alt="MakeMy Trip logo" /></a>
                             </div>
 
@@ -2270,7 +2284,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- start accordion item -->
                             <div class="accordion-item active-accordion">
                                 <div class="accordion-header border-bottom border-color-extra-medium-gray pt-0">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-01" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2295,7 +2309,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- start accordion item -->
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-extra-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-02" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2319,7 +2333,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- start accordion item -->
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-03" aria-expanded="true"
                                         data-bs-parent="#accordion-style-01" class="">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2344,7 +2358,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- start accordion item -->
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-04" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2365,7 +2379,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- start accordion item -->
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-05" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2389,7 +2403,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             <!-- start accordion item -->
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-06" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2411,7 +2425,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             </div>
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-07" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2433,7 +2447,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             </div>
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-08" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2454,7 +2468,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             </div>
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-09" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2476,7 +2490,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                             </div>
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-10" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2500,7 +2514,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-11" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2519,7 +2533,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
                             <div class="accordion-item">
                                 <div class="accordion-header border-bottom border-color-light-medium-gray">
-                                    <a href="javascript:void(0);" data-bs-toggle="collapse"
+                                    <a href="#" data-bs-toggle="collapse"
                                         data-bs-target="#accordion-style-01-12" aria-expanded="false"
                                         data-bs-parent="#accordion-style-01" class="collapsed">
                                         <div class="accordion-title mb-0 position-relative text-dark-gray">
@@ -2548,7 +2562,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <!-- start scroll progress -->
         <div class="scroll-progress d-none d-xxl-block">
-            <a href="javascript:void(0);" class="scroll-top" aria-label="scroll">
+            <a href="#" class="scroll-top" aria-label="scroll">
                 <span class="scroll-text">Scroll</span><span class="scroll-line"><span
                         class="scroll-point"></span></span>
             </a>
@@ -2596,14 +2610,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="col-lg-6 col-md-12 br-17px" style="z-index: 1;">
                     <div class="form-part1-container">
                         <div>
-                            <h1>Let's get you set up.</h1>
+                            <h2>Let's get you set up.</h2>
                             <p>
                                 If you're a business in Chennai looking for a software team that takes ownership from day one — or a company outside India that wants a technically strong, reliable development partner — we're ready to talk. Tell us what you're trying to build and we'll give you a straight answer about how we can help, what it will take, and what a realistic timeline looks like.
                             </p>
                         </div>
 
                         <div class="margin-contain">
-                            <h1>More than four million businesses around the world.</h1>
+                            <h2>More than four million businesses around the world.</h2>
 
                             {{-- swiper --}}
 

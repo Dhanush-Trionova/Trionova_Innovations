@@ -86034,7 +86034,7 @@ textarea.error-border {
     }
 }
 
-.form-part1-container h1 {
+.form-part1-container h2 {
     text-align: start;
     margin-bottom: 15px;
     font-size: 50px;
@@ -86171,6 +86171,7 @@ textarea.error-border {
     line-height: 52px;
     font-weight: 600;
 }
+
 /* ---- Responsive reCAPTCHA (widget is fixed 304px wide by Google) ---- */
 .recaptcha-wrap {
     width: 100%;

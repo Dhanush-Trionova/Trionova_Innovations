@@ -30,11 +30,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="TDiscover tailored business solutions in software and mobile app development, consulting, and support at Trionova Innovations. Drive innovation and improve efficiency.">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Trionova Innovations | Top Technology Consulting Company for Innovative Business Solutions" />
         <meta property="og:description" content="Discover custom business solutions with Trionova Innovations. Specializing in software and mobile app development, consulting, and support, we help you drive innovation and boost efficiency." />
-        <!--<meta property="og:url" content="https://www.trionova.in/business-solution" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

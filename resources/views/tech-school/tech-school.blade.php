@@ -45,12 +45,10 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description"
             content="Advance your Data Science skills or start learning today with online courses. Explore a diverse selection of programs offered by leading universities and industry experts.">
-        <!--<link rel="canonical" href="https://www.trionova.in" />-->
         <meta property="og:title" content="Best Data Science Course Online 2025 | Trionova Tech School" />
         <meta property="og:description"
             content="Enhance your Data Science skills or start learning today with a variety of courses from leading universities and industry experts. Explore a diverse selection of programs tailored to your needs." />
-        <!--<meta property="og:url" content="https://www.trionova.in/tech-school-data-science.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

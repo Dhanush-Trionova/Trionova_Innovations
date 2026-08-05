@@ -33,13 +33,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Earn a Microsoft Power BI Analyst Certificate online. Master Power BI, Excel, and more with flexible learning. No experience needed. 100% online.">
-    <!--<link rel="canonical" href="https://www.trionova.in" />-->
     <meta property="og:title"
         content="Power Bi Certification Course | Trionova Tech School" />
     <meta property="og:description"
         content="Earn a Microsoft Power BI Analyst Certificate online. Master Power BI, Excel, and more with flexible learning. No experience needed." />
-    <!--<meta property="og:url" content="https://www.trionova.in/power-BI.html" />-->
-    <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+    <meta property="og:image" content="https://trionova.in/images/logo.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
     <meta property="og:image:type" content="image/jpg" />

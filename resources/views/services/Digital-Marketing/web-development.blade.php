@@ -1,5 +1,5 @@
 ﻿@extends('layouts.app')
-@section('title', 'Best Web Development Company in Chennai, India | Trionova')
+@section('title', 'Web Development Company in Chennai | Trionova Innovations')
 @section('meta')
     <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -10,33 +10,36 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="author" content="ThemeZaa">
+    <meta name="author" content="Trionova Innovations">
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
-        content="Professional web development services in Chennai. We design responsive, scalable, and high-performing websites tailored to your business needs.">
-    <!--<link rel="canonical" href="https://www.trionova.in/Web-Development" />-->
-    <meta property="og:title" content="Trionova Innovations | Best Software Development Company | Top Software Developers" />
+        content="Looking for a Web Development Company in Chennai? Trionova Innovations builds responsive, SEO-friendly, and scalable websites that drive business growth and deliver exceptional user experiences.">
+    <meta property="og:title" content="Web Development Company in Chennai | Trionova Innovations" />
     <meta property="og:description"
-        content="Innovative software development solutions customized to meet your business needs. Delivering scalable, efficient software designed to foster growth and success in the digital era." />
-    <meta name="keywords" content="Web Development Company Chennai, Trionova Innovations Web Development, PWAs Chennai, API Development Chennai, Secure Web Application Development, Responsive Web Design Chennai, Trionova Web Solutions, Web App Development Chennai, SME Web Development Chennai, Custom Web Apps Chennai" />
-    <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        content="Looking for a Web Development Company in Chennai? Trionova Innovations builds responsive, SEO-friendly, and scalable websites that drive business growth and deliver exceptional user experiences." />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
-    <meta property="og:image:type" content="image/jpg" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:type" content="website">
     <!-- favicon icon -->
-    <link rel="shortcut icon" href="images/favicon.png">
+    <link rel="shortcut icon" href="{{ asset('images/favicon.png') }}">
 
-    <meta name="twitter:image" content="{{ asset('images/web-development/Website-Development-Company-in-Chennai.webp') }}">
     <meta property="og:image" content="{{ asset('images/web-development/Website-Development-Company-in-Chennai.webp') }}">
-    <!--<meta name="twitter:url" content="https://www.trionova.in/Web-Development">-->
-    <!--<meta property="og:url" content="https://www.trionova.in/Web-Development">-->
     <link rel="stylesheet" href="{{ asset('css/mobile.css') }}" />
     <link rel="stylesheet" href="{{ asset('css/flutter-canada.css') }}" />
     
     <meta property="og:url" content="{{ url()->current() }}">
     <meta name="twitter:url" content="{{ url()->current() }}">
     <link rel="canonical" href="{{ url()->current() }}" />
+    <meta property="og:site_name" content="Trionova Innovations">
+    <meta property="og:locale" content="en_US">
 
+
+    <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Web Development Company in Chennai | Trionova Innovations">
+<meta name="twitter:description" content="Looking for a Web Development Company in Chennai? Trionova Innovations builds responsive, SEO-friendly, and scalable websites that drive business growth and deliver exceptional user experiences.">
+<meta name="twitter:image" content="{{ asset('images/web-development/Website-Development-Company-in-Chennai.webp') }}">
+<meta name="twitter:image:alt" content="Web Development Company in Chennai">
 
     <script type="application/ld+json">
 {
@@ -157,7 +160,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     <div class="col-lg-6 col-md-7 col-sm-12">
                         <div class="banner-content banner-text z-index-1">
                             {{-- <span class="sub-text">Technology & It Solutions</span> --}}
-                            <h1 class="title"> <span class="">Best <span class="pink-color">Web Development Company
+                            <h1 class="title"> <span class="">Custom <span class="pink-color">Web Development Company
                                     </span> in Chennai<br></span>
                             </h1>
                             <p class="desc web-p">
@@ -397,7 +400,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                     </div>
                     <div class="col-lg-6 mb-60 md-mb-0">
                         <div class="btn-part text-right mt-60 md-mt-0 md-center cta-btn">
-                            <a class="readon text-white started" href="javascript:void();">Get Started</a>
+                            <a class="readon text-white started" href="#">Get Started</a>
                         </div>
                     </div>
                 </div>
@@ -596,9 +599,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                             </div>
                             <div class="services-content">
                                 <div class="services-text">
-                                    <!--<h3 class="title"><a href="javascript:void();"> E-commerce Pioneering</a></h3>-->
+                                    <!--<h3 class="title"><a href="#"> E-commerce Pioneering</a></h3>-->
                                     
-                                    <h3 class="title"><a href="javascript:void();">E-commerce Development</a></h3>
+                                    <h3 class="title"><a href="#">E-commerce Development</a></h3>
                                     
                                 </div>
                                 <div class="services-desc">
@@ -1027,10 +1030,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <div class="col-lg-3 col-md-12 text-right d-flex">
                             <div class="button-wrapt md-center">
                                 <!--<a class="readon learn-more open-popup-link cta-btn" id="cta-btn"-->
-                                <!--    href="javascript:void();">Cost Details</a>-->
+                                <!--    href="#">Cost Details</a>-->
                                 
                                 <a class="readon learn-more open-popup-link cta-btn" id="cta-btn"
-                                    href="javascript:void();">View Detailed Pricing</a>
+                                    href="#">View Detailed Pricing</a>
 
                             </div>
                             <!-- From Uiverse.io by xopc333 -->
@@ -1265,7 +1268,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         </div>
                         <div class="col-lg-3 col-md-12 text-right d-flex">
                             <div class="button-wrapt md-center">
-                                <a class="readon learn-more open-popup-link cta-btn" href="javascript:void();">Cost
+                                <a class="readon learn-more open-popup-link cta-btn" href="#">Cost
                                     Details</a>
 
                             </div>
@@ -1313,7 +1316,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                                     alt="Contact us illustration">
                             </div>
                             <div class="middle-image2">
-                                {{-- <img class="dance3" src="assets/images/about/effect-1.png" alt="">  --}}
+                                {{-- <img class="dance3" src="assets/images/about/effect-1.png" alt="Contact us illustration">  --}}
                             </div>
                         </div>
                     </div>
@@ -1479,14 +1482,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                 <div class="col-lg-6 col-md-12 br-17px" style="z-index: 1;">
                     <div class="form-part1-container">
                         <div>
-                            <h1>Let's get you set up.</h1>
+                            <h2>Let's get you set up.</h2>
                             <p>
                                 We specialize in building scalable, secure, and high-performance software solutions that help businesses streamline operations and stay ahead of the competition. Whether you need a custom web application, enterprise system, or mobile solution, our team is ready to deliver excellence at every stage. Share your project requirements with us, and let’s create something exceptional that drives measurable results.
                             </p>
                         </div>
 
                         <div class="margin-contain">
-                            <h1>More than four million businesses around the world.</h1>
+                            <h2>More than four million businesses around the world.</h2>
 
                             {{-- swiper --}}
 

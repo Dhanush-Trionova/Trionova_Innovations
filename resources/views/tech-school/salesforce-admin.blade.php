@@ -30,11 +30,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Aspire to be a Salesforce Admin? Trionova Tech School equips you to master Admin skills, App Building, Reports, and more. Ace your Salesforce certification today!">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Salesforce Administration Course in Chennai | Trionova Tech School" />
         <meta property="og:description" content="Aspire to be a Salesforce pro? Join Trionova Tech School to master Admin skills, App Building, Reports & more. Ace your Salesforce certification exam today!" />
-        <!--<meta property="og:url" content="https://www.trionova.in/salesforce-admin.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

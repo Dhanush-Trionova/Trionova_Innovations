@@ -27,11 +27,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Explore cutting-edge engineering tech solutions in cloud services, AI, and innovative apps like taxi and food delivery. Transform your business with our expert insights!">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="Best Cloud Service | AI Development Service |  Products Development | Data Science" />
         <meta property="og:description" content="Explore the latest advancements in engineering technology, including cloud services, artificial intelligence, and groundbreaking applications like taxi and food delivery platforms." />
-        <!--<meta property="og:url" content="https://www.trionova.in/Engineering.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

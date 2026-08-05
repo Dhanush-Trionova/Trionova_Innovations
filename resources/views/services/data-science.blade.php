@@ -22,12 +22,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description"
             content="Trionova Innovations, the No.1 data engineering company, provides expert consulting services and solutions to unlock valuable data insights for your business success.">
-        <!--<link rel="canonical" href="https://www.trionova.in" />-->
         <meta property="og:title" content="Data Engineering Services & amp; Solutions and Consulting Company " />
         <meta property="og:description"
             content="Trionova Innovations, the leading data engineering company, offers expert consulting services and innovative solutions to help businesses unlock valuable data insights and drive success." />
-        <!--<meta property="og:url" content="https://www.trionova.in/DataScience.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

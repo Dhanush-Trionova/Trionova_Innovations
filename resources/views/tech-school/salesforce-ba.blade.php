@@ -30,11 +30,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <meta name="author" content="ThemeZaa">
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Master Salesforce Business Analyst Certification! Hone expertise in project discovery, process mapping, and crafting user stories. Enroll now to elevate your skills!">
-        <!--<link rel="canonical" href="https://www.trionova.in"/>-->
         <meta property="og:title" content="The Complete Salesforce Certified Business Analyst Course | Trionova Tech School" />
         <meta property="og:description" content="Master project discovery, process mapping, and user stories with Salesforce Business Analyst Certification. Learn best practices and strategies. Enroll now!" />
-        <!--<meta property="og:url" content="https://www.trionova.in/salesforce-ba.html" />-->
-        <meta property="og:image" content="https://www.trionova.in/images/logo.png" />
+        <meta property="og:image" content="https://trionova.in/images/logo.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="600" />
         <meta property="og:image:type" content="image/jpg" />

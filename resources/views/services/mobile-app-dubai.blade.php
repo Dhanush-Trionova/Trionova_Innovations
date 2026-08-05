@@ -31,12 +31,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Trionova Innovations, a leading mobile app development company in Dubai, delivers top-quality Android, iOS, and Flutter solutions globally.">
-    <!--<link rel="canonical" href="https://www.trionova.in/mobile-app-company-in-dubai" />-->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Top Mobile App Development Company in Dubai | Trionova" />
     <meta property="og:description"
         content="Trionova is a leading mobile app development company in Dubai, delivering high-quality Android and iOS applications with custom features, stunning UI/UX design, seamless API integration, and reliable support." />
-    <!--<meta property="og:url" content="https://www.trionova.in/mobile-app-company-in-dubai" />-->
     <meta property="og:locale" content="en_AE" />
 
     <meta property="og:image:width" content="1200" />
@@ -46,7 +44,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         content="mobile app development company in Dubai, Android app development Dubai, iOS app development Dubai, cross-platform mobile apps Dubai, custom mobile app solutions Dubai, best mobile app company Dubai" />
     <meta name="twitter:image" content="{{ asset('images/mobile-app/Mobile-App-Development-Company-in-dubai.webp') }}">
     <meta property="og:image" content="{{ asset('images/mobile-app/Mobile-App-Development-Company-in-dubai.webp') }}">
-    <!--<meta name="twitter:url" content="https://www.trionova.in/mobile-app-company-in-dubai">-->
 
     <meta property="og:url" content="{{ url()->current() }}">
     <meta name="twitter:url" content="{{ url()->current() }}">

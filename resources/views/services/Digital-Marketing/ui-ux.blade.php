@@ -43,11 +43,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Trionova offers expert UI/UX design services in Chennai. We craft user-friendly, engaging, and responsive interfaces to deliver seamless digital experiences.">
-    <!--<link rel="canonical" href="http://www.trionova.in/ui-ux-design" />-->
     <meta property="og:title" content="Best UI/UX Design Companies in Chennai | Trionova Innovations" />
     <meta property="og:description"
         content="Trionova Innovations, a premier UI/UX design company based in Chennai, India, excels in creating outstanding digital experiences for websites and mobile applications." />
-    <!--<meta property="og:url" content="https://www.trionova.in/ui-ux-design" />-->
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
     <meta property="og:image:type" content="image/jpg" />
@@ -58,8 +56,6 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <meta name="twitter:image" content="{{ asset('images/ui-ux-design/UI-UX-Designing-Company-in-Chennai.webp') }}">
     <meta property="og:image" content="{{ asset('images/ui-ux-design/UI-UX-Designing-Company-in-Chennai.webp') }}">
-    <!--<meta name="twitter:url" content="https://www.trionova.in/ui-ux-design">-->
-    <!--<meta property="og:url" content="https://www.trionova.in/ui-ux-design">-->
 
     <meta property="og:url" content="{{ url()->current() }}">
     <meta name="twitter:url" content="{{ url()->current() }}">

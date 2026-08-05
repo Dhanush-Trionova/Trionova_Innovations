@@ -13,20 +13,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="author" content="Trionova Innovations" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
-        content="Trionova is a top AI development company in Chennai offering custom AI 
-solutions, Gen AI, ML, NLP & AI agent development. Trusted AI service 
-provider for enterprises. Free consultation.">
+        content="Transform your business with AI solutions from Trionova Innovations. We develop AI applications, machine learning models, chatbots, automation tools, and intelligent business solutions. 
+">
 
     <meta property="og:description"
-        content="Trionova is a top AI development company in Chennai offering 
-custom AI solutions, Gen AI, ML, NLP and AI agent development. Trusted AI service provider for enterprises.">
+        content="Transform your business with AI solutions from Trionova Innovations. We develop AI applications, machine learning models, chatbots, automation tools, and intelligent business solutions. 
+">
+<meta property="og:site_name" content="Trionova Innovations">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:image:alt" content="AI Development Company in Chennai">
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
     <meta property="og:image:type" content="image/webp" />
 
 
-    <meta property="og:title" content="AI Development Company in Chennai | Custom AI & ML Solutions –
-Trionova">
+    <meta property="og:title" content="AI Development Company in Chennai | Trionova Innovations">
     <meta property="og:type" content="website">
 
     <!-- google fonts preconnect -->
@@ -36,7 +37,7 @@ Trionova">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="AI Development Company in Chennai | Custom AI & ML Solutions – Trionova">
     <meta name="twitter:description"
-        content="Trionova is a top AI development company in Chennai offering custom AI solutions, Gen AI, ML, NLP and AI agent development. Trusted AI service provider for enterprises.">
+        content="Transform your business with AI solutions from Trionova Innovations. We develop AI applications, machine learning models, chatbots, automation tools, and intelligent business solutions.">
     <meta name="twitter:image"
         content="{{ asset('images/AI-Development/Leading-Artificial-Intelligence-Development-Company.webp') }}">
     <meta property="og:image"
@@ -50,7 +51,24 @@ Trionova">
     <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "Organization", "name": "Trionova Innovations", "url": "https://trionova.in", "logo": "https://trionova.in/images/trionova/Logo-blue.png", "description": "Top AI development company in Chennai offering custom AI solutions, Gen AI, ML, NLP development, and AI agent development for enterprises across India.", "address": { "@type": "PostalAddress", "streetAddress": "128, 2nd Floor, Second Street, Shanthi Nagar, Chromepet", "addressLocality": "Chennai", "addressRegion": "Tamil Nadu", "postalCode": "600044", "addressCountry": "IN" }, "telephone": "+919442132694", "email": "info@trionova.in", "sameAs": [ "https://www.facebook.com/trionovatechnologies/", "https://www.linkedin.com/company/trionova-technologies-private-limited/", "https://x.com/TrionovaTech", "https://www.instagram.com/trionova_technologies/" ] } </script>
 
     <!-- Schema Block 2: LocalBusiness — helps "near me" keyword rank -->
-    <script type="application/ld+json"> { "@context": "https://schema.org", "@type": "LocalBusiness", "name": "Trionova Innovations – AI Development Company in Chennai", "image": "https://trionova.in/images/AI-Development/Leading-Artificial-Intelligence-Development-Company.webp", "url": "https://trionova.in/AI", "telephone": "+919442132694",("Monday","Tuesday","Wednesday","Thursday","Friday"],("09:00",("18:00" } } </script>
+     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Trionova Innovations – AI Development Company in Chennai",
+  "image": "https://trionova.in/images/AI-Development/Leading-Artificial-Intelligence-Development-Company.webp",
+  "url": "https://trionova.in/AI",
+  "telephone": "+919442132694",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ]
+}
+</script>
 
 
     <script type="application/ld+json">
@@ -274,7 +292,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 </div>
 
                                 <div class="btn-part mt-2">
-                                    <a href="javascript:void(0);" class="readon text-white lets-talk cta-btn">Schedule a
+                                    <a href="#" class="readon text-white lets-talk cta-btn">Schedule a
                                         Free
                                         Consultation</a>
                                 </div>
@@ -910,7 +928,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         We blend design thinking with deep tech expertise, turning your boldest ideas into
                                         intelligent, future-ready solutions.
                                     </div>
-                                    <a href="javascript:void(0);"
+                                    <a href="#"
                                         class="readon text-white lets-talk cta-btn mt-3 fw-bold px-5 py-3 rounded-pill"
                                         style="background: linear-gradient(90deg, #6a82fb 0%, #fc5c7d 100%); border: none;">
                                         Kickstart Your AI Journey
@@ -937,7 +955,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         Integrate AI into your business with zero disruption. Our experts ensure smooth
                                         deployment, robust security, and scalable performance, so your AI grows with you.
                                     </div>
-                                    <a href="javascript:void(0);"
+                                    <a href="#"
                                         class="readon text-white lets-talk cta-btn mt-3 fw-bold px-5 py-3 rounded-pill"
                                         style="background: linear-gradient(90deg, #6a82fb 0%, #fc5c7d 100%); border: none;">
                                         Discover AI Solutions
@@ -963,7 +981,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                         Unlock new revenue streams, automate operations, and deliver personalized
                                         experiences. Our AI solutions are engineered for measurable business impact.
                                     </div>
-                                    <a href="javascript:void(0);"
+                                    <a href="#"
                                         class="readon text-white lets-talk cta-btn mt-3 fw-bold px-5 py-3 rounded-pill"
                                         style="background: linear-gradient(90deg, #6a82fb 0%, #fc5c7d 100%); border: none;">
                                         Start Growing with AI
@@ -1698,7 +1716,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 </div>
                                 {{-- <div class="col-md-4 offset-xl-1 sm-mb-30px">
                                         <img src="{{ asset('images/trionova/Technologies/MobileApp.jpg') }}"
-                                            alt="" class="border-radius-6px w-100" style="height: 300px" />
+                                            alt="trionova innovations" class="border-radius-6px w-100" style="height: 300px" />
                                     </div> --}}
                             </div>
                         </div>
@@ -2382,7 +2400,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                                         <div class="skills-image ai-skill-image">
                                                             <img src="{{ asset('images/AI-Development/pandas-tech-new-logo.svg') }}"
                                                                 alt="Pandas logo" class="">
-                                                            <p class="fs-12 mb-0">Pandos</p>
+                                                            <p class="fs-12 mb-0">Pandas</p>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -2546,12 +2564,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                                                 alt="Optuna logo" class="">
                                                             <p class="fs-12 mb-0">Optuna</p>
                                                         </div>
-                                                    </div>
+                                                    </div>  
                                                 </div>
                                                 <div class="col-md-4 col-sm-4  p-1">
                                                     <div class="skills-box ai-skill-box">
                                                         <div class="skills-image ai-skill-image">
-                                                            <img src="{{ asset('images/AI-Development/interpretability-monitoring-tools-icon.svg') }}"
+                                                            <img src="{{ asset('images/AI-Development/hyperopt.png') }}"
                                                                 alt="Hyperopt logo" class="">
                                                             <p class="fs-12 mb-0">Hyperopt</p>
                                                         </div>
@@ -3152,7 +3170,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <div class="col-lg-3 col-md-12 text-right d-flex">
                         <div class="button-wrapt md-center">
-                            <a class="readon learn-more open-popup-link cta-btn" href="javascript:void();">
+                            <a class="readon learn-more open-popup-link cta-btn" href="#;">
                                 Talk to Our AI Experts
                             </a>
 

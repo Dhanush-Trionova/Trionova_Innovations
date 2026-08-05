@@ -15,24 +15,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="description"
         content="Leading Flutter app development company in Chennai. Expert team creates cross-platform mobile apps with custom development, stunning UI/UX design, seamless API integration, and reliable support.">
-    <!--<link rel="canonical" href="https://www.trionova.in/flutter-app-development-company-in-canada" />-->
   <meta name="keywords" content="Flutter app development Toronto, Flutter developers Canada, Flutter mobile app Toronto, cross-platform app development Toronto, Flutter app company Canada, hire Flutter developers Toronto, Flutter app services Canada, top Flutter company Toronto, Flutter development agency Canada, best Flutter developers Toronto">
   <meta property="og:type" content="website" />
 <meta property="og:title" content="Top Flutter App Development Company in Canada | Trionova" />
 <meta property="og:description" content="Trionova is a leading Flutter app development company in Canada, delivering high-performance cross-platform mobile apps with custom features, stunning UI/UX, seamless API integration, and reliable support." />
-<!--<meta property="og:url" content="https://www.trionova.in/flutter-app-development-company-in-canada" />-->
-<meta property="og:image" content="https://www.trionova.in/flutter-canada/Flutter-Canada.webp" />
+<meta property="og:image" content="https://trionova.in/flutter-canada/Flutter-Canada.webp" />
 <meta property="og:locale" content="en_CA" />
 
  
    <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Top Flutter App Development Company in Canada | Trionova" />
 <meta name="twitter:description" content="Trionova is a leading Flutter app development company in Canada, delivering high-performance cross-platform mobile apps with custom features, stunning UI/UX, seamless API integration, and reliable support." />
-<meta name="twitter:image" content=" https://www.trionova.in/flutter-canada/Flutter-Canada.webp " />
-<!--<meta name="twitter:url" content="https://www.trionova.in/flutter-app-development-company-in-canada" />-->
+<meta name="twitter:image" content=" https://trionova.in/flutter-canada/Flutter-Canada.webp " />
 <meta name="twitter:site" content="@TrionovaTech" />
 
-<link rel="alternate" href="https://www.trionova.in/flutter-app-development-company-in-canada" hreflang="en-ca" />
+<link rel="alternate" href="https://trionova.in/flutter-app-development-company-in-canada" hreflang="en-ca" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="600" />
     <meta property="og:image:type" content="image/png" />
