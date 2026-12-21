@@ -1,0 +1,10 @@
+{
+  "name": "case-study-critical-css",
+  "private": true,
+  "type": "module",
+  "description": "Builds resources/css/critical/case-study.css (see build.mjs)",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1",
+    "purgecss": "^6.0.0"
+  }
+}

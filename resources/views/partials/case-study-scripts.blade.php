@@ -33,6 +33,11 @@
                     once: true,
                     offset: 40
                 });
+                // The full stylesheets load in the background; once everything has loaded,
+                // re-measure the animated elements' positions.
+                window.addEventListener('load', function () {
+                    AOS.refresh();
+                });
             }
         });
     </script>
