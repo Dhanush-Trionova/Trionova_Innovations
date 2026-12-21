@@ -1,13 +1,16 @@
-// Builds resources/css/critical/case-study.css: the CSS inlined into the /case-studies pages
-// (see resources/views/partials/case-study-styles.blade.php).
+// Builds the two stylesheets the /case-studies pages use instead of the site's 13 separate ones
+// (see resources/views/partials/case-study-styles.blade.php):
 //
-// It opens all 12 case study pages at phone and desktop size, then keeps every rule from the
-// page stylesheets that matches something on them (plus the @font-face / @keyframes they use).
-// The full stylesheets still load afterwards, so the final design never depends on this file;
-// it only decides how the page looks before they arrive.
+//   resources/css/critical/case-study.css   inlined in the page: every rule the 12 pages' markup uses,
+//                                           so the page is drawn fully styled straight away.
+//   public/css/case-study-bundle.css        loaded in the background: the same 13 stylesheets, in the
+//                                           same order, with the six big shared libraries trimmed to
+//                                           the rules used by the pages' markup and scripts (open menu,
+//                                           dropdown, tabs and other states the scripts switch on).
+//                                           The site's own case study, popup and chatbot CSS is kept whole.
 //
-// Re-run it after changing casestudy.css, style.min.css, the case study views, or any other
-// stylesheet the case study pages load, then commit the updated CSS file:
+// Re-run it after changing any of the stylesheets below, the case study views, or the scripts
+// those pages load, then commit both CSS files:
 //
 //   cd tools/critical-css
 //   npm install
@@ -19,7 +22,9 @@ import { PurgeCSS } from 'purgecss';
 import fs from 'fs';
 
 const BASE = process.argv[2];
-const OUT = process.argv[3] || new URL("../../resources/css/critical/case-study.css", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
+const ROOT = new URL('../../', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
+const OUT_CRITICAL = ROOT + 'resources/css/critical/case-study.css';
+const OUT_BUNDLE = ROOT + 'public/css/case-study-bundle.css';
 const CHROME = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const PAGES = ['case-studies', 'case-studies/ride-yellow', 'case-studies/dots-fashion', 'case-studies/global-travel',
@@ -29,11 +34,28 @@ const VIEWPORTS = [
   { width: 412, height: 823, deviceScaleFactor: 1.75, isMobile: true, hasTouch: true },
   { width: 1350, height: 940, deviceScaleFactor: 1 },
 ];
+// The stylesheets every other page of the site loads, in the same order (layouts/app.blade.php).
+// trim: the big shared libraries, cut down to what the case study pages use. The rest are kept whole.
+const SOURCES = [
+  { href: 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css', trim: true },
+  { href: '/css/icon.min.css', trim: true },
+  { href: 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css', trim: true },
+  { href: '/css/style.min.css?v=1.0.1', trim: true },
+  { href: '/css/responsive.min.css?v=1.0.1', trim: true },
+  { href: '/css/vendors.min.css?v=1.0.1', trim: true },
+  { href: '/css/new.css' },
+  { href: '/css/chatbot.css' },
+  { href: 'https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lily+Script+One&display=swap' },
+  { href: 'https://unpkg.com/aos@2.3.1/dist/aos.css' },
+  { href: '/css/casestudy.css' },
+  { href: 'https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap' },
+  { href: '/css/event-popup.css?v=2.5.2' },
+];
 const host = new URL(BASE).origin;
 
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ['--no-sandbox'] });
 const htmls = [];
-let sheets = null;
+const scriptUrls = new Set();
 for (const p of PAGES) {
   for (const vp of VIEWPORTS) {
     const page = await browser.newPage();
@@ -43,14 +65,19 @@ for (const p of PAGES) {
     // Leave out the inline CSS itself, or its own selectors would count as "used".
     await page.evaluate(() => document.getElementById('cs-critical-css')?.remove());
     htmls.push({ raw: await page.content(), extension: 'html' });
-    if (!sheets) {
-      sheets = await page.evaluate(() => [...document.querySelectorAll('head link[rel="stylesheet"]')].map(l => l.href));
-    }
+    (await page.evaluate(() => [...document.scripts].map(s => s.src).filter(Boolean))).forEach(u => scriptUrls.add(u));
     await page.close();
   }
 }
 await browser.close();
-console.log('stylesheets (document order):\n  ' + sheets.join('\n  '));
+
+// The page scripts (Bootstrap, popup, chatbot ...) name the classes they switch on; count those as used too.
+const scripts = [];
+for (const u of scriptUrls) {
+  if (/googletagmanager|recaptcha|gstatic/.test(u)) continue;
+  const res = await fetch(u, { headers: { 'User-Agent': UA } });
+  if (res.ok) { scripts.push({ raw: await res.text(), extension: 'js' }); console.log('script  ' + u.replace(host, '')); }
+}
 
 // Fetch a stylesheet, inline its @imports and make every url() absolute (root-relative for this site).
 async function load(url) {
@@ -94,38 +121,42 @@ function browserRecover(css, url) {
   return out;
 }
 
-let total = 0, kept = '';
-for (const href of sheets) {
+const extractor = c => c.match(/[\w\-:./%@!]+(?<!:)/g) || [];
+const purge = async (css, content) => (await new PurgeCSS().purge({
+  content, css: [{ raw: css }], fontFace: false, keyframes: true, variables: false, defaultExtractor: extractor,
+}))[0].css;
+
+let total = 0, critical = '', bundle = '';
+for (const src of SOURCES) {
+  const href = new URL(src.href, BASE).href;
   const css = await load(href);
-  const [r] = await new PurgeCSS().purge({
-    content: htmls,
-    css: [{ raw: css }],
-    fontFace: false,
-    keyframes: true,
-    variables: false,
-    defaultExtractor: c => c.match(/[\w\-:./%@!]+(?<!:)/g) || [],
-  });
-  total += css.length;
-  kept += `/* ${href.replace(host, '')} */\n${r.css}\n`;
-  console.log(`${String(css.length).padStart(8)} -> ${String(r.css.length).padStart(7)}  ${href.replace(host, '')}`);
+  const c = await purge(css, htmls);
+  const b = src.trim ? await purge(css, [...htmls, ...scripts]) : css;
+  total += css.length; critical += c + '\n'; bundle += b + '\n';
+  console.log(`${String(css.length).padStart(8)} -> inline ${String(c.length).padStart(7)}, bundle ${String(b.length).padStart(7)}  ${src.href}`);
 }
-// Keep an @font-face only if the kept CSS uses that family (names compared without quotes / case).
-const norm = f => f.trim().replace(/^['"]|['"]$/g, "").toLowerCase();
-const rest = kept.replace(/@font-face\s*\{[^}]*\}/g, "").toLowerCase();
-const used = { has: f => rest.includes(f) };
-let dropped = 0;
-kept = kept.replace(/@font-face\s*\{[^}]*\}/g, b => { const m = b.match(/font-family\s*:\s*([^;}]+)/); if (m && used.has(norm(m[1]))) return b; dropped++; return ""; });
-console.log("unused @font-face dropped:", dropped);
-// Light minify: comments and whitespace.
-// Quoted strings are set aside first so their contents are never touched.
-const strings = [];
-const min = kept
-  .replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, s => `\u0000${strings.push(s) - 1}\u0000`)
-  .replace(/\/\*[\s\S]*?\*\//g, '')
-  .replace(/\s+/g, ' ')
-  .replace(/\s*([{};])\s*/g, '$1')
-  .replace(/;}/g, '}')
-  .replace(/\u0000(\d+)\u0000/g, (m, i) => strings[i])
-  .trim();
-fs.writeFileSync(OUT, min);
-console.log(`total ${total} -> ${min.length} bytes`);
+
+// Keep an @font-face only if the rest of the CSS names that family (compared without quotes / case).
+function dropUnusedFonts(css) {
+  const rest = css.replace(/@font-face\s*\{[^}]*\}/g, '').toLowerCase();
+  return css.replace(/@font-face\s*\{[^}]*\}/g, b => {
+    const m = b.match(/font-family\s*:\s*([^;}]+)/);
+    return m && rest.includes(m[1].trim().replace(/^['"]|['"]$/g, '').toLowerCase()) ? b : '';
+  });
+}
+// Light minify: comments and whitespace. Quoted strings are set aside first so they are never touched.
+function minify(css) {
+  const strings = [];
+  return css
+    .replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, s => `\u0000${strings.push(s) - 1}\u0000`)
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*([{};])\s*/g, '$1')
+    .replace(/;}/g, '}')
+    .replace(/\u0000(\d+)\u0000/g, (m, i) => strings[i])
+    .trim();
+}
+const outC = minify(dropUnusedFonts(critical)), outB = minify(dropUnusedFonts(bundle));
+fs.writeFileSync(OUT_CRITICAL, outC);
+fs.writeFileSync(OUT_BUNDLE, outB);
+console.log(`sources ${total} bytes -> inline ${outC.length}, bundle ${outB.length}`);
