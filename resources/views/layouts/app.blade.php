@@ -339,8 +339,14 @@
     {{-- Seasonal greeting popup (Indian Standards & Festivals) --}}
     @unless(request()->is('thank-you', 'thank-you/*'))
         @include('partials.event-popup')
+        @if($isCaseStudy)
+        {{-- Case study pages: both deferred, so neither holds up the page; defer keeps the order (GSAP, then the popup script that uses it). --}}
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+        <script src="{{ asset('js/event-popup.js') }}?v=2.4.8" defer></script>
+        @else
         <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
         <script src="{{ asset('js/event-popup.js') }}?v=2.4.8" defer></script>
+        @endif
     @endunless
 
 </body>

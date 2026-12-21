@@ -9,7 +9,7 @@
     <div class="digitak-case-wrapper">
 
         <!-- Premium Square-Style Fluid Hero Banner Section -->
-        <section class="digitak-hero-liquid-banner" style="background-image: linear-gradient(180deg, rgb(9 13 22 / 39%) 0%, rgb(9 13 22 / 52%) 100%), url('{{ asset('images/case-study/main-banner.webp') }}');">
+        <section class="digitak-hero-liquid-banner" style="background-image: linear-gradient(180deg, rgb(9 13 22 / 39%) 0%, rgb(9 13 22 / 52%) 100%), url('{{ asset('images/case-study/main-banner.webp') }}'); --hero-mobile: url('{{ asset('images/case-study/main-banner-m.webp') }}');">
             <div class="hero-tech-grid-pattern"></div>
             <div class="fluid-blob blob-1"></div>
             <div class="fluid-blob blob-2"></div>

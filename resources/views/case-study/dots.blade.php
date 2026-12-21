@@ -7,7 +7,7 @@
 @section('content')
 <article>
     <!-- Liquid Fluid Hero Banner -->
-    <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/Dots/hero-banner.webp') }}');">
+    <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/Dots/hero-banner.webp') }}'); --hero-mobile: url('{{ asset('images/case-study/Dots/hero-banner-m.webp') }}');">
         <div class="fluid-blob blob-1"></div>
         <div class="fluid-blob blob-2"></div>
         <div class="fluid-blob blob-3"></div>
@@ -30,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/Dots/Overview-banner.webp') }}" alt="Dots Fashion omnichannel e-commerce storefront overview" width="1400" height="800" loading="eager" decoding="async">
+            <img src="{{ asset('images/case-study/Dots/Overview-banner.webp') }}" srcset="{{ asset('images/case-study/Dots/Overview-banner-800w.webp') }} 800w, {{ asset('images/case-study/Dots/Overview-banner.webp') }} 1400w" sizes="(min-width: 1400px) 1296px, (min-width: 1200px) 1116px, (min-width: 992px) 980px, (min-width: 768px) 700px, (min-width: 577px) 516px, max(calc(100vw - 40px), 490px)" alt="Dots Fashion omnichannel e-commerce storefront overview" width="1400" height="800" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -73,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Dots/project-overview-1.webp') }}" alt="Dots Fashion e-commerce platform project overview" width="1600" height="1280" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Dots/project-overview-1.webp') }}" srcset="{{ asset('images/case-study/Dots/project-overview-1-800w.webp') }} 800w, {{ asset('images/case-study/Dots/project-overview-1.webp') }} 1600w" sizes="(min-width: 1400px) 636px, (min-width: 1200px) 600px, (min-width: 992px) 600px, (min-width: 768px) 450px, (min-width: 577px) 516px, max(calc(100vw - 40px), 450px)" alt="Dots Fashion e-commerce platform project overview" width="1600" height="1280" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Dots/project-overview-2.webp') }}" alt="Dots Fashion storefront showcase" width="1024" height="1024" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Dots/project-overview-2.webp') }}" srcset="{{ asset('images/case-study/Dots/project-overview-2-800w.webp') }} 800w, {{ asset('images/case-study/Dots/project-overview-2.webp') }} 1024w" sizes="(min-width: 1400px) 636px, (min-width: 1200px) 546px, (min-width: 992px) 480px, (min-width: 768px) 360px, (min-width: 577px) 516px, max(calc(100vw - 40px), 360px)" alt="Dots Fashion storefront showcase" width="1024" height="1024" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -102,7 +102,7 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Dots/project-overview-3-optimized.webp') }}" alt="Dots mobile app screen with cleaning service offers" width="1200" height="1583" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Dots/project-overview-3-optimized.webp') }}" srcset="{{ asset('images/case-study/Dots/project-overview-3-optimized-800w.webp') }} 800w, {{ asset('images/case-study/Dots/project-overview-3-optimized.webp') }} 1200w" sizes="(min-width: 1400px) 636px, (min-width: 1200px) 546px, (min-width: 992px) 456px, (min-width: 768px) 336px, (min-width: 577px) 516px, calc(100vw - 40px)" alt="Dots mobile app screen with cleaning service offers" width="1200" height="1583" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">

@@ -2,12 +2,12 @@
     Google Tag Manager + Google tag (gtag.js).
 
     @include('partials.analytics')                              loads immediately (default, rest of the site)
-    @include('partials.analytics', ['deferUntilIdle' => true])  case study pages: the dataLayer / gtag queue is
-        set up immediately (so the page view and any early events are kept), but the two tag scripts are only
-        downloaded once the page has loaded and the browser is idle, or on the visitor's first interaction.
+    @include('partials.analytics', ['deferUntilInteraction' => true])  case study pages: the dataLayer / gtag
+        queue is set up immediately (so the page view and any early events are kept), but the two tag scripts are
+        only downloaded on the visitor's first interaction (scroll, mouse move, tap or key press).
 --}}
-@if(!empty($deferUntilIdle))
-            <!-- Google Tag Manager + Google tag (gtag.js), loaded after the page is idle -->
+@if(!empty($deferUntilInteraction))
+            <!-- Google Tag Manager + Google tag (gtag.js), loaded on first interaction -->
             <script>
                 (function(w, d) {
                     w.dataLayer = w.dataLayer || [];
@@ -22,7 +22,7 @@
                     w.gtag('config', 'G-244KHB99SM');
 
                     var loaded = false;
-                    var triggers = ['scroll', 'pointerdown', 'keydown', 'touchstart'];
+                    var triggers = ['scroll', 'mousemove', 'pointerdown', 'keydown', 'touchstart'];
 
                     function addScript(src) {
                         var s = d.createElement('script');
@@ -40,25 +40,10 @@
                         addScript('https://www.googletagmanager.com/gtm.js?id=GTM-5JZ9G2GT');
                         addScript('https://www.googletagmanager.com/gtag/js?id=G-244KHB99SM');
                     }
-
-                    // Load on the visitor's first interaction, if that comes before idle.
+                    // Load on the visitor's first interaction.
                     triggers.forEach(function(t) {
                         w.addEventListener(t, loadTags, { once: true, passive: true });
                     });
-
-                    // Otherwise load once the page has finished loading and the browser is idle.
-                    function whenIdle() {
-                        if ('requestIdleCallback' in w) {
-                            w.requestIdleCallback(loadTags, { timeout: 4000 });
-                        } else {
-                            setTimeout(loadTags, 2000);
-                        }
-                    }
-                    if (d.readyState === 'complete') {
-                        whenIdle();
-                    } else {
-                        w.addEventListener('load', whenIdle, { once: true });
-                    }
                 })(window, document);
             </script>
             <!-- End Google Tag Manager + Google tag -->

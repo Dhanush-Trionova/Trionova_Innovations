@@ -1,5 +1,5 @@
 <footer class="qutiiz-case-footer">
-@include('partials.analytics', ['deferUntilIdle' => true])
+@include('partials.analytics', ['deferUntilInteraction' => true])
     <!-- Top Callout Header Bar (2-Column Split Hero Card) -->
     <div class="qutiiz-footer-top-bar">
         <div class="container">

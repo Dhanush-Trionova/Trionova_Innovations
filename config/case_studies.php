@@ -90,7 +90,7 @@ return [
             'card' => [
                 'image' => ['src' => 'images/case-study/travel.webp', 'width' => 1024, 'height' => 1024],
                 'alt' => 'Global Travel Engine travel booking platform case study',
-                'logo' => ['src' => 'images/mobile-app-ad/clients/logo.png', 'width' => 861, 'height' => 283],
+                'logo' => ['src' => 'images/mobile-app-ad/clients/logo-300w.webp', 'width' => 300, 'height' => 99],
                 'logo_alt' => 'Global Travel logo',
                 'tag' => 'TRAVEL & HOSPITALITY, 2026',
                 'title_u' => 'Global Travel',

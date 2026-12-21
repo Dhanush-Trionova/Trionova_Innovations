@@ -26,7 +26,7 @@
              </a>
              <a class="navbar-toggler position-absolute right-0 border-0" href="#offcanvasWithBackdrop" aria-label="Open menu">
                  <i class="flaticon-menu" data-bs-target="#offcanvasWithBackdrop" aria-controls="offcanvasWithBackdrop"
-                     data-bs-toggle="offcanvas" role="button"></i>
+                     data-bs-toggle="offcanvas" role="button" aria-label="Open menu"></i>
              </a>
              <div class="clearfix"></div>
              <div class="collapse navbar-collapse justify-content-center">

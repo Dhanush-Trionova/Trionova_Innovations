@@ -10,7 +10,7 @@
 
 <div class="tn-launcher-container">
 
-    <button id="tn-launcher" onclick="TNChat.toggle()" aria-label="Open Chat">
+    <button id="tn-launcher" onclick="TNChat.toggle()" aria-label="Trionova AI - Open chat">
 
         <div class="tn-ai-launcher">
 

@@ -7,7 +7,7 @@
 @section('content')
 <article>
     <!-- Liquid Fluid Hero Banner -->
-    <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/Ganesh-Electricals/hero-banner.webp') }}');">
+    <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/Ganesh-Electricals/hero-banner.webp') }}'); --hero-mobile: url('{{ asset('images/case-study/Ganesh-Electricals/hero-banner-m.webp') }}');">
         <div class="fluid-blob blob-1"></div>
         <div class="fluid-blob blob-2"></div>
         <div class="fluid-blob blob-3"></div>
@@ -30,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/Ganesh-Electricals/overview-banner.webp') }}" alt="Ganesh Electricals B2B electrical procurement app overview" width="1376" height="768" loading="eager" decoding="async">
+            <img src="{{ asset('images/case-study/Ganesh-Electricals/overview-banner.webp') }}" srcset="{{ asset('images/case-study/Ganesh-Electricals/overview-banner-800w.webp') }} 800w, {{ asset('images/case-study/Ganesh-Electricals/overview-banner.webp') }} 1376w" sizes="(min-width: 1400px) 1296px, (min-width: 1200px) 1116px, (min-width: 992px) 1004px, (min-width: 768px) 717px, (min-width: 577px) 516px, max(calc(100vw - 40px), 502px)" alt="Ganesh Electricals B2B electrical procurement app overview" width="1376" height="768" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -73,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-1.webp') }}" alt="Ganesh Electricals procurement app project overview" width="1264" height="848" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-1.webp') }}" srcset="{{ asset('images/case-study/Ganesh-Electricals/project-overview-1-800w.webp') }} 800w, {{ asset('images/case-study/Ganesh-Electricals/project-overview-1.webp') }} 1264w" sizes="(min-width: 1400px) 716px, (min-width: 1200px) 716px, (min-width: 992px) 716px, (min-width: 768px) 537px, (min-width: 577px) 537px, max(calc(100vw - 40px), 537px)" alt="Ganesh Electricals procurement app project overview" width="1264" height="848" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-2.webp') }}" alt="Ganesh Electricals mobile ordering app screens" width="1024" height="1024" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-2.webp') }}" srcset="{{ asset('images/case-study/Ganesh-Electricals/project-overview-2-800w.webp') }} 800w, {{ asset('images/case-study/Ganesh-Electricals/project-overview-2.webp') }} 1024w" sizes="(min-width: 1400px) 636px, (min-width: 1200px) 546px, (min-width: 992px) 480px, (min-width: 768px) 360px, (min-width: 577px) 516px, max(calc(100vw - 40px), 360px)" alt="Ganesh Electricals mobile ordering app screens" width="1024" height="1024" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -102,12 +102,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-3.webp') }}" alt="Ganesh Electricals electrical product catalog" width="1024" height="1024" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-3.webp') }}" srcset="{{ asset('images/case-study/Ganesh-Electricals/project-overview-3-800w.webp') }} 800w, {{ asset('images/case-study/Ganesh-Electricals/project-overview-3.webp') }} 1024w" sizes="(min-width: 1400px) 636px, (min-width: 1200px) 546px, (min-width: 992px) 480px, (min-width: 768px) 360px, (min-width: 577px) 516px, max(calc(100vw - 40px), 360px)" alt="Ganesh Electricals electrical product catalog" width="1024" height="1024" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-4.webp') }}" alt="Ganesh Electricals order management dashboard" width="1024" height="1024" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-4.webp') }}" srcset="{{ asset('images/case-study/Ganesh-Electricals/project-overview-4-800w.webp') }} 800w, {{ asset('images/case-study/Ganesh-Electricals/project-overview-4.webp') }} 1024w" sizes="(min-width: 1400px) 636px, (min-width: 1200px) 546px, (min-width: 992px) 480px, (min-width: 768px) 360px, (min-width: 577px) 516px, max(calc(100vw - 40px), 360px)" alt="Ganesh Electricals order management dashboard" width="1024" height="1024" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>

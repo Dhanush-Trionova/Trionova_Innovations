@@ -146,5 +146,12 @@
     <meta name="twitter:image" content="{{ $csAbs($csImage['src']) }}">
     <meta name="twitter:image:alt" content="{{ $csImageAlt }}">
     {{-- The hero is a CSS background image, so preload it to make it the first image fetched (LCP). --}}
+    {{-- Phones get the 1280px "-m" version (swapped in by casestudy.css below 768px), so each screen size preloads only its own file. --}}
+    @php($csHeroMobile = preg_replace('/\.webp$/i', '-m.webp', $csImage['src']))
+    @if (is_file(public_path($csHeroMobile)))
+    <link rel="preload" as="image" href="{{ asset($csHeroMobile) }}" media="(max-width: 767.98px)" fetchpriority="high">
+    <link rel="preload" as="image" href="{{ asset($csImage['src']) }}" media="(min-width: 768px)" fetchpriority="high">
+    @else
     <link rel="preload" as="image" href="{{ asset($csImage['src']) }}" fetchpriority="high">
+    @endif
     <script type="application/ld+json">{!! json_encode($csSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP) !!}</script>
