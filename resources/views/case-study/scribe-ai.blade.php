@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Scribe AI Case Study | AI Solution Development')
+@section('title', config('case_studies.items.scribe-ai.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the Scribe AI case study and see how AI-powered technology helps simplify content creation, workflows, and digital productivity.">
-    <link rel="canonical" href="https://trionova.in/case-studies/scribe-ai">
-    <meta property="og:title" content="Scribe AI Case Study | AI Solution Development">
-    <meta property="og:description" content="Explore the Scribe AI case study and see how AI-powered technology helps simplify content creation, workflows, and digital productivity.">
-    <meta property="og:url" content="https://trionova.in/case-studies/scribe-ai">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Scribe AI Case Study | AI Solution Development">
-    <meta name="twitter:description" content="Explore the Scribe AI case study and see how AI-powered technology helps simplify content creation, workflows, and digital productivity.">
+    @include('partials.case-study-seo', ['slug' => 'scribe-ai'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/Scribe-ai/hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/Scribe-ai/Overview-banner.webp') }}" alt="Scribe AI Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/Scribe-ai/Overview-banner.webp') }}" alt="Scribe AI clinical transcription assistant overview" width="1400" height="800" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Scribe-ai/Project-overview-1.webp') }}" alt="Scribe AI Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Scribe-ai/Project-overview-1.webp') }}" alt="Scribe AI medical transcription project overview" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Scribe-ai/Project-overview-2.webp') }}" alt="Scribe AI Transcription" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Scribe-ai/Project-overview-2.webp') }}" alt="Scribe AI real-time clinical transcription" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -97,7 +90,7 @@
             </div>
             <div class="col-12 col-lg-7" data-aos="fade-up" data-aos-delay="200">
                 <p class="digitak-detail-body-text">
-                    Trionova engineered a multi-modal AI pipeline with noise cancellation, speaker diarization, and medical entity recognition (NER). The platform operates with sub-second latency and zero data retention compliance.
+                    Trionova engineered a <a href="{{ url('/AI') }}" class="digitak-inline-link">multi-modal AI pipeline</a> with noise cancellation, speaker diarization, and medical entity recognition (NER). The platform operates with sub-second latency and zero data retention compliance.
                 </p>
                 <p class="digitak-detail-body-text">
                     Doctors review generated notes with a single click, saving hours of manual data entry every shift.
@@ -109,12 +102,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Scribe-ai/Project-overview-3.webp') }}" alt="Scribe AI Clinical Notes" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Scribe-ai/Project-overview-3.webp') }}" alt="Scribe AI generated clinical notes" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Scribe-ai/Project-overview-4.webp') }}" alt="Scribe AI EHR Integration" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Scribe-ai/Project-overview-4.webp') }}" alt="Scribe AI EHR Integration" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -131,37 +124,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

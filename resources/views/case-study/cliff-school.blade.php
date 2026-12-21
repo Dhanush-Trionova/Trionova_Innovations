@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Cliff Academy Case Study | Academic & Admissions Portal')
+@section('title', config('case_studies.items.cliff-academy.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the Cliff Academy case study and discover an international academic and admissions portal designed to simplify student applications and engagement.">
-    <link rel="canonical" href="https://trionova.in/case-studies/cliff-academy">
-    <meta property="og:title" content="Cliff Academy Case Study | Academic & Admissions Portal">
-    <meta property="og:description" content="Explore the Cliff Academy case study and discover an international academic and admissions portal designed to simplify student applications and engagement.">
-    <meta property="og:url" content="https://trionova.in/case-studies/cliff-academy">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Cliff Academy Case Study | Academic & Admissions Portal">
-    <meta name="twitter:description" content="Explore the Cliff Academy case study and discover an international academic and admissions portal designed to simplify student applications and engagement.">
+    @include('partials.case-study-seo', ['slug' => 'cliff-academy'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/cliff-school/hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/cliff-school/overview-banner.webp') }}" alt="Cliff Academy Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/cliff-school/overview-banner.webp') }}" alt="Cliff Academy academic and admissions portal overview" width="1400" height="800" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -71,7 +64,7 @@
                     Cliff Academy required an all-in-one digital portal to digitize international student admissions, campus event scheduling, and real-time parent-teacher progress tracking.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Trionova developed a cloud-native educational portal featuring automated fee invoicing, virtual learning resource hubs, and encrypted student record archives.
+                    Trionova developed a <a href="{{ url('/web-development-company-chennai') }}" class="digitak-inline-link">cloud-native educational portal</a> featuring automated fee invoicing, virtual learning resource hubs, and encrypted student record archives.
                 </p>
             </div>
         </div>
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/cliff-school/project-overview-1.webp') }}" alt="Cliff Academy Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/cliff-school/project-overview-1.webp') }}" alt="Cliff Academy admissions portal project overview" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/cliff-school/project-overview-2.webp') }}" alt="Cliff Academy Campus Portal" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/cliff-school/project-overview-2.webp') }}" alt="Cliff Academy digital campus portal screens" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -106,12 +99,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/cliff-school/project-overview-3.webp') }}" alt="Cliff Academy Learning Modules" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/cliff-school/project-overview-3.webp') }}" alt="Cliff Academy virtual learning modules" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/cliff-school/project-overview-4.webp') }}" alt="Cliff Academy Dashboard" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/cliff-school/project-overview-4.webp') }}" alt="Cliff Academy admissions dashboard" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -128,37 +121,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

@@ -2590,3 +2590,25 @@ header.main-header.case-study-header .offcanvas-body .main-menu li a.nav-link.ac
         margin-bottom: 40px !important;
     }
 }
+
+/* --- SEO & performance additions (no visual change) --- */
+
+/* Logos carry width/height attributes to reserve space; keep their rendered size driven by the max-width/max-height rules above. */
+.digitak-card-logo {
+    width: auto;
+    height: auto;
+}
+
+/* Contextual internal links inside case study body text: same colour as the paragraph, subtle underline. */
+.digitak-detail-body-text .digitak-inline-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+
+.digitak-detail-body-text .digitak-inline-link:hover,
+.digitak-detail-body-text .digitak-inline-link:focus-visible {
+    color: inherit;
+    text-decoration-thickness: 2px;
+}

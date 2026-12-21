@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Dots Fashion Case Study | E-Commerce Platform Development')
+@section('title', config('case_studies.items.dots-fashion.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the Dots Fashion case study and see how an omnichannel e-commerce platform improves sales, inventory, checkout, and customer experience.">
-    <link rel="canonical" href="https://trionova.in/case-studies/dots-fashion">
-    <meta property="og:title" content="Dots Fashion Case Study | E-Commerce Platform Development">
-    <meta property="og:description" content="Explore the Dots Fashion case study and see how an omnichannel e-commerce platform improves sales, inventory, checkout, and customer experience.">
-    <meta property="og:url" content="https://trionova.in/case-studies/dots-fashion">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Dots Fashion Case Study | E-Commerce Platform Development">
-    <meta name="twitter:description" content="Explore the Dots Fashion case study and see how an omnichannel e-commerce platform improves sales, inventory, checkout, and customer experience.">
+    @include('partials.case-study-seo', ['slug' => 'dots-fashion'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/Dots/hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/Dots/Overview-banner.webp') }}" alt="Dots Fashion Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/Dots/Overview-banner.webp') }}" alt="Dots Fashion omnichannel e-commerce storefront overview" width="1400" height="800" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -68,10 +61,10 @@
             <!-- Right Column: Paragraph Description -->
             <div class="col-12 col-lg-7" data-aos="fade-up" data-aos-delay="200">
                 <p class="digitak-detail-body-text">
-                    Dots Fashion required a high-performance web and mobile e-commerce platform capable of handling intense flash sales, real-time multi-store inventory synchronization, and AI-driven personalized product recommendations.
+                    Dots Fashion required a high-performance <a href="{{ url('/web-development-company-chennai') }}" class="digitak-inline-link">web and mobile e-commerce platform</a> capable of handling intense flash sales, real-time multi-store inventory synchronization, and AI-driven personalized product recommendations.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Trionova engineered a microservice-based e-commerce platform paired with a lightning-fast progressive web app (PWA) and native mobile apps, resulting in seamless checkout experiences and elevated customer retention rates.
+                    Trionova engineered a microservice-based e-commerce platform paired with a lightning-fast progressive web app (PWA) and <a href="{{ url('/mobile-app-company-in-chennai') }}" class="digitak-inline-link">native mobile apps</a>, resulting in seamless checkout experiences and elevated customer retention rates.
                 </p>
             </div>
         </div>
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Dots/project-overview-1.webp') }}" alt="Dots Fashion Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Dots/project-overview-1.webp') }}" alt="Dots Fashion e-commerce platform project overview" width="1600" height="1280" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Dots/project-overview-2.webp') }}" alt="Dots Fashion Showcase" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Dots/project-overview-2.webp') }}" alt="Dots Fashion storefront showcase" width="1024" height="1024" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -109,12 +102,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Dots/project-overview-3.jpg') }}" alt="Dots Mobile App" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Dots/project-overview-3-optimized.webp') }}" alt="Dots mobile app screen with cleaning service offers" width="1200" height="1583" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Dots/project-overview-4.webp') }}" alt="Dots Web App" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Dots/project-overview-4.webp') }}" alt="Dots Fashion web app interface" width="800" height="604" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -131,37 +124,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

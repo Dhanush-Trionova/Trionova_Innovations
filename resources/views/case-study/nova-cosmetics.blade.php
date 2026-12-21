@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Nova Cosmetics Case Study | Beauty E-Commerce Platform')
+@section('title', config('case_studies.items.nova-cosmetics.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the Nova Cosmetics case study and discover a direct-to-consumer beauty e-commerce platform built to enhance shopping and customer experience.">
-    <link rel="canonical" href="https://trionova.in/case-studies/nova-cosmetics">
-    <meta property="og:title" content="Nova Cosmetics Case Study | Beauty E-Commerce Platform">
-    <meta property="og:description" content="Explore the Nova Cosmetics case study and discover a direct-to-consumer beauty e-commerce platform built to enhance shopping and customer experience.">
-    <meta property="og:url" content="https://trionova.in/case-studies/nova-cosmetics">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Nova Cosmetics Case Study | Beauty E-Commerce Platform">
-    <meta name="twitter:description" content="Explore the Nova Cosmetics case study and discover a direct-to-consumer beauty e-commerce platform built to enhance shopping and customer experience.">
+    @include('partials.case-study-seo', ['slug' => 'nova-cosmetics'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/nova-cosmetics/hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/nova-cosmetics/overview-banner.webp') }}" alt="Nova Cosmetics Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/nova-cosmetics/overview-banner.webp') }}" alt="Nova Cosmetics beauty e-commerce platform overview" width="1400" height="800" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -71,7 +64,7 @@
                     Nova Cosmetics required a modern, ultra-fast DTC e-commerce storefront with virtual try-on features and customized recurring subscription plans.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Trionova delivered a bespoke web and mobile shopping experience with interactive shade-matching tools, seamless checkout, and integrated influencer referral tracking.
+                    Trionova delivered a bespoke <a href="{{ url('/web-development-company-chennai') }}" class="digitak-inline-link">web and mobile shopping experience</a> with interactive shade-matching tools, seamless checkout, and integrated influencer referral tracking.
                 </p>
             </div>
         </div>
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/nova-cosmetics/project-overview-1.webp') }}" alt="Nova Cosmetics Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/nova-cosmetics/project-overview-1.webp') }}" alt="Nova Cosmetics DTC storefront project overview" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/nova-cosmetics/project-overview-2.webp') }}" alt="Nova Cosmetics Storefront" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/nova-cosmetics/project-overview-2.webp') }}" alt="Nova Cosmetics Storefront" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -106,12 +99,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/nova-cosmetics/project-overview-3.webp') }}" alt="Nova Cosmetics AR Try-on" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/nova-cosmetics/project-overview-3.webp') }}" alt="Nova Cosmetics AR virtual shade try-on" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/nova-cosmetics/project-overview-4.webp') }}" alt="Nova Cosmetics Checkout" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/nova-cosmetics/project-overview-4.webp') }}" alt="Nova Cosmetics Checkout" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -128,37 +121,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

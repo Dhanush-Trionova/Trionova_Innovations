@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+@php($isCaseStudy = request()->is('case-stud*'))
 
 <head>
     <meta charset="utf-8">
@@ -17,6 +18,13 @@
     <!-- google fonts preconnect -->
     <!--<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>-->
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    @if($isCaseStudy)
+        {{-- Warm up the third-party origins the case study pages load render-critical files from. --}}
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://cdn.jsdelivr.net">
+        <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+        <link rel="preconnect" href="https://unpkg.com">
+    @endif
     <!-- style sheets and font icons -->
     <!-- Font -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -33,7 +41,9 @@
 
     {{-- <link rel="stylesheet" type="text/css" href="{{ asset('/css/rs-spacing.css') }}"> --}}
 
-    <link rel="stylesheet" type="text/css" href="{{ asset('/css/flutter.css') }}">
+    @unless($isCaseStudy)
+        <link rel="stylesheet" type="text/css" href="{{ asset('/css/flutter.css') }}">
+    @endunless
     <link rel="stylesheet" type="text/css" href="{{ asset('/css/new.css') }}">
     <link rel="stylesheet" href="{{ asset('css/chatbot.css') }}">
     <!-- style sheets and font icons -->
@@ -55,18 +65,28 @@
 
 
     {{-- <link rel="stylesheet" type="text/css" href="{{ asset('/css/off-canvas.css') }}"> --}}
-    <link rel="stylesheet" type="text/css" href="{{ asset('/css/animate.css') }}">
-    <link rel="stylesheet" type="text/css" href="{{ asset('/css/owl.carousel.css') }}">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    {{-- animate.css and Owl Carousel are not used on the case study pages. --}}
+    @unless($isCaseStudy)
+        <link rel="stylesheet" type="text/css" href="{{ asset('/css/animate.css') }}">
+        <link rel="stylesheet" type="text/css" href="{{ asset('/css/owl.carousel.css') }}">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    @endunless
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     {{-- <link rel="shortcut icon" href="{{ asset('images/favicon.png') }}"> --}}
 
-    @if(request()->is('case-stud*'))
-        <link rel="stylesheet" href="{{ asset('css/casestudy.css') }}?v={{ time() }}">
+    @if($isCaseStudy)
+        {{-- Versioned by file modification time so browsers can cache it between visits. --}}
+        <link rel="stylesheet" href="{{ asset('css/casestudy.css') }}?v={{ filemtime(public_path('css/casestudy.css')) }}">
     @endif
     @unless(request()->is('thank-you', 'thank-you/*'))
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap">
+        @if($isCaseStudy)
+            {{-- Popup-only font: load without blocking the first render. --}}
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap" media="print" onload="this.media='all'">
+            <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap"></noscript>
+        @else
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap">
+        @endif
         <link rel="stylesheet" href="{{ asset('css/event-popup.css') }}?v=2.5.2">
     @endunless
     @stack('head')
@@ -83,16 +103,25 @@
     {{-- Include the header --}}
     @include('partials.header')
 
-    {{-- Page Content --}}
+    {{-- Page Content (semantic <main> on the case study pages) --}}
+    @if($isCaseStudy)
+        <main class="main-content">
+            @yield('content')
+        </main>
+    @else
     <div class="main-content">
         @yield('content')
     </div>
+    @endif
 
     {{-- Include the footer --}}
     @include('partials.footer')
 
+    {{-- jQuery is only needed here by Owl Carousel, which the case study pages do not use. --}}
+    @unless($isCaseStudy)
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    @endunless
 
 
     @yield('scripts')
@@ -150,6 +179,7 @@
         });
     </script>
 
+    @unless($isCaseStudy)
     <script defer>
         document.addEventListener("DOMContentLoaded", function() {
 
@@ -180,6 +210,7 @@
 
         });
     </script>
+    @endunless
 
     <script>
         function getParam(param) {

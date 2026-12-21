@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Mangalyacheppu Case Study | Matrimony & Matchmaking App')
+@section('title', config('case_studies.items.mangalyacheppu.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the Mangalyacheppu case study and discover a next-gen matrimony and matchmaking app designed for seamless connections and user engagement.">
-    <link rel="canonical" href="https://trionova.in/case-studies/mangalyacheppu">
-    <meta property="og:title" content="Mangalyacheppu Case Study | Matrimony & Matchmaking App">
-    <meta property="og:description" content="Explore the Mangalyacheppu case study and discover a next-gen matrimony and matchmaking app designed for seamless connections and user engagement.">
-    <meta property="og:url" content="https://trionova.in/case-studies/mangalyacheppu">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mangalyacheppu Case Study | Matrimony & Matchmaking App">
-    <meta name="twitter:description" content="Explore the Mangalyacheppu case study and discover a next-gen matrimony and matchmaking app designed for seamless connections and user engagement.">
+    @include('partials.case-study-seo', ['slug' => 'mangalyacheppu'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/mangalyacheppu/main-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/mangalyacheppu/overview-banner.webp') }}" alt="Mangalyacheppu Matrimony Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/mangalyacheppu/overview-banner.webp') }}" alt="Mangalyacheppu matrimony and matchmaking app overview" width="1400" height="800" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -71,7 +64,7 @@
                     Mangalyacheppu is a premier digital matrimony platform created to connect individuals and families seeking life partners with trust, privacy, and verified profiles.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Trionova developed a cross-platform mobile application and web portal incorporating AI-assisted profile verification, real-time encrypted messaging, advanced filter preferences, and privacy controls for photo sharing.
+                    Trionova developed a <a href="{{ url('/mobile-app-company-in-chennai') }}" class="digitak-inline-link">cross-platform mobile application</a> and <a href="{{ url('/web-development-company-chennai') }}" class="digitak-inline-link">web portal</a> incorporating AI-assisted profile verification, real-time encrypted messaging, advanced filter preferences, and privacy controls for photo sharing.
                 </p>
             </div>
         </div>
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/mangalyacheppu/project-overview-1.webp') }}" alt="Mangalyacheppu Profile Search" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/mangalyacheppu/project-overview-1.webp') }}" alt="Mangalyacheppu matrimony profile search" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/mangalyacheppu/project-overview-2.webp') }}" alt="Mangalyacheppu Matchmaking Interface" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/mangalyacheppu/project-overview-2.webp') }}" alt="Mangalyacheppu Matchmaking Interface" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -106,12 +99,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/mangalyacheppu/project-overview-3.webp') }}" alt="Mangalyacheppu Verified Profiles" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/mangalyacheppu/project-overview-3.webp') }}" alt="Mangalyacheppu Verified Profiles" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/mangalyacheppu/project-overview-4.webp') }}" alt="Mangalyacheppu Chat Portal" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/mangalyacheppu/project-overview-4.webp') }}" alt="Mangalyacheppu real-time chat portal" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -128,37 +121,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

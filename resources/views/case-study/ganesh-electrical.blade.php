@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Ganesh Electricals Case Study | B2B Electrical Procurement App')
+@section('title', config('case_studies.items.ganesh-electricals.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the Ganesh Electricals case study and discover a B2B procurement app designed to simplify industrial electrical sourcing and business operations.">
-    <link rel="canonical" href="https://trionova.in/case-studies/ganesh-electricals">
-    <meta property="og:title" content="Ganesh Electricals Case Study | B2B Electrical Procurement App">
-    <meta property="og:description" content="Explore the Ganesh Electricals case study and discover a B2B procurement app designed to simplify industrial electrical sourcing and business operations.">
-    <meta property="og:url" content="https://trionova.in/case-studies/ganesh-electricals">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ganesh Electricals Case Study | B2B Electrical Procurement App">
-    <meta name="twitter:description" content="Explore the Ganesh Electricals case study and discover a B2B procurement app designed to simplify industrial electrical sourcing and business operations.">
+    @include('partials.case-study-seo', ['slug' => 'ganesh-electricals'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/Ganesh-Electricals/hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/Ganesh-Electricals/overview-banner.webp') }}" alt="Ganesh Electricals Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/Ganesh-Electricals/overview-banner.webp') }}" alt="Ganesh Electricals B2B electrical procurement app overview" width="1376" height="768" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -71,7 +64,7 @@
                     Ganesh Electricals needed a digital ordering platform to connect industrial buyers, electrical contractors, and wholesale distributors. Manual phone orders and paper catalogs led to pricing discrepancies and fulfillment bottlenecks.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Trionova developed a cross-platform mobile app featuring real-time inventory checks, bulk order discounts, credit management, and automated GST billing integrations.
+                    Trionova developed a <a href="{{ url('/mobile-app-company-in-chennai') }}" class="digitak-inline-link">cross-platform mobile app</a> featuring real-time inventory checks, bulk order discounts, credit management, and automated GST billing integrations.
                 </p>
             </div>
         </div>
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-1.webp') }}" alt="Ganesh Electricals Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-1.webp') }}" alt="Ganesh Electricals procurement app project overview" width="1264" height="848" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-2.webp') }}" alt="Ganesh Electricals App" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-2.webp') }}" alt="Ganesh Electricals mobile ordering app screens" width="1024" height="1024" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -100,7 +93,7 @@
                     Contractors can now scan product barcodes, order switchgear, cables, and transformers directly from job sites, and track order dispatch in real time.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Direct integration with warehouse ERPs eliminated 90% of manual order entry errors and accelerated order dispatch timelines.
+                    Direct integration with <a href="{{ url('/software-development-company-chennai') }}" class="digitak-inline-link">warehouse ERPs</a> eliminated 90% of manual order entry errors and accelerated order dispatch timelines.
                 </p>
             </div>
         </div>
@@ -109,12 +102,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-3.webp') }}" alt="Ganesh Electricals Catalog" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-3.webp') }}" alt="Ganesh Electricals electrical product catalog" width="1024" height="1024" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-4.webp') }}" alt="Ganesh Electricals Dashboard" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ganesh-Electricals/project-overview-4.webp') }}" alt="Ganesh Electricals order management dashboard" width="1024" height="1024" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -131,37 +124,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

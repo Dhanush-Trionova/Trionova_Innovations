@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Global Travel Case Study | Travel Platform Development')
+@section('title', config('case_studies.items.global-travel.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the Global Travel case study and discover a digital travel platform designed to simplify bookings, trip planning, and customer experiences.">
-    <link rel="canonical" href="https://trionova.in/case-studies/global-travel">
-    <meta property="og:title" content="Global Travel Case Study | Travel Platform Development">
-    <meta property="og:description" content="Explore the Global Travel case study and discover a digital travel platform designed to simplify bookings, trip planning, and customer experiences.">
-    <meta property="og:url" content="https://trionova.in/case-studies/global-travel">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Global Travel Case Study | Travel Platform Development">
-    <meta name="twitter:description" content="Explore the Global Travel case study and discover a digital travel platform designed to simplify bookings, trip planning, and customer experiences.">
+    @include('partials.case-study-seo', ['slug' => 'global-travel'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/BET/hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/BET/overview-banner.webp') }}" alt="Global Travel Engine Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/BET/overview-banner.webp') }}" alt="Global Travel Engine travel aggregation platform overview" width="1400" height="800" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -71,7 +64,7 @@
                     Global Travel Group needed an enterprise-grade booking engine capable of aggregating flight, hotel, and car rental inventories across 100+ global GDS and API providers in real time.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Trionova engineered a high-concurrency microservice engine with intelligent caching, multi-currency dynamic pricing, and automated booking confirmation workflows.
+                    Trionova engineered a <a href="{{ url('/software-development-company-chennai') }}" class="digitak-inline-link">high-concurrency microservice engine</a> with intelligent caching, multi-currency dynamic pricing, and automated booking confirmation workflows.
                 </p>
             </div>
         </div>
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/BET/project-overview-1.webp') }}" alt="Global Travel Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/BET/project-overview-1.webp') }}" alt="Global Travel Engine booking platform project overview" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/BET/project-overview-2.webp') }}" alt="Global Travel Booking Flow" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/BET/project-overview-2.webp') }}" alt="Global Travel Booking Flow" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -106,12 +99,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/BET/project-overview-3.webp') }}" alt="Travel Analytics Engine" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/BET/project-overview-3.webp') }}" alt="Global Travel analytics engine" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/BET/project-overview-4.webp') }}" alt="Travel API Aggregator" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/BET/project-overview-4.webp') }}" alt="Global Travel API aggregator" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -128,37 +121,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

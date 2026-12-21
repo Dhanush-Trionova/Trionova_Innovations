@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'CapsoVision Case Study | Capsule Endoscopy Diagnostics Portal')
+@section('title', config('case_studies.items.capsovision.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the CapsoVision case study and discover a capsule endoscopy diagnostics portal designed to support efficient medical imaging and clinical workflows.">
-    <link rel="canonical" href="https://trionova.in/case-studies/capsovision">
-    <meta property="og:title" content="CapsoVision Case Study | Capsule Endoscopy Diagnostics Portal">
-    <meta property="og:description" content="Explore the CapsoVision case study and discover a capsule endoscopy diagnostics portal designed to support efficient medical imaging and clinical workflows.">
-    <meta property="og:url" content="https://trionova.in/case-studies/capsovision">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="CapsoVision Case Study | Capsule Endoscopy Diagnostics Portal">
-    <meta name="twitter:description" content="Explore the CapsoVision case study and discover a capsule endoscopy diagnostics portal designed to support efficient medical imaging and clinical workflows.">
+    @include('partials.case-study-seo', ['slug' => 'capsovision'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/capso-vision/Hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/capso-vision/overview.webp') }}" alt="CapsoVision Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/capso-vision/overview.webp') }}" alt="CapsoVision capsule endoscopy diagnostics portal overview" width="1376" height="768" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -71,7 +64,7 @@
                     CapsoVision required a high-security medical cloud portal to ingest, process, and display 360-degree capsule endoscopy video feeds for gastroenterology specialists worldwide.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Trionova developed a HIPAA-compliant cloud portal equipped with AI anomaly highlighting, high-speed DICOM imaging renderers, and secure remote diagnostic collaboration tools.
+                    Trionova developed a <a href="{{ url('/cloud-service') }}" class="digitak-inline-link">HIPAA-compliant cloud portal</a> equipped with <a href="{{ url('/AI') }}" class="digitak-inline-link">AI anomaly highlighting</a>, high-speed DICOM imaging renderers, and secure remote diagnostic collaboration tools.
                 </p>
             </div>
         </div>
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/capso-vision/Project-overview.webp') }}" alt="CapsoVision Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/capso-vision/Project-overview.webp') }}" alt="CapsoVision diagnostics portal project overview" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/capso-vision/Project-overview-1.webp') }}" alt="CapsoVision Diagnostics" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/capso-vision/Project-overview-1.webp') }}" alt="CapsoVision capsule endoscopy diagnostics screens" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -106,12 +99,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/capso-vision/Project-overview-3.webp') }}" alt="CapsoVision AI Analysis" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/capso-vision/Project-overview-3.webp') }}" alt="CapsoVision AI anomaly analysis interface" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/capso-vision/Project-overview-4.webp') }}" alt="CapsoVision Portal Interface" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/capso-vision/Project-overview-4.webp') }}" alt="CapsoVision cloud portal interface" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -128,37 +121,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

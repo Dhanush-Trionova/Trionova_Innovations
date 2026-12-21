@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Ride Yellow Case Study | Corporate Travel App Development')
+@section('title', config('case_studies.items.ride-yellow.title'))
 
 @section('meta')
-    <meta name="description" content="Explore how a scalable corporate travel platform streamlined bookings, approvals, expenses, and utility management with mobile technology.">
-    <link rel="canonical" href="https://trionova.in/case-studies/ride-yellow">
-    <meta property="og:title" content="Ride Yellow Case Study | Corporate Travel App Development">
-    <meta property="og:description" content="Explore how a scalable corporate travel platform streamlined bookings, approvals, expenses, and utility management with mobile technology.">
-    <meta property="og:url" content="https://trionova.in/case-studies/ride-yellow">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ride Yellow Case Study | Corporate Travel App Development">
-    <meta name="twitter:description" content="Explore how a scalable corporate travel platform streamlined bookings, approvals, expenses, and utility management with mobile technology.">
+    @include('partials.case-study-seo', ['slug' => 'ride-yellow'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/Ride-yellow/hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/Ride-yellow/overview-banner.webp') }}" alt="Ride Yellow Platform Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/Ride-yellow/overview-banner.webp') }}" alt="Ride Yellow corporate travel and utility management platform overview" width="1376" height="768" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -68,7 +61,7 @@
             <!-- Right Column: Paragraph Description -->
             <div class="col-12 col-lg-7" data-aos="fade-up" data-aos-delay="200">
                 <p class="digitak-detail-body-text">
-                    Ride Yellow needed a unified digital platform to streamline corporate travel and utility management, eliminating the inefficiencies of fragmented tools for booking, approvals, expenses, and bill payments. We developed a scalable cross-platform mobile app using Flutter, integrating third-party travel services and enterprise workflows into a single system.
+                    Ride Yellow needed a unified digital platform to streamline corporate travel and utility management, eliminating the inefficiencies of fragmented tools for booking, approvals, expenses, and bill payments. We developed a scalable <a href="{{ url('/mobile-app-company-in-chennai') }}" class="digitak-inline-link">cross-platform mobile app</a> using <a href="{{ url('/flutter-app-development-company-in-chennai') }}" class="digitak-inline-link">Flutter</a>, integrating third-party travel services and enterprise workflows into a single system.
                 </p>
                 <p class="digitak-detail-body-text">
                     The solution delivered a secure, user-friendly platform that boosted productivity, reduced operational costs, and enhanced Ride Yellow’s corporate travel services. Centralized dashboards provided administrators with real-time insights and automated expense tracking.
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ride-yellow/Project-overview-1.webp') }}" alt="Ride Yellow Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ride-yellow/Project-overview-1.webp') }}" alt="Ride Yellow corporate travel app project overview" width="1264" height="848" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ride-yellow/Project-overview-2.webp') }}" alt="Ride Yellow Booking Flow" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ride-yellow/Project-overview-2.webp') }}" alt="Ride Yellow Booking Flow" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -109,12 +102,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ride-yellow/Project-overview-3.webp') }}" alt="Analytics Dashboard" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ride-yellow/Project-overview-3.webp') }}" alt="Ride Yellow travel analytics dashboard" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/Ride-yellow/Project-overview-4.webp') }}" alt="Enterprise Integration" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/Ride-yellow/Project-overview-4.webp') }}" alt="Ride Yellow enterprise workflow integration" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -134,37 +127,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection

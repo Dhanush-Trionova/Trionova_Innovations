@@ -4,37 +4,7 @@
 <footer class="footer-hp">
     <div class="container">
         <div class="row justify-content-center footer-link">
-            <!-- Google Tag Manager -->
-            <script defer>
-                (function(w, d, s, l, i) {
-                    w[l] = w[l] || [];
-                    w[l].push({
-                        'gtm.start': new Date().getTime(),
-                        event: 'gtm.js'
-                    });
-                    var f = d.getElementsByTagName(s)[0],
-                        j = d.createElement(s),
-                        dl = l != 'dataLayer' ? '&l=' + l : '';
-                    j.async = true;
-                    j.src =
-                        'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-                    f.parentNode.insertBefore(j, f);
-                })(window, document, 'script', 'dataLayer', 'GTM-5JZ9G2GT');
-            </script>
-            <!-- End Google Tag Manager -->
-
-            <!-- Google tag (gtag.js) -->
-            <script async src="https://www.googletagmanager.com/gtag/js?id=G-244KHB99SM" defer></script>
-            <script defer>
-                window.dataLayer = window.dataLayer || [];
-
-                function gtag() {
-                    dataLayer.push(arguments);
-                }
-                gtag('js', new Date());
-
-                gtag('config', 'G-244KHB99SM');
-            </script>
+@include('partials.analytics')
             <div class="left-wp">
                 <a href="https://wa.me/+919442132694" class="ani-wp" target="_blank"><i class="fa-brands fa-whatsapp"
                         aria-hidden="true"></i>

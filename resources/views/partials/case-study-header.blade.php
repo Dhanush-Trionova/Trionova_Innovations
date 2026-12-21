@@ -24,7 +24,7 @@
              <a href="{{ url('/') }}" class="navbar-brand d-flex align-items-center mb-md-0 text-decoration-none">
                  <img src="{{ asset('images/trionova/head-logo.png') }}" alt="Trionova Logo" class="img-fluid desc-logo">
              </a>
-             <a class="navbar-toggler position-absolute right-0 border-0" href="#offcanvasWithBackdrop">
+             <a class="navbar-toggler position-absolute right-0 border-0" href="#offcanvasWithBackdrop" aria-label="Open menu">
                  <i class="flaticon-menu" data-bs-target="#offcanvasWithBackdrop" aria-controls="offcanvasWithBackdrop"
                      data-bs-toggle="offcanvas" role="button"></i>
              </a>
@@ -34,7 +34,7 @@
                      <li><a href="{{ url('/') }}" class="nav-link">Home</a></li>
                      <li><a href="{{ url('/about-us') }}" class="nav-link">About</a></li>
                      <li class="nav-item dropdown">
-                         <a class="nav-link dropdown-toggle" href="javascript:void(0);" role="button"
+                         <a class="nav-link dropdown-toggle" href="{{ url('/services') }}" role="button"
                              data-bs-toggle="dropdown" aria-expanded="false">Services</a>
                          <div class="dropdown-menu border-0 rounded-custom shadow-lg py-0 cs-mega-menu">
                              <div class="cs-mega-container">
@@ -157,7 +157,7 @@
              </div>
              <div class="action-btns text-end me-5 me-xl-0 d-none d-xl-block">
                  <div class="header-icon">
-                     <a class="contact-btn cta-btn">
+                     <a class="contact-btn cta-btn" href="{{ url('/contact') }}">
                          <span class="text">GET STARTED <i class="fa-solid fa-arrow-right"></i> </span>
                      </a>
                  </div>
@@ -169,7 +169,7 @@
      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasWithBackdrop">
          <div class="offcanvas-header d-flex align-items-center mt-4">
              <a href="{{ url('/') }}" class="d-flex align-items-center mb-md-0 text-decoration-none">
-                 <img src="{{ asset('images/trionova/Logo-blue.png') }}" alt="Trionova LOGO" class="img-fluid ps-2" style="height: 38px;" / loading="lazy" decoding="async">
+                 <img src="{{ asset('images/trionova/Logo-blue.png') }}" alt="Trionova LOGO" class="img-fluid ps-2" style="height: 38px;" loading="lazy" decoding="async">
              </a>
              <button type="button" class="close-btn text-danger" data-bs-dismiss="offcanvas" aria-label="Close">
                  <i class="flaticon-cancel"></i>
@@ -180,7 +180,7 @@
                  <li><a href="{{ url('/') }}" class="nav-link">Home</a></li>
                  <li><a href="{{ url('/about-us') }}" class="nav-link">About</a></li>
                  <li class="nav-item dropdown">
-                     <a class="nav-link" href="javascript:void(0);" role="button" data-bs-toggle="dropdown"
+                     <a class="nav-link" href="{{ url('/services') }}" role="button" data-bs-toggle="dropdown"
                          aria-expanded="false">Services</a>
                      <div class="dropdown-menu border-0 rounded-custom shadow py-0 bg-white">
                          <div class="dropdown-grid rounded-custom width-full-3">

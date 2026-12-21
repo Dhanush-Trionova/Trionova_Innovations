@@ -1,18 +1,11 @@
 @extends('layouts.app')
-@section('title', 'Spectrum Life School Case Study | Digital Campus Portal')
+@section('title', config('case_studies.items.spectrum-life-school.title'))
 
 @section('meta')
-    <meta name="description" content="Explore the Spectrum Life School case study and discover a digital campus and parent engagement portal built to improve communication and school experiences.">
-    <link rel="canonical" href="https://trionova.in/case-studies/spectrum-life-school">
-    <meta property="og:title" content="Spectrum Life School Case Study | Digital Campus Portal">
-    <meta property="og:description" content="Explore the Spectrum Life School case study and discover a digital campus and parent engagement portal built to improve communication and school experiences.">
-    <meta property="og:url" content="https://trionova.in/case-studies/spectrum-life-school">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Spectrum Life School Case Study | Digital Campus Portal">
-    <meta name="twitter:description" content="Explore the Spectrum Life School case study and discover a digital campus and parent engagement portal built to improve communication and school experiences.">
+    @include('partials.case-study-seo', ['slug' => 'spectrum-life-school'])
 @endsection
 @section('content')
+<article>
     <!-- Liquid Fluid Hero Banner -->
     <section class="digitak-detail-hero" style="background-image: linear-gradient(180deg, rgba(9, 13, 22, 0.1) 0%, rgba(9, 13, 22, 0.22) 100%), url('{{ asset('images/case-study/spectrum-life-school/hero-banner.webp') }}');">
         <div class="fluid-blob blob-1"></div>
@@ -37,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/spectrum-life-school/Overview-banner.webp') }}" alt="Spectrum Life School Banner" loading="lazy" decoding="async">
+            <img src="{{ asset('images/case-study/spectrum-life-school/Overview-banner.webp') }}" alt="Spectrum Life School digital campus portal overview" width="1400" height="800" loading="eager" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
@@ -71,7 +64,7 @@
                     Spectrum Life School sought a modern digital campus platform to connect students, teachers, and parents. Traditional communication methods created delays in sharing academic progress, fee payments, and school announcements.
                 </p>
                 <p class="digitak-detail-body-text">
-                    Trionova built a web and mobile portal providing real-time bus tracking, digital report cards, online fee payment integration, and instant teacher-parent messaging.
+                    Trionova built a <a href="{{ url('/web-development-company-chennai') }}" class="digitak-inline-link">web and mobile portal</a> providing real-time bus tracking, digital report cards, online fee payment integration, and instant teacher-parent messaging.
                 </p>
             </div>
         </div>
@@ -80,12 +73,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/spectrum-life-school/project-overview-1.webp') }}" alt="Spectrum Life School Overview" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/spectrum-life-school/project-overview-1.webp') }}" alt="Spectrum Life School parent engagement portal project overview" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/spectrum-life-school/project-overview-2.webp') }}" alt="Spectrum Digital Portal" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/spectrum-life-school/project-overview-2.webp') }}" alt="Spectrum Life School digital campus portal screens" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -109,12 +102,12 @@
         <div class="row g-4 digitak-gallery-row">
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/spectrum-life-school/project-overview-3.webp') }}" alt="Spectrum Learning Modules" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/spectrum-life-school/project-overview-3.webp') }}" alt="Spectrum Life School learning modules" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
             <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="digitak-gallery-card">
-                    <img src="{{ asset('images/case-study/spectrum-life-school/project-overview-4.webp') }}" alt="Spectrum Parent Dashboard" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/case-study/spectrum-life-school/project-overview-4.webp') }}" alt="Spectrum Life School parent dashboard" width="700" height="600" loading="lazy" decoding="async">
                 </div>
             </div>
         </div>
@@ -131,37 +124,9 @@
             </div>
         </div>
     </div>
+</article>
 @endsection
 
 @section('scripts')
-    <!-- Studio Freight Lenis Smooth Scroll & AOS Animations -->
-    <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            // 1. Initialize Lenis Smooth Scroll
-            const lenis = new Lenis({
-                lerp: 0.08,
-                wheelMultiplier: 1.0,
-                touchMultiplier: 1.5,
-                smoothWheel: true,
-            });
-
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-
-            // 2. Initialize AOS Animations
-            if (typeof AOS !== 'undefined') {
-                AOS.init({
-                    duration: 850,
-                    easing: 'ease-out-cubic',
-                    once: true,
-                    offset: 40
-                });
-            }
-        });
-    </script>
+    @include('partials.case-study-scripts')
 @endsection
