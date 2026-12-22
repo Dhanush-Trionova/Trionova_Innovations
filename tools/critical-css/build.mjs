@@ -8,9 +8,12 @@
 //                                           the rules used by the pages' markup and scripts (open menu,
 //                                           dropdown, tabs and other states the scripts switch on).
 //                                           The site's own case study, popup and chatbot CSS is kept whole.
+//   public/fonts/cs/*.woff2                 fonts for both: the icon fonts (Font Awesome, feather, flaticon,
+//                                           bootstrap-icons, themify) cut down to the icons the CSS above uses,
+//                                           and Livvic converted from .ttf to the smaller .woff2 (same font).
 //
 // Re-run it after changing any of the stylesheets below, the case study views, or the scripts
-// those pages load, then commit both CSS files:
+// those pages load, then commit both CSS files and public/fonts/cs:
 //
 //   cd tools/critical-css
 //   npm install
@@ -20,6 +23,9 @@
 import puppeteer from 'puppeteer-core';
 import { PurgeCSS } from 'purgecss';
 import fs from 'fs';
+import crypto from 'crypto';
+import subsetFont from 'subset-font';
+import wawoff2 from 'wawoff2';
 
 const BASE = process.argv[2];
 const ROOT = new URL('../../', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
@@ -156,7 +162,61 @@ function minify(css) {
     .replace(/\u0000(\d+)\u0000/g, (m, i) => strings[i])
     .trim();
 }
-const outC = minify(dropUnusedFonts(critical)), outB = minify(dropUnusedFonts(bundle));
+
+// ---- Fonts ---------------------------------------------------------------------------------------
+// Icon fonts are cut down to the icons the CSS (and markup) actually uses; Livvic, which Google serves
+// to this site as .ttf, is converted to .woff2. Both are self-hosted under /fonts/cs/.
+const FONT_DIR = ROOT + 'public/fonts/cs/';
+const ICON_FAMILY = /font ?awesome|feather|flaticon|bootstrap-icons|themify|icomoon/i;
+async function processFonts(cssList) {
+  fs.rmSync(FONT_DIR, { recursive: true, force: true });
+  fs.mkdirSync(FONT_DIR, { recursive: true });
+  // Every icon code point referenced: CSS escapes ("\\f061") and literal characters in the CSS and markup.
+  const cps = new Set();
+  const pua = cp => (cp >= 0xE000 && cp <= 0xF8FF) || cp >= 0xF0000;
+  for (const m of cssList.join('\n').matchAll(/\\([0-9a-fA-F]{4,6})/g)) { const cp = parseInt(m[1], 16); if (pua(cp)) cps.add(cp); }
+  // ... and icons written as the literal character in the CSS (flaticon does this).
+  for (const ch of cssList.join("")) { const cp = ch.codePointAt(0); if (pua(cp)) cps.add(cp); }
+  for (const h of htmls) {
+    for (const m of h.raw.matchAll(/&#x([0-9a-fA-F]{4,6});/g)) { const cp = parseInt(m[1], 16); if (pua(cp)) cps.add(cp); }
+    for (const ch of h.raw) { const cp = ch.codePointAt(0); if (pua(cp)) cps.add(cp); }
+  }
+  const iconText = String.fromCodePoint(...cps);
+  console.log(`icon glyphs used: ${cps.size}`);
+
+  const made = new Map();
+  async function convert(url, icon) {
+    if (made.has(url)) return made.get(url);
+    const res = await fetch(new URL(url, BASE).href, { headers: { 'User-Agent': UA } });
+    if (!res.ok) throw new Error(`${res.status} ${url}`);
+    const src = Buffer.from(await res.arrayBuffer());
+    const out = icon ? await subsetFont(src, iconText, { targetFormat: 'woff2' }) : Buffer.from(await wawoff2.compress(src));
+    const base = url.split('/').pop().split(/[?#]/)[0].replace(/\.\w+$/, '');
+    const name = `${icon ? '' : 'livvic-'}${base}-${crypto.createHash('sha1').update(out).digest('hex').slice(0, 8)}.woff2`;
+    fs.writeFileSync(FONT_DIR + name, out);
+    console.log(`font  ${String(src.length).padStart(7)} -> ${String(out.length).padStart(6)}  ${name}`);
+    made.set(url, '/fonts/cs/' + name);
+    return made.get(url);
+  }
+  const results = [];
+  for (const css of cssList) {
+    const blocks = [...css.matchAll(/@font-face\s*\{[^}]*\}/g)].map(m => m[0]);
+    const map = new Map();
+    for (const b of blocks) {
+      const family = (b.match(/font-family\s*:\s*([^;}]+)/) || [])[1] || '';
+      const icon = ICON_FAMILY.test(family);
+      const urls = [...b.matchAll(/url\(\s*['"]?([^'")]+)['"]?\s*\)/g)].map(m => m[1]);
+      const pick = ['woff2', 'woff', 'ttf'].map(ext => urls.find(u => new RegExp('\\.' + ext + '([?#]|$)').test(u))).find(Boolean);
+      if (!pick || !(icon || (/livvic/i.test(family) && /\.ttf([?#]|$)/.test(pick)))) continue;
+      const local = await convert(pick, icon);
+      map.set(b, b.replace(/src\s*:[^;}]*;?/g, '').replace(/\}$/, `;src:url(${local}) format("woff2")}`).replace(/;;+/g, ';').replace(/\{;/, '{'));
+    }
+    results.push(css.replace(/@font-face\s*\{[^}]*\}/g, b => map.get(b) || b));
+  }
+  return results;
+}
+
+const [outC, outB] = await processFonts([minify(dropUnusedFonts(critical)), minify(dropUnusedFonts(bundle))]);
 fs.writeFileSync(OUT_CRITICAL, outC);
 fs.writeFileSync(OUT_BUNDLE, outB);
 console.log(`sources ${total} bytes -> inline ${outC.length}, bundle ${outB.length}`);

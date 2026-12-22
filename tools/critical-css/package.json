@@ -5,6 +5,8 @@
   "description": "Builds resources/css/critical/case-study.css (see build.mjs)",
   "dependencies": {
     "puppeteer-core": "^23.11.1",
-    "purgecss": "^6.0.0"
+    "purgecss": "^6.0.0",
+    "subset-font": "^2.10.0",
+    "wawoff2": "^2.0.1"
   }
 }

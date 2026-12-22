@@ -30,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/spectrum-life-school/Overview-banner.webp') }}" srcset="{{ asset('images/case-study/spectrum-life-school/Overview-banner-800w.webp') }} 800w, {{ asset('images/case-study/spectrum-life-school/Overview-banner.webp') }} 1400w" sizes="(min-width: 1400px) 1296px, (min-width: 1200px) 1116px, (min-width: 992px) 980px, (min-width: 768px) 700px, (min-width: 577px) 516px, max(calc(100vw - 40px), 490px)" alt="Spectrum Life School digital campus portal overview" width="1400" height="800" loading="eager" decoding="async">
+            <img src="{{ asset('images/case-study/spectrum-life-school/Overview-banner.webp') }}" srcset="{{ asset('images/case-study/spectrum-life-school/Overview-banner-800w.webp') }} 800w, {{ asset('images/case-study/spectrum-life-school/Overview-banner-1000w.webp') }} 1000w, {{ asset('images/case-study/spectrum-life-school/Overview-banner.webp') }} 1400w" sizes="(min-width: 1400px) 1296px, (min-width: 1200px) 1116px, (min-width: 992px) 980px, (min-width: 768px) 700px, (min-width: 577px) 516px, max(calc(100vw - 40px), 490px)" alt="Spectrum Life School digital campus portal overview" width="1400" height="800" loading="eager" fetchpriority="high" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->

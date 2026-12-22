@@ -30,7 +30,7 @@
 
         <!-- Full Width Hero Featured Mockup Card -->
         <div class="digitak-detail-hero-card" data-aos="fade-up" data-aos-delay="50">
-            <img src="{{ asset('images/case-study/capso-vision/overview.webp') }}" srcset="{{ asset('images/case-study/capso-vision/overview-800w.webp') }} 800w, {{ asset('images/case-study/capso-vision/overview.webp') }} 1376w" sizes="(min-width: 1400px) 1296px, (min-width: 1200px) 1116px, (min-width: 992px) 1004px, (min-width: 768px) 717px, (min-width: 577px) 516px, max(calc(100vw - 40px), 502px)" alt="CapsoVision capsule endoscopy diagnostics portal overview" width="1376" height="768" loading="eager" decoding="async">
+            <img src="{{ asset('images/case-study/capso-vision/overview.webp') }}" srcset="{{ asset('images/case-study/capso-vision/overview-800w.webp') }} 800w, {{ asset('images/case-study/capso-vision/overview-1000w.webp') }} 1000w, {{ asset('images/case-study/capso-vision/overview.webp') }} 1376w" sizes="(min-width: 1400px) 1296px, (min-width: 1200px) 1116px, (min-width: 992px) 1004px, (min-width: 768px) 717px, (min-width: 577px) 516px, max(calc(100vw - 40px), 502px)" alt="CapsoVision capsule endoscopy diagnostics portal overview" width="1376" height="768" loading="eager" fetchpriority="high" decoding="async">
         </div>
 
         <!-- Project Overview Split Grid -->
