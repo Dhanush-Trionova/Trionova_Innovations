@@ -79,6 +79,13 @@
                         </p>
                         <form action="{{ route('newsletter.subscribe') }}" method="POST" id="qutiiz-newsletter-form">
                             @csrf
+                            {{-- Bot checks, invisible to visitors: bots fill in every field (people never see this one)
+                                 and submit instantly (the encrypted time the form was shown is checked on the server). --}}
+                            <div aria-hidden="true" style="position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden;">
+                                <label for="qutiiz-nl-website">Leave this field empty</label>
+                                <input type="text" id="qutiiz-nl-website" name="nl_website" value="" tabindex="-1" autocomplete="off">
+                            </div>
+                            <input type="hidden" name="form_ts" value="{{ \Illuminate\Support\Facades\Crypt::encryptString((string) now()->timestamp) }}">
                             <div class="qutiiz-newsletter-box mb-3">
                                 <input type="email" name="email" class="qutiiz-newsletter-input" placeholder="Enter email address..." required>
                                 <button type="submit" class="qutiiz-newsletter-btn">
@@ -201,7 +208,9 @@ document.addEventListener('DOMContentLoaded', function() {
                     "X-Requested-With": "XMLHttpRequest"
                 },
                 body: JSON.stringify({
-                    email: emailInput.value.trim()
+                    email: emailInput.value.trim(),
+                    nl_website: (form.querySelector('[name="nl_website"]') || {}).value || '',
+                    form_ts: (form.querySelector('[name="form_ts"]') || {}).value || ''
                 })
             })
             .then(res => res.json())

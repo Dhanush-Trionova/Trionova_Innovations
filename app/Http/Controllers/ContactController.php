@@ -3,8 +3,12 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\RateLimiter;
+use Illuminate\Support\Str;
 
 class ContactController extends Controller
 {
@@ -145,13 +149,48 @@ class ContactController extends Controller
     public function subscribe(Request $request)
     {
         $request->validate([
-            'email' => 'required|email',
+            // dns: the address's domain must be able to receive email.
+            'email' => 'required|email:rfc,dns|max:254',
         ], [
             'email.required' => 'Email is required.',
             'email.email' => 'Please enter a valid email address.',
+            'email.max' => 'Please enter a valid email address.',
         ]);
 
-        $email = trim($request->email);
+        $email = Str::lower(trim($request->email));
+        $ip = $request->ip();
+
+        // Bot checks. A blocked request gets the same "thank you" answer as a real one,
+        // so bots cannot tell they were stopped, but nothing is emailed.
+
+        // 1. Hidden field: invisible to people, but bots fill in every field.
+        if (filled($request->input('nl_website'))) {
+            return $this->newsletterBlocked('hidden field filled', $email, $ip, $request);
+        }
+
+        // 2. The form carries the (encrypted) time it was shown; real people take more than 3 seconds.
+        try {
+            $shownAt = (int) Crypt::decryptString((string) $request->input('form_ts'));
+        } catch (\Throwable $e) {
+            $shownAt = 0;
+        }
+        if ($shownAt === 0 || now()->timestamp - $shownAt < 3) {
+            return $this->newsletterBlocked($shownAt === 0 ? 'missing form timestamp' : 'submitted too fast', $email, $ip, $request);
+        }
+
+        // 3. At most 3 sign-ups per IP address per hour.
+        $rateKey = 'newsletter:ip:' . $ip;
+        if (RateLimiter::tooManyAttempts($rateKey, 3)) {
+            return $this->newsletterBlocked('rate limit', $email, $ip, $request);
+        }
+        RateLimiter::hit($rateKey, 3600);
+
+        // 4. Each address is only ever emailed once.
+        $seenKey = 'newsletter:email:' . sha1($email);
+        if (! Cache::add($seenKey, now()->toIso8601String(), now()->addYears(5))) {
+            return $this->newsletterBlocked('already subscribed', $email, $ip, $request);
+        }
+
         $referrer = $request->headers->get('referer') ?? 'Direct / Unknown';
         $apiKey = config('services.brevo.key') ?: env('BREVO_API_KEY');
 
@@ -224,11 +263,18 @@ class ContactController extends Controller
             ]);
 
         } catch (\Exception $e) {
+            // Sending failed, so let the same address try again later.
+            Cache::forget($seenKey);
             Log::error('Brevo Newsletter Error', [
                 'error' => $e->getMessage(),
             ]);
         }
 
+        return $this->newsletterThanks($request);
+    }
+
+    private function newsletterThanks(Request $request)
+    {
         if ($request->ajax() || $request->wantsJson()) {
             return response()->json([
                 'success' => true,
@@ -237,5 +283,17 @@ class ContactController extends Controller
         }
 
         return redirect('/thank-you');
+    }
+
+    private function newsletterBlocked(string $reason, string $email, ?string $ip, Request $request)
+    {
+        Log::notice('Newsletter sign-up blocked', [
+            'reason' => $reason,
+            'email' => $email,
+            'ip' => $ip,
+            'page' => $request->headers->get('referer'),
+        ]);
+
+        return $this->newsletterThanks($request);
     }
 }
