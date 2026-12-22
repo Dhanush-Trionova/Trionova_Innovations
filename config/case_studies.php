@@ -158,6 +158,25 @@ return [
             ],
         ],
 
+        'capsovision' => [
+            'name' => 'CapsoVision',
+            'path' => '/case-studies/capsovision',
+            'title' => 'CapsoVision Case Study | Endoscopy Diagnostics Portal',
+            'description' => 'Explore the CapsoVision case study and discover a capsule endoscopy diagnostics portal designed to support efficient medical imaging and clinical workflows.',
+            'headline' => 'CapsoVision – Capsule Endoscopy Diagnostics Portal',
+            'category' => 'MedTech & Devices',
+            'date' => '2026-01-24',
+            'hero' => ['src' => 'images/case-study/capso-vision/Hero-banner.webp', 'width' => 1400, 'height' => 800],
+            'card' => [
+                'image' => ['src' => 'images/case-study/capso-vision.webp', 'width' => 1024, 'height' => 1024],
+                'alt' => 'CapsoVision capsule endoscopy diagnostics portal case study',
+                'logo' => ['src' => 'images/mobile-app-ad/clients/capso-vision.webp', 'width' => 300, 'height' => 78],
+                'logo_alt' => 'CapsoVision logo',
+                'tag' => 'MEDTECH & DEVICES, 2026',
+                'title_u' => 'CapsoVision',
+                'title_rest' => ' Portal',
+            ],
+        ],
 
         'nova-cosmetics' => [
             'name' => 'Nova Cosmetics',

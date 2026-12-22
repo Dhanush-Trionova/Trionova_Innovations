@@ -80,8 +80,7 @@ Route::view('/case-studies/global-travel', 'case-study.travel');
 Route::view('/case-studies/scribe-ai', 'case-study.scribe-ai');
 Route::view('/case-studies/ganesh-electricals', 'case-study.ganesh-electrical');
 Route::view('/case-studies/spectrum-life-school', 'case-study.spectrum');
-// CapsoVision case study removed: send old links and search results to the case studies list.
-Route::permanentRedirect('/case-studies/capsovision', '/case-studies');
+Route::view('/case-studies/capsovision', 'case-study.capso-vision');
 Route::view('/case-studies/nova-cosmetics', 'case-study.nova-cosmetics');
 Route::view('/case-studies/cliff-academy', 'case-study.cliff-school');
 Route::view('/case-studies/madhura-polymers', 'case-study.madhura-polymers');
