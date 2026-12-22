@@ -34,7 +34,7 @@ const OUT_BUNDLE = ROOT + 'public/css/case-study-bundle.css';
 const CHROME = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const PAGES = ['case-studies', 'case-studies/ride-yellow', 'case-studies/dots-fashion', 'case-studies/global-travel',
-  'case-studies/scribe-ai', 'case-studies/ganesh-electricals', 'case-studies/spectrum-life-school', 'case-studies/capsovision',
+  'case-studies/scribe-ai', 'case-studies/ganesh-electricals', 'case-studies/spectrum-life-school',
   'case-studies/nova-cosmetics', 'case-studies/cliff-academy', 'case-studies/madhura-polymers', 'case-studies/mangalyacheppu'];
 const VIEWPORTS = [
   { width: 412, height: 823, deviceScaleFactor: 1.75, isMobile: true, hasTouch: true },

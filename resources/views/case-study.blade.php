@@ -83,10 +83,9 @@
                         @include('partials.case-study-card', ['item' => $caseStudies['ganesh-electricals'], 'size' => 'md', 'delay' => 300])
                     </div>
 
-                    <!-- Row 3: Large Cards (520px) -->
+                    <!-- Row 3: Full Width Single Card -->
                     <div class="row g-4 mb-4">
-                        @include('partials.case-study-card', ['item' => $caseStudies['spectrum-life-school'], 'size' => 'lg', 'delay' => 100])
-                        @include('partials.case-study-card', ['item' => $caseStudies['capsovision'], 'size' => 'lg', 'delay' => 200])
+                        @include('partials.case-study-card', ['item' => $caseStudies['spectrum-life-school'], 'size' => 'full', 'delay' => 100])
                     </div>
 
                     <!-- Row 4: Medium Cards (440px) -->
@@ -105,8 +104,7 @@
                 {{-- WEB DEVELOPMENT TAB --}}
                 <div class="tab-pane fade" id="Web" role="tabpanel">
                     <div class="row g-4 mb-4">
-                        @include('partials.case-study-card', ['item' => $caseStudies['spectrum-life-school'], 'size' => 'lg'])
-                        @include('partials.case-study-card', ['item' => $caseStudies['capsovision'], 'size' => 'lg'])
+                        @include('partials.case-study-card', ['item' => $caseStudies['spectrum-life-school'], 'size' => 'full'])
                     </div>
 
                     <div class="row g-4">
